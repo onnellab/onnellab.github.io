@@ -46,6 +46,12 @@ These are supplemental examples, not automatically higher authority than an alre
 
 Reviewed on 2026-11-29. The book's public outline covers visual hierarchy, document structure and spacing. The unofficial skill at `6a69966` uses concrete observations to guide design review. Use its review approach to identify one visible relationship and check the correction in the existing Astro layout. For heading levels, follow the page outline and accessibility tree. The skill's MIT license covers material original to that repository. [Book overview](https://refactoringui.com/) · [Unofficial skill](https://github.com/edisonmbli/refactoring-ui-skill/blob/6a699669ce391c7901ca74a9935bc3641eceb496/README.en.md) · [License scope](https://github.com/edisonmbli/refactoring-ui-skill/blob/6a699669ce391c7901ca74a9935bc3641eceb496/LICENSE)
 
+### Book of Shapes background study
+
+Reviewed on 2026-11-29. Rectangle Field Void uses small marks around an open area. If a hero already calls for a decorative background, use that placement as a reference for keeping the heading and primary action on a quiet surface. Check the actual crop and text contrast at 320px and on desktop with the longest translated heading. [Rectangle Field Void](https://bookofshapes.com/patterns/rect_field_void)
+
+The gallery license permits generated outputs in commercial work. Offering the patterns as reusable assets or selectable templates requires separate permission. Check rights separately for the site code and pattern definitions. [Output license](https://bookofshapes.com/license)
+
 ## Deliberately excluded from the public site defaults
 
 | Source | Decision | Reason |
