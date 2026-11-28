@@ -29,6 +29,7 @@ These are **discovery libraries**. Open the shortlisted example itself, verify i
 | --- | --- | --- |
 | **[Transitions.dev](https://transitions.dev/)** | Short continuity transitions for menu/panel reveal, carousel navigation, or shared-element state changes | Preserve current site navigation and keyboard interactions; implement restrained CSS/TypeScript motion with `prefers-reduced-motion` support |
 | **[beUI](https://beui.dev/)** | Modal, tab, sheet, toast, and state-morph examples | React/Next.js demonstrations are **not** drop-in Astro components; focus trapping, semantic buttons, dismissal, and reduced motion must work with the site's existing stack |
+| **[60fps App Sites](https://60fps.design/appsites)** | Find recordings of individual state changes on app websites, such as [Graphical's header word selector](https://60fps.design/appsites/graphical-header-pill-tap-interaction) | Use the App Sites collection for web reviews. Open the original site to verify the interaction, then check keyboard activation, focus, and reduced motion in the affected ONNELLAB flow |
 
 Use interaction references only after the page task and information hierarchy are settled. Do not add motion to static text, legal disclosures, FAQs, or article sections just to signal polish.
 
