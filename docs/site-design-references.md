@@ -41,6 +41,10 @@ Use interaction references only after the page task and information hierarchy ar
 
 These are supplemental examples, not automatically higher authority than an already functioning accessible ONNELLAB control.
 
+### Refactoring UI design review
+
+Reviewed on 2026-11-29. The book's public outline covers visual hierarchy, document structure and spacing. The unofficial skill at `6a69966` uses concrete observations to guide design review. Use its review approach to identify one visible relationship and check the correction in the existing Astro layout. For heading levels, follow the page outline and accessibility tree. The skill's MIT license covers material original to that repository. [Book overview](https://refactoringui.com/) · [Unofficial skill](https://github.com/edisonmbli/refactoring-ui-skill/blob/6a699669ce391c7901ca74a9935bc3641eceb496/README.en.md) · [License scope](https://github.com/edisonmbli/refactoring-ui-skill/blob/6a699669ce391c7901ca74a9935bc3641eceb496/LICENSE)
+
 ## Deliberately excluded from the public site defaults
 
 | Source | Decision | Reason |
