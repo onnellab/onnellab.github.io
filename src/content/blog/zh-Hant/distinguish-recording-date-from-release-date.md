@@ -1,0 +1,89 @@
+---
+title: "區分音樂中繼資料中的錄音日期與發行日期"
+description: "分別記錄錄音日期、首次發行日期和持有版本的發行日期，並保留來源。不要用推測填補未知日期。"
+language: "zh-Hant"
+slug: "distinguish-recording-date-from-release-date"
+category: "music"
+short_answer: "錄音日期是演奏被錄製的時間，發行日期是音源發行的時間。先確認自己持有的版本，再核對官方發行資訊和專輯內頁，為每個日期保留來源。不要從發行年份推斷錄音年份。"
+primary_keyword: "錄音日期與發行日期"
+secondary_keywords: ""
+card_title: "區分音樂中繼資料中的錄音日期與發行日期"
+status: "published"
+related_apps: ""
+search_intent: "workflow"
+tags: "錄音日期與發行日期"
+canonical_url: "https://onnellab.com/blog/zh-hant/distinguish-recording-date-from-release-date/"
+topic_id: "TOPIC-0161"
+published_at: "2026-11-29T09:00:00+09:00"
+updated_at: "2026-11-29T09:00:00+09:00"
+image_specs: "分別記錄音樂的不同日期"
+related_articles: "在 Android 整理音樂檔案，準備離線播放 => https://onnellab.com/blog/zh-hant/organize-local-music-library-offline-android/|統一專輯與藝人標籤，保留曲目署名 => https://onnellab.com/blog/zh-hant/consistent-album-artist-names/|分辨重複音樂檔案與不同錄音 => https://onnellab.com/blog/zh-hant/distinguish-duplicate-music-files-from-different-recordings/|檢查 EPUB 的目錄連結與章節順序 => https://onnellab.com/blog/zh-hant/check-epub-table-of-contents-and-reading-order/|取代原始檔案前，如何檢查轉檔後的媒體檔案 => https://onnellab.com/blog/zh-hant/test-converted-media-before-replacing-original/|如何整理可重複使用的文字片段 => https://onnellab.com/blog/zh-hant/turn-repeated-text-into-reusable-snippets/"
+---
+
+# 區分音樂中繼資料中的錄音日期與發行日期
+
+錄音日期是演奏被錄製的時間，發行日期是音源發行的時間。先確認自己持有的版本，再核對官方發行資訊和專輯內頁，為每個日期保留來源。不要從發行年份推斷錄音年份。
+
+## 問題
+
+如何區分音樂的錄音日期與發行日期？
+
+## 簡短回答
+
+錄音日期是演奏被錄製的時間，發行日期是音源發行的時間。先確認自己持有的版本，再核對官方發行資訊和專輯內頁，為每個日期保留來源。不要從發行年份推斷錄音年份。
+
+## 先確認一個具體版本
+
+專輯資料夾裡可能出現幾個不同的年份。修改前，先用媒體格式、唱片公司、唱片編號和曲目清單確認版本。不要假定其他版本的介紹也適用於你的檔案。
+
+MusicBrainz的[發行說明](https://musicbrainz.org/doc/Release)將具體版本的發行日期列為發行資訊。調查自己的版本時，應查閱藝人或唱片公司的官方資料，以及對應版本的專輯內頁。
+
+錄音日期是指演出留下錄音的時間，不是唱片發行的時間。
+
+## 把三個問題分開
+
+| 問題 | 應查找的依據 | 不應作出的假定 |
+| --- | --- | --- |
+| 這段演奏何時錄製？ | 內頁或官方說明中明確的錄音日期 | 發行年份就是錄音年份 |
+| 這段錄音何時首次發行？ | 能確認首次發行的官方資訊 | 再版日期就是首次發行日期 |
+| 我持有的版本何時發行？ | 對應版本及發行地區的資訊 | 所有版本的日期都相同 |
+
+僅憑母帶重製年份、著作權標示或檔案修改時間，不能同時回答這三個問題。
+
+## 建議流程
+
+1. 保留備份，先檢查一首曲目。先記下現有日期，不要直接覆寫。
+2. 核對版本。記錄能夠確認的唱片公司、唱片編號、媒體格式和發行地區。
+3. 閱讀專輯內頁和官方發行頁面。記下來源如何描述該日期，並保留頁碼或URL。
+4. 只保留證據支持的精確程度。只知道年份時，不要編造月份和日期。將來源衝突另記在調查筆記中。
+5. 儲存測試副本前，檢查編輯器的欄位定義和播放器的顯示方式。「年份」欄位未必能保留上述區別。重新開啟已儲存的副本檢查後，再考慮是否擴大修改範圍。
+
+[ID3v2.4規格](https://id3.org/id3v2.4.0-frames)區分錄音、首次發行和發行時間，但這不能證明某個編輯器提供所有欄位，也不能保證播放器按預期顯示。本文不指定具體的標籤對應方式。
+
+## 一個虛構例子
+
+假設內頁明確寫著1998年錄音，官方說明確認2000年首次發行，而你持有的版本於2024年發行。應將這三項事實分別記錄，並附上來源。2024年版並不代表演奏也是在2024年錄製的。
+
+如果找不到錄音日期，就在調查筆記中寫「未知」。不要為了填滿欄位，把2000年或2024年複製到錄音日期欄。
+
+![分別記錄音樂的不同日期](/blog-assets/zh-Hant/distinguish-recording-date-from-release-date/workflow-diagram.svg)
+
+## 參考資料
+
+- [MusicBrainz](https://musicbrainz.org/doc/Release)
+- [ID3v2.4](https://id3.org/id3v2.4.0-frames)
+
+## 常見問題
+
+### 可以一次修改全部曲目嗎？
+先確認依據是否適用於所有曲目。一張專輯可能包含不同場次的錄音或加收曲目。
+
+### 播放器應該顯示哪個日期？
+這取決於你的整理目的和播放器的行為。先保留事實之間的區別，再用副本測試顯示結果。不要為了介面整齊而捨棄來源資訊。
+
+### 兩個來源的日期不同怎麼辦？
+保留兩個來源並寫明衝突。檢查它們是否指向相同版本和發行地區。不要選擇較方便的年份，而應暫時保留未確認狀態。
+
+## 結論
+
+選擇一張專輯，在修改標籤前建立來源筆記。如果你也需要判斷檔案是否重複，可以參考[區分重複檔案與不同錄音](/blog/zh-hant/distinguish-duplicate-music-files-from-different-recordings/)。日期筆記本身不能證明兩個檔案包含同一段錄音。
