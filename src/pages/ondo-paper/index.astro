@@ -15,6 +15,7 @@ const planners = [
     alt: 'A month overview beside a weekly page with handwritten plans.',
     width: 960,
     height: 545,
+    productUrl: 'https://akinstun.gumroad.com/l/cozy-undated-planner-en',
   },
   {
     slug: '2027-cozy-digital-calendar',
@@ -25,6 +26,29 @@ const planners = [
     alt: 'A January 2027 calendar page with month tabs and space for notes.',
     width: 625,
     height: 717,
+    productUrl: 'https://akinstun.gumroad.com/l/2027-cozy-desk-calendar',
+  },
+  {
+    slug: 'hachana-squad-2027-2028-calendar',
+    title: 'Hachana Squad 2027–2028 Calendar',
+    details: '24 months · 29 pages · A4 PDF + A3 prints',
+    description: 'A different character introduces every month, with US federal holidays marked across both years.',
+    image: 'hachana-squad-2027-2028-calendar',
+    alt: 'A March 2027 calendar page with a rice cake rabbit above a monthly grid.',
+    width: 625,
+    height: 717,
+    productUrl: 'https://akinstun.gumroad.com/l/znjmlb',
+  },
+  {
+    slug: 'hachana-squad-2027-2028-planner',
+    title: 'Hachana Squad 2027–2028 Planner',
+    details: '86 pages · 53 weekly spreads · 1,687 links',
+    description: 'Monthly, weekly, and daily pages for two years, linked so you can move from a month into its weeks.',
+    image: 'hachana-squad-2027-2028-diary',
+    alt: 'A March 2027 monthly page beside a diary spread of two weekly plans.',
+    width: 960,
+    height: 545,
+    productUrl: 'https://akinstun.gumroad.com/l/cbqgk',
   },
 ];
 
@@ -34,6 +58,12 @@ const stickers = [
   { slug: 'cozy-cafe-stickers', title: 'Cozy Café & Bakery', alt: 'Bagel, moka pot, and teacup stickers.' },
   { slug: 'film-frame-masking-tape-deco-stickers', title: 'Film Frames & Tape', alt: 'Film frame, striped tape, and dotted tape stickers.' },
   { slug: 'hachana-squad-stickers', title: 'Hachana Squad', alt: 'Cat, capybara, and rabbit stickers.' },
+  {
+    slug: 'hachana-squad-stickers-vol-02',
+    title: 'Hachana Squad Vol.02',
+    alt: 'Panda, penguin, and duck stickers.',
+    productUrl: 'https://akinstun.gumroad.com/l/vuavxht',
+  },
 ];
 ---
 <!doctype html>
@@ -94,7 +124,7 @@ const stickers = [
         </div>
         <div class="planner-grid">
           {planners.map((planner) => {
-            const productUrl = pins.find((pin) => pin.slug === planner.slug)?.productUrl;
+            const productUrl = planner.productUrl ?? pins.find((pin) => pin.slug === planner.slug)?.productUrl;
             if (!productUrl) throw new Error(`ONDO PAPER product missing from the catalog: ${planner.slug}`);
             return (
               <article class="product">
@@ -126,7 +156,7 @@ const stickers = [
           <ul class="sticker-grid">
             {stickers.map((sticker) => (
               <li>
-                <a href={`https://akinstun.gumroad.com/l/${sticker.slug}`}>
+                <a href={sticker.productUrl ?? `https://akinstun.gumroad.com/l/${sticker.slug}`}>
                   <img
                     src={`${previewPath}/${sticker.slug}.webp`}
                     alt={sticker.alt}
