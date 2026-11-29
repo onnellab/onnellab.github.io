@@ -111,7 +111,10 @@ test('TagWeaver French introduction uses complete natural prose', async ({ page 
   await expect(copy.locator('p').first()).toHaveText('TagWeaver permet de consulter et de modifier hors ligne les métadonnées, les notes, les pochettes et les paroles des fichiers MP3 et FLAC.');
   await expect(copy.locator('p').nth(1)).toContainText('les numéros de piste et de disque');
   await expect(copy.locator('p').nth(1)).toContainText('Vous pouvez aussi y gérer les pochettes et les paroles.');
-  await expect(copy).toContainText('L’enregistrement de plusieurs fichiers à la fois est disponible avec Pro.');
+  const savePolicy = copy.locator('p').last();
+  await expect(savePolicy).toContainText(/ne sont écrites dans les fichiers que lorsque vous les enregistrez/i);
+  await expect(savePolicy).toContainText(/un fichier MP3 ou FLAC à la fois gratuitement/i);
+  await expect(savePolicy).toContainText(/l[’']enregistrement de plusieurs fichiers à la fois nécessite Pro/i);
 });
 
 test('Melivra Japanese distinguishes unique tracks from play counts', async ({ page }) => {
