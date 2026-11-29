@@ -86,7 +86,7 @@ Cambiar metadatos no mejora la calidad del audio, no repara una pista dañada y 
 
 ## Aplicación ONNELLAB
 
-[TagWeaver](/apps/tagweaver/es/) encaja en este flujo manual y local cuando necesitas editar metadatos de archivos MP3 o FLAC seleccionados. Su alcance público incluye campos principales de identidad, números de pista y disco, carátulas, letras y selección por lotes con guardado explícito.
+[TagWeaver](/apps/tagweaver/es/) encaja en este flujo manual y local cuando necesitas editar metadatos de archivos MP3 o FLAC seleccionados. Su alcance público incluye campos principales de identidad, números de pista y disco, carátulas, letras y selección por lotes con guardado explícito. Las fichas de App Store y Google Play indican que se pueden editar metadatos MP3 ID3 y FLAC. Consulta la ficha actual de la plataforma que utilizas.
 
 La aplicación aplica tus decisiones; no es una fuente de datos musicales. Establece primero tus convenciones, verifica la grabación y prueba el resultado guardado antes de ampliar el lote.
 

@@ -88,7 +88,7 @@ Modifier les métadonnées n’améliore pas la qualité audio, ne répare pas u
 
 ## Application ONNELLAB
 
-[TagWeaver](/apps/tagweaver/fr/) convient à ce type de nettoyage manuel et local lorsque vous souhaitez modifier les métadonnées de fichiers MP3 ou FLAC sélectionnés. Les fonctions publiques couvrent les principaux champs d’identité, les numéros de piste et de disque, les pochettes, les paroles et la sélection en lot avec enregistrement explicite.
+[TagWeaver](/apps/tagweaver/fr/) convient à ce type de nettoyage manuel et local lorsque vous souhaitez modifier les métadonnées de fichiers MP3 ou FLAC sélectionnés. Les fonctions publiques couvrent les principaux champs d’identité, les numéros de piste et de disque, les pochettes, les paroles et la sélection en lot avec enregistrement explicite. Les fiches de l’App Store et de Google Play indiquent toutes deux la prise en charge de la modification des métadonnées MP3 ID3 et FLAC. Consultez la fiche actuelle correspondant à votre plateforme.
 
 L’application applique vos décisions ; elle n’est pas une base de données musicale. Définissez vos conventions, vérifiez l’enregistrement et contrôlez le résultat avant d’étendre la modification à un grand lot.
 

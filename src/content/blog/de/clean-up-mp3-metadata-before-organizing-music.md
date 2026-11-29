@@ -86,7 +86,7 @@ Das Ändern von Metadaten verbessert nicht die Audioqualität, repariert keine b
 
 ## ONNELLAB-Anwendung
 
-[TagWeaver](/apps/tagweaver/de/) passt zu diesem manuellen, lokalen Workflow, wenn du Metadaten ausgewählter MP3- und FLAC-Dateien bearbeiten möchtest. Die Produktbeschreibung umfasst zentrale Identitätsfelder, Track- und Discangaben, Cover, Liedtexte und Stapelauswahl mit bewusstem Speichern.
+[TagWeaver](/apps/tagweaver/de/) passt zu diesem manuellen, lokalen Workflow, wenn du Metadaten ausgewählter MP3- und FLAC-Dateien bearbeiten möchtest. Die Produktbeschreibung umfasst zentrale Identitätsfelder, Track- und Discangaben, Cover, Liedtexte und Stapelauswahl mit bewusstem Speichern. Die App-Store- und Google-Play-Seiten nennen beide die Bearbeitung von MP3-ID3- und FLAC-Metadaten. Prüfe die aktuellen Angaben für deine Plattform.
 
 Die App ist ein Werkzeug zum Umsetzen deiner Entscheidungen und keine Quelle für Musikinformationen. Lege zuerst deine Regeln fest, prüfe die Aufnahme und teste das gespeicherte Ergebnis, bevor du größere Stapel bearbeitest.
 

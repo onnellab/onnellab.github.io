@@ -85,7 +85,7 @@ Alterar metadados não melhora a qualidade sonora, não repara áudio corrompido
 
 ## Como isso se relaciona à ONNELLAB
 
-[TagWeaver](/apps/tagweaver/pt-br/) se encaixa nesse fluxo quando você quer revisar e alterar metadados manualmente e no próprio dispositivo. As páginas públicas das lojas descrevem campos básicos de identificação, números de faixa e disco, capa, letras, seleção de vários arquivos e salvamento explícito. A versão atual para iOS também oferece suporte a FLAC Vorbis Comment, enquanto a listagem no Google Play menciona MP3 ID3 v2.3/v2.4. Confirme a listagem atual da plataforma que você usa.
+[TagWeaver](/apps/tagweaver/pt-br/) se encaixa nesse fluxo quando você quer revisar e alterar metadados manualmente e no próprio dispositivo. As páginas públicas das lojas descrevem campos básicos de identificação, números de faixa e disco, capa, letras, seleção de vários arquivos e salvamento explícito. As páginas do app na App Store e no Google Play informam que ele permite editar metadados MP3 ID3 e FLAC. Consulte a página atual da plataforma que você usa.
 
 O app executa as decisões que você tomou; ele não é uma fonte de verdade sobre a música. Defina a convenção, confirme a gravação, prove o resultado em um lote pequeno e só então amplie a seleção.
 

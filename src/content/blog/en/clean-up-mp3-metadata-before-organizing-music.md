@@ -87,7 +87,7 @@ Changing metadata does not improve audio quality, repair damaged audio, or prove
 
 ## ONNELLAB Application
 
-[TagWeaver](/apps/tagweaver/) fits this manual, local cleanup workflow when you need an MP3 metadata editor for selected files. Its public store listings document editing for core identity fields, track and disc values, artwork, lyrics, and batch selections, with explicit save control. The current iOS listing also describes FLAC Vorbis Comment support, while the Google Play listing documents MP3 ID3 v2.3 and v2.4; check the relevant store listing for the format and platform you use.
+[TagWeaver](/apps/tagweaver/) fits this manual, local cleanup workflow when you need an MP3 metadata editor for selected files. Its public store listings document editing for core identity fields, track and disc values, artwork, lyrics, and batch selections, with explicit save control. Both the App Store and Google Play listings describe support for editing MP3 ID3 and FLAC metadata; check the current listing for the platform you use.
 
 The app is a tool for applying decisions, not a source of music facts. Establish conventions, verify the recording, and test the saved output before expanding a batch.
 
