@@ -28,7 +28,9 @@ export function GET() {
     '',
     ...productSources.map((source) => {
       const app = getProductPageData(source.slug, 'en');
-      return `- [${source.meta.title}](${absolute(allProductRouteFor(source.slug, 'en'))}): ${app.seoDescription}`;
+      const status = source.meta.status?.trim();
+      const releaseNote = status && status !== 'Released' ? `${status}. ` : '';
+      return `- [${source.meta.title}](${absolute(allProductRouteFor(source.slug, 'en'))}): ${releaseNote}${app.seoDescription}`;
     }),
     `- [TagWeaver — Japanese](${absolute(allProductRouteFor('tagweaver', 'ja'))}): Representative Japanese localized product page.`,
     `- [TagWeaver — Traditional Chinese](${absolute(allProductRouteFor('tagweaver', 'zh-Hant'))}): Representative Traditional Chinese localized product page.`,

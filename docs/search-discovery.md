@@ -15,3 +15,11 @@ Official IndexNow reference: https://www.indexnow.org/documentation
 ## Live Ops deployment check
 
 After Pages deploys, `Verify live ops` runs this repository's `scripts/verify_live_ops.py` from the deployed commit. It checks the deployed HTML bytes, crawler directives, robots exclusions, linked sitemap files, homepage links, and the retired route. The job retains a version 1 `ops-live-verification-<sha>` artifact with the deployment SHA, digests, and check results. The content engine can continue to consume the `onnellab/ops-live-verify` status for that SHA.
+
+## Website analytics configuration
+
+The existing GA4 loader receives the repository Actions variable `PUBLIC_GA_MEASUREMENT_ID` during the static build. Reuse the verified existing website property; a measurement ID is public configuration, not an API secret. Before activation, confirm the site's applicable disclosure/consent requirements and the existing property's collection settings under the content engine's growth policy.
+
+`node scripts/verify-analytics-build.mjs` checks the built homepage and TagWeaver page against that variable and records `configured` or `unconfigured` in the deployment summary. An unset variable must emit no loader; an invalid ID or a mismatched build fails verification. Configuration is not evidence that Google received an event. Confirm `page_view` and the existing `store_click` in the intended property separately; missing or blocked data remains unknown, never zero. Store clicks are not installs or purchases.
+
+2026-11-30 audit: the repository and Pages environment had no measurement variable, public sample pages had no GA loader, and the available browser required sign-in. No existing property or real event receipt was verified. The build connection is prepared without inventing an ID or enabling a new tracker.

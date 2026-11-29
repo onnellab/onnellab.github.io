@@ -62,7 +62,7 @@ Update the title, artist, album, track number, year, genre, rating, and other me
 
 Edits are made on your device, with no login, file upload, advertising or tracking.
 
-Batch saving for multiple files is available with Pro.
+Changes are written to your files only when you use Save. Editing and saving one MP3 or FLAC file at a time is free; saving changes to multiple files together requires Pro.
 
 ios
 SEO description:

@@ -56,8 +56,18 @@ jobs:
       - name: Render the 63 audited localized social cards
         run: python3 scripts/render-blog-workflow-localizations.py --evidence blog-localization-evidence/render.json
 
+      - name: Verify analytics build contract
+        run: node --test scripts/verify-analytics-build.test.mjs
+
       - name: Build
+        env:
+          PUBLIC_GA_MEASUREMENT_ID: ${{ vars.PUBLIC_GA_MEASUREMENT_ID }}
         run: npm run build
+
+      - name: Verify analytics loader configuration
+        env:
+          PUBLIC_GA_MEASUREMENT_ID: ${{ vars.PUBLIC_GA_MEASUREMENT_ID }}
+        run: node scripts/verify-analytics-build.mjs
 
       - name: Enforce brand asset and sealed Ops icon contract
         run: npm run test:brand
