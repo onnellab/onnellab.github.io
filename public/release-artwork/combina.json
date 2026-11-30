@@ -1,0 +1,608 @@
+{
+  "status": "staged_not_published",
+  "candidate_sha256": "cdcfb0de8e15bbcce72968b2621adc2b266bcbce89f539b0dd9aad26300a9847",
+  "app_slug": "combina",
+  "version": "1.0.1+9",
+  "source_commit": "5f8375475f1eacbb7962cb5048b12e38bc0ce3c5",
+  "source_selection": {
+    "policy": "android-edited-then-iphone-edited",
+    "kind": "android",
+    "reason": "android_edited_available"
+  },
+  "assets": [
+    {
+      "locale": "de",
+      "kind": "android",
+      "index": 1,
+      "site_path": "de/1.png",
+      "sha256": "e91371298634b92cc809569ba9ae00aa392d78e37722fbe97f28195b9422160a",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "de",
+      "kind": "android",
+      "index": 2,
+      "site_path": "de/2.png",
+      "sha256": "f128be53f4dcc07fcce479297276c0252b8ce3c206f6556cec20b6715091d7e5",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "de",
+      "kind": "android",
+      "index": 3,
+      "site_path": "de/3.png",
+      "sha256": "35b950ed652bc5bb25ac3194cca749bee9a255fb1d5f99057cd46f35e1ac5aa1",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "de",
+      "kind": "android",
+      "index": 4,
+      "site_path": "de/4.png",
+      "sha256": "161ca647272c1bdf3e4cef9f90d7dc4a0bbb872b0197c4c5efd94d3a398055df",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "de",
+      "kind": "android",
+      "index": 5,
+      "site_path": "de/5.png",
+      "sha256": "91f44823d44321cca55c3f0c38b0633fed36c6c3c7747678b36de6c5d3063bc9",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "de",
+      "kind": "android",
+      "index": 6,
+      "site_path": "de/6.png",
+      "sha256": "11bdd89982111680cad55bad2236d7a63feffa48142e034c1457cfdfc507b446",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "en",
+      "kind": "android",
+      "index": 1,
+      "site_path": "en/1.png",
+      "sha256": "c559661fd4046ab3c9e1609ba0d3d7b345eefe7ae201082ce949be75dad2af53",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "en",
+      "kind": "android",
+      "index": 2,
+      "site_path": "en/2.png",
+      "sha256": "50dea9906ec596a9c18d13e1534188351c2d248b70ff084d7eccad66a37f5984",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "en",
+      "kind": "android",
+      "index": 3,
+      "site_path": "en/3.png",
+      "sha256": "1ce0fc077cc0e045af686c1396dcb718356d0b770af5ca5cbbf59691693d5bdd",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "en",
+      "kind": "android",
+      "index": 4,
+      "site_path": "en/4.png",
+      "sha256": "285751a846642094b4e0925785647d99fa98d89e107f133d49792734db1486d8",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "en",
+      "kind": "android",
+      "index": 5,
+      "site_path": "en/5.png",
+      "sha256": "fc27673cefcd4050f2d11565a9dcee0916ac4b70088fca152b87b3d94b2121fb",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "en",
+      "kind": "android",
+      "index": 6,
+      "site_path": "en/6.png",
+      "sha256": "cde568f8a0929dbc896f5e17ff44e693cc79d2f7a7cfd923dc66b9267c195f9b",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "es",
+      "kind": "android",
+      "index": 1,
+      "site_path": "es/1.png",
+      "sha256": "da40b51e24b7cd82a5bea7bfc6ab091e6b466e2b6459e895bbe082526954a831",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "es",
+      "kind": "android",
+      "index": 2,
+      "site_path": "es/2.png",
+      "sha256": "0b4a0aea263c9e65ad6362b8ba37d3153afbfd8feffd080986e9403f2427f941",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "es",
+      "kind": "android",
+      "index": 3,
+      "site_path": "es/3.png",
+      "sha256": "d89e99e030e3afa2ec43d69c03d2d1acac4e64431909cc2009c8cbec989c889c",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "es",
+      "kind": "android",
+      "index": 4,
+      "site_path": "es/4.png",
+      "sha256": "1f5b1e19f02a5011399978a395d5f1718b15d1498185fde1cda04178bd1be919",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "es",
+      "kind": "android",
+      "index": 5,
+      "site_path": "es/5.png",
+      "sha256": "a6adead88b1badfdedfe1f8543c4e40e80e3cd63fc39b58c13c46831f527c329",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "es",
+      "kind": "android",
+      "index": 6,
+      "site_path": "es/6.png",
+      "sha256": "a0fbb2a5d3e0264a63dbc9691af3f06b571fd021a9d785e382c027b948e2a3d8",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "fr",
+      "kind": "android",
+      "index": 1,
+      "site_path": "fr/1.png",
+      "sha256": "dfbff9a29ce6c3c5842d1313c94c9a8365287fa2ef9c5ae4c205be7751e8dc04",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "fr",
+      "kind": "android",
+      "index": 2,
+      "site_path": "fr/2.png",
+      "sha256": "c36f7d52a375279c240a574250131ed57566da1e5da8c33abba90d8f4ddd7b5e",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "fr",
+      "kind": "android",
+      "index": 3,
+      "site_path": "fr/3.png",
+      "sha256": "e073f860ca2546e563182c4aacdbda1ec7cab0283bd550c83ecfd2a3cf453bd7",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "fr",
+      "kind": "android",
+      "index": 4,
+      "site_path": "fr/4.png",
+      "sha256": "5e04e80ffce0f1fa2d02be692bb6984f37eb872793259ae85b9ebbcc897c54c4",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "fr",
+      "kind": "android",
+      "index": 5,
+      "site_path": "fr/5.png",
+      "sha256": "5828ce257221240d680d0601b86acadac0adf77fce196f688349c05b1f111d8e",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "fr",
+      "kind": "android",
+      "index": 6,
+      "site_path": "fr/6.png",
+      "sha256": "053eed5e3ce122fc8d803cc44569b93c75372d379289c009f3379bbedaa5efbd",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "ja",
+      "kind": "android",
+      "index": 1,
+      "site_path": "ja/1.png",
+      "sha256": "d9809c024d766a2f0d17125c18d437ae8e08b77d8ac3f6e13a0914906de3a1fe",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "ja",
+      "kind": "android",
+      "index": 2,
+      "site_path": "ja/2.png",
+      "sha256": "d38f424c92e17ed02164d51306a217d10783e2f89b830b9d310736b086e2846f",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "ja",
+      "kind": "android",
+      "index": 3,
+      "site_path": "ja/3.png",
+      "sha256": "790a9e29b193e782c93a12d727ccb2bdfc3ef96807e750f43c178e1de352ee0d",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "ja",
+      "kind": "android",
+      "index": 4,
+      "site_path": "ja/4.png",
+      "sha256": "74931d1d94ebdfdfc07321dd4f1c55d7226c2971a452118e319bfd0ce681485b",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "ja",
+      "kind": "android",
+      "index": 5,
+      "site_path": "ja/5.png",
+      "sha256": "5fcd577be52cf229d2b531c28e592a8aa58599d653ca38a9aa899e45a200b40e",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "ja",
+      "kind": "android",
+      "index": 6,
+      "site_path": "ja/6.png",
+      "sha256": "d796335d2554c8aa6dec4e8b20520a4a35a6f25ef0b3f94f1dc0054afb5838e5",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "ko",
+      "kind": "android",
+      "index": 1,
+      "site_path": "ko/1.png",
+      "sha256": "5d609e1fe5e76adaa9bb5acbf114401fd8dd1f30b781e299aa1d05e168ca030f",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "ko",
+      "kind": "android",
+      "index": 2,
+      "site_path": "ko/2.png",
+      "sha256": "5af3e4bee7b8f66d2c83b99d90b378fb81115d0eddd181314ad030fd1b19e0de",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "ko",
+      "kind": "android",
+      "index": 3,
+      "site_path": "ko/3.png",
+      "sha256": "ae74ed02af1c3f33e3ff939f73db626cd343878369861c4add6f252f5551298f",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "ko",
+      "kind": "android",
+      "index": 4,
+      "site_path": "ko/4.png",
+      "sha256": "e1f7cc33eb73230815258e31aa8bf9bcc07a4e62242123a4adf7a0320c368a27",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "ko",
+      "kind": "android",
+      "index": 5,
+      "site_path": "ko/5.png",
+      "sha256": "a548f0e5f08eddfd8786427ca877e9df9db1d69920af3529287485ed6ca98985",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "ko",
+      "kind": "android",
+      "index": 6,
+      "site_path": "ko/6.png",
+      "sha256": "f32fbfccc55a74aad603d34c3c299e07a51d01a19557523d0e1a9efbb86c3003",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "android",
+      "index": 1,
+      "site_path": "pt-BR/1.png",
+      "sha256": "4d28a36f4be41f3e125032cc6e6eea165ace52ca0b5af07429131e42adfc7cad",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "android",
+      "index": 2,
+      "site_path": "pt-BR/2.png",
+      "sha256": "f0bf5dc8506ca4ccef7efdd275a4698a36088bc222349b334f076d273ac8eb57",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "android",
+      "index": 3,
+      "site_path": "pt-BR/3.png",
+      "sha256": "e4636545ceb325fd62f83b1018ce575f2c2095001ae43292b580f48120a026cf",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "android",
+      "index": 4,
+      "site_path": "pt-BR/4.png",
+      "sha256": "6af1b3e8e4ae9ee612e764dc10ca18e98f4a1858152af2e2da3ae8c5f107693a",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "android",
+      "index": 5,
+      "site_path": "pt-BR/5.png",
+      "sha256": "01003f43baa46ded1ad758045391c42ac0ae54c51991c35add7f8c88f0c21641",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "pt-BR",
+      "kind": "android",
+      "index": 6,
+      "site_path": "pt-BR/6.png",
+      "sha256": "e1784e4c19eb6a8919a3fe29d87f6bc0cccc0b19b26a24d622344a162b6ac86c",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "zh-Hans",
+      "kind": "android",
+      "index": 1,
+      "site_path": "zh-Hans/1.png",
+      "sha256": "2ffce3057abd4953475e7421d411973d21c13ab3726602f3bcc1bffc3c0da67c",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "zh-Hans",
+      "kind": "android",
+      "index": 2,
+      "site_path": "zh-Hans/2.png",
+      "sha256": "228bcb0083c5fb0de4a05cf078c05eba9a9e0b530a8de74f104a4cc2c4b493c5",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "zh-Hans",
+      "kind": "android",
+      "index": 3,
+      "site_path": "zh-Hans/3.png",
+      "sha256": "e1ca1c9d0838f23f805c4a339ed35d061d0f84d7e0ebfc3eb868384f6b01755d",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "zh-Hans",
+      "kind": "android",
+      "index": 4,
+      "site_path": "zh-Hans/4.png",
+      "sha256": "2e50d573352475b8faaf0464858498772ccd072fe1ab8ec9849959347cec6f14",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "zh-Hans",
+      "kind": "android",
+      "index": 5,
+      "site_path": "zh-Hans/5.png",
+      "sha256": "3dcd95466e35cac7efa4ea7f01da94bdcbdd79a52f9f2e79b70857a5c57ff349",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "zh-Hans",
+      "kind": "android",
+      "index": 6,
+      "site_path": "zh-Hans/6.png",
+      "sha256": "d7256027943fce656defa7b9cb8d06c1bd99fbb76d584c01cb79d48b79299990",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "zh-Hant",
+      "kind": "android",
+      "index": 1,
+      "site_path": "zh-Hant/1.png",
+      "sha256": "038ac78bf3b69cc002bd9212cfabad3051c159dc8303174f0e4ae806604703e1",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "zh-Hant",
+      "kind": "android",
+      "index": 2,
+      "site_path": "zh-Hant/2.png",
+      "sha256": "c9adba34264d9cd242f7aee00723fa0fa66f033e5ab35023529ff9885721a10d",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "zh-Hant",
+      "kind": "android",
+      "index": 3,
+      "site_path": "zh-Hant/3.png",
+      "sha256": "c8bfde4832a5db0cd7650d891dc106e5796bc63c6114618ced77da4bfe5d244c",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "zh-Hant",
+      "kind": "android",
+      "index": 4,
+      "site_path": "zh-Hant/4.png",
+      "sha256": "76247c73efcf95a44e258b9103e4dc9d32308f8bc60db58675cbeb1d94225ae8",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "zh-Hant",
+      "kind": "android",
+      "index": 5,
+      "site_path": "zh-Hant/5.png",
+      "sha256": "148057891faaa0b005cb7c7ffe74f90fc56d535ae14a41bc58f496a158eab638",
+      "size": [
+        1080,
+        2160
+      ]
+    },
+    {
+      "locale": "zh-Hant",
+      "kind": "android",
+      "index": 6,
+      "site_path": "zh-Hant/6.png",
+      "sha256": "8cfa441f427afce1b41402cdc965c9e9b3eeb9f1e723b087c2a05115fb4db5c9",
+      "size": [
+        1080,
+        2160
+      ]
+    }
+  ]
+}
