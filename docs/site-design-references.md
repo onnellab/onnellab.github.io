@@ -52,6 +52,12 @@ Reviewed on 2026-11-29. Rectangle Field Void uses small marks around an open are
 
 The gallery license permits generated outputs in commercial work. Offering the patterns as reusable assets or selectable templates requires separate permission. Check rights separately for the site code and pattern definitions. [Output license](https://bookofshapes.com/license)
 
+### Scrolltide section brief study
+
+Reviewed on 2026-11-30. Scrolltide's public example describes layout, typography, and motion before implementation. When a reference informs an approved section change, put the decision in the adoption note in terms the implementer can verify. Name what the visitor should see first and where the primary action belongs when translated text wraps. For motion, specify the trigger, the visible change, and the resting state with reduced motion or scripting unavailable. For example, keep the real app screenshot and primary link visible at the first paint, then use a short transition for a user-initiated carousel change. [Public brief example](https://www.scrolltide.co/why-scrolltide)
+
+The free gallery is available to study. The read-only MCP searches and retrieves prompts for signed-in Yearly and Lifetime accounts, with up to 40 distinct items per 24 hours including website copies. The paid license allows personal and client websites and restricts redistribution of source templates and prompts and promotional use of preview assets. Use the public example to study how to write a brief for our own implementation. [Free gallery](https://www.scrolltide.co/free) · [MCP access](https://www.scrolltide.co/mcp) · [License terms](https://www.scrolltide.co/terms)
+
 ## Deliberately excluded from the public site defaults
 
 | Source | Decision | Reason |
