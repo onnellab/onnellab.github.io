@@ -113,4 +113,6 @@ Do not import Flutter-specific component rules into Astro or force web pages to 
 6. Run `npm run build`, `npm run check:i18n-quality`, and applicable Playwright checks (including `npx playwright test` for product presentation changes, per the existing contract). A passing build alone is **not** visual approval.
 7. Report the affected pages, concrete before/after UX finding, tests actually run, unverified checks, and remaining risks. Use the repository's main-branch commit/push workflow; do not create a PR by default.
 
+For a substantial visual revision, capture the affected section in the browser before editing. Compare it with the revised section at the same route, viewport, locale, and interaction state. For example, select the same app in the homepage carousel in both captures. Record the visible difference that matters for the page's main action, such as a download link that stays visible when the headline wraps. [Taste Skill browser review reference](https://github.com/Leonxlnx/taste-skill/blob/952435f63acece7d2fcb4b4d3c1786c1c43603e0/README.md#how-25-works)
+
 **Stop** rather than silently expanding scope if an improvement requires an unapproved site redesign, a framework change, a new data claim, fabricated imagery, inaccessible interaction, or a change to product/legal authority.
