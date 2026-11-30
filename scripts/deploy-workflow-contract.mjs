@@ -32,6 +32,16 @@ test('historical translated image rendering and browser checks precede Pages upl
   assert.ok(workflow.indexOf('Verify localized blog diagrams') < workflow.indexOf('- name: Upload Pages artifact'));
 });
 
+test('font installation can fail over between independent HTTPS mirrors without weakening apt verification', () => {
+  const install = workflow.split('      - name: Install existing blog raster renderer and locale fonts\n')[1]?.split('\n      - name:')[0];
+  assert.ok(install, 'The renderer and locale fonts must still be installed');
+  const mirrors = [...install.matchAll(/https:\/\/([^/'\s]+)\/ubuntu\//g)].map(match => match[1]);
+  assert.ok(new Set(mirrors).size >= 2, 'One unavailable mirror must not block every package download');
+  assert.ok(mirrors.every(host => !host.endsWith('ubuntu.com')), 'Both mirrors must be independent of the failing Canonical endpoint');
+  assert.match(install, /APT::Update::Error-Mode=any/, 'Missing package indexes must fail the step');
+  assert.doesNotMatch(install, /--allow-unauthenticated|trusted=yes|AllowInsecureRepositories|continue-on-error|\|\| true/);
+});
+
 
 test('reviewed artwork and visual regression gates run on the existing runner before Pages upload', () => {
   assert.match(workflow, /run: npm run test:artwork/);
