@@ -2003,5 +2003,112 @@
       }
     },
     "internalGitHubUrl": ""
+  },
+  {
+    "appSlug": "vaultxt",
+    "appName": "VaultXT",
+    "version": "2.0.3",
+    "tag": "v2.0.3",
+    "platform": "Android",
+    "releasedDate": "2026-11-28",
+    "title": "VaultXT v2.0.3 (Android)",
+    "summary": "Changes in VaultXT 2.0.3.",
+    "summaryKo": "VaultXT 2.0.3 버전의 변경 사항이에요.",
+    "changes": [
+      "Undoing Paste All in a large document restores previously saved edits. You can retry if saving the restored document fails.",
+      "Text is preserved more reliably when saving, reopening or splitting large files.",
+      "Pro lets you keep unlimited snapshots or set a retention limit.",
+      "Files you create or import stay available in the Library if adding them to a folder fails."
+    ],
+    "changesKo": [
+      "대용량 문서의 전체 붙여넣기를 실행취소하면 이전에 저장한 편집까지 복원해요. 복원 중 저장에 실패해도 다시 시도할 수 있어요.",
+      "큰 파일을 저장하거나 다시 열고 나눌 때 텍스트를 더 안정적으로 보존해요.",
+      "Pro에서 스냅샷을 개수 제한 없이 보관하거나 보관 개수를 정할 수 있어요.",
+      "폴더 분류에 실패해도 생성하거나 가져온 파일을 문서함에서 열 수 있어요."
+    ],
+    "localizations": {
+      "ko": {
+        "summary": "VaultXT 2.0.3 버전의 변경 사항이에요.",
+        "changes": [
+          "대용량 문서의 전체 붙여넣기를 실행취소하면 이전에 저장한 편집까지 복원해요. 복원 중 저장에 실패해도 다시 시도할 수 있어요.",
+          "큰 파일을 저장하거나 다시 열고 나눌 때 텍스트를 더 안정적으로 보존해요.",
+          "Pro에서 스냅샷을 개수 제한 없이 보관하거나 보관 개수를 정할 수 있어요.",
+          "폴더 분류에 실패해도 생성하거나 가져온 파일을 문서함에서 열 수 있어요."
+        ]
+      },
+      "en": {
+        "summary": "Changes in VaultXT 2.0.3.",
+        "changes": [
+          "Undoing Paste All in a large document restores previously saved edits. You can retry if saving the restored document fails.",
+          "Text is preserved more reliably when saving, reopening or splitting large files.",
+          "Pro lets you keep unlimited snapshots or set a retention limit.",
+          "Files you create or import stay available in the Library if adding them to a folder fails."
+        ]
+      },
+      "ja": {
+        "summary": "VaultXT 2.0.3の変更点です。",
+        "changes": [
+          "大容量文書の「全体貼り付け」を取り消すと、保存済みの編集内容も復元されます。復元時の保存に失敗した場合は、もう一度試せます。",
+          "大きなファイルの保存、再読み込み、分割時にテキストがより確実に保持されます。",
+          "Proでは、スナップショットを無制限に保存するか、保存する件数を設定できます。",
+          "フォルダへの振り分けに失敗しても、作成・インポートしたファイルはライブラリから開けます。"
+        ]
+      },
+      "zh-Hans": {
+        "summary": "VaultXT 2.0.3 的更新内容。",
+        "changes": [
+          "撤销大文档的全部粘贴时，也会恢复之前已保存的编辑。如果恢复后保存失败，可以重试。",
+          "保存、重新打开或拆分大文件时，文本保留得更可靠。",
+          "Pro 可不限数量地保留快照，也可以设置保留数量。",
+          "如果添加到文件夹失败，仍可从文档库打开已创建或导入的文件。"
+        ]
+      },
+      "zh-Hant": {
+        "summary": "VaultXT 2.0.3 的更新內容。",
+        "changes": [
+          "復原大型文件的全部貼上時，也會還原先前已儲存的編輯。若還原後儲存失敗，可以重試。",
+          "儲存、重新開啟或分割大型檔案時，能更可靠地保留文字。",
+          "Pro 可不限數量保留快照，也可設定保留數量。",
+          "若加入資料夾失敗，仍可從文件庫開啟已建立或匯入的檔案。"
+        ]
+      },
+      "pt-BR": {
+        "summary": "Novidades do VaultXT 2.0.3.",
+        "changes": [
+          "Ao desfazer a colagem de todo o conteúdo de um documento grande, as edições salvas também são restauradas. Se o salvamento falhar, você pode tentar de novo.",
+          "O texto é preservado com mais segurança ao salvar, reabrir ou dividir arquivos grandes.",
+          "No Pro, guarde quantos instantâneos quiser ou defina um limite.",
+          "Arquivos criados ou importados continuam disponíveis na biblioteca se não for possível adicioná-los a uma pasta."
+        ]
+      },
+      "de": {
+        "summary": "Neuerungen in VaultXT 2.0.3.",
+        "changes": [
+          "Beim Rückgängigmachen von „Alles einfügen“ in großen Dokumenten werden auch gespeicherte Änderungen wiederhergestellt. Schlägt das Speichern fehl, kannst du es erneut versuchen.",
+          "Texte bleiben beim Speichern, erneuten Öffnen und Teilen großer Dateien zuverlässiger erhalten.",
+          "Mit Pro kannst du unbegrenzt Snapshots speichern oder ein Limit festlegen.",
+          "Neue oder importierte Dateien bleiben in der Bibliothek verfügbar, wenn das Ablegen in einem Ordner fehlschlägt."
+        ]
+      },
+      "fr": {
+        "summary": "Nouveautés de VaultXT 2.0.3.",
+        "changes": [
+          "Annuler « Tout coller » dans un document volumineux restaure aussi les modifications déjà enregistrées. Si l’enregistrement échoue, vous pouvez réessayer.",
+          "Le texte est mieux préservé lors de l’enregistrement, de la réouverture ou du découpage de fichiers volumineux.",
+          "Avec Pro, conservez autant d’instantanés que vous voulez ou fixez une limite.",
+          "Les fichiers créés ou importés restent accessibles dans la bibliothèque si leur ajout à un dossier échoue."
+        ]
+      },
+      "es": {
+        "summary": "Novedades de VaultXT 2.0.3.",
+        "changes": [
+          "Al deshacer el pegado de todo el contenido en un documento grande, también se recuperan las ediciones guardadas. Si falla el guardado, puedes volver a intentarlo.",
+          "El texto se conserva mejor al guardar, reabrir o dividir archivos grandes.",
+          "Con Pro puedes guardar instantáneas sin límite o fijar un máximo.",
+          "Los archivos creados o importados siguen disponibles en la biblioteca si no se pueden añadir a una carpeta."
+        ]
+      }
+    },
+    "internalGitHubUrl": ""
   }
 ]
