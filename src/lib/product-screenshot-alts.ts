@@ -193,63 +193,72 @@ const screenshotAltCopy = {
       'Melivra local music library with song lists and album covers',
       'Melivra long-track playback screen with bookmarks and resume controls',
       'Melivra playlist management screen for organizing local music',
-      'Melivra theme and playback settings screen'
+      'Melivra theme and playback settings screen',
+      'Melivra Vinyl Ripple player with a spinning record and ripples that follow the music'
     ],
     ko: [
       '최근 앨범과 이어듣기를 보여주는 Melivra 홈 화면',
       '곡 목록과 앨범 커버를 보여주는 Melivra 로컬 음악 라이브러리 화면',
       '북마크와 이어듣기 기능이 있는 Melivra 긴 트랙 재생 화면',
       '로컬 음악을 정리하는 Melivra 플레이리스트 관리 화면',
-      '테마와 재생 옵션을 관리하는 Melivra 설정 화면'
+      '테마와 재생 옵션을 관리하는 Melivra 설정 화면',
+      '음악에 맞춰 레코드에서 파문이 퍼지는 Melivra 레코드 파문 재생 화면'
     ],
     ja: [
       '最近のアルバムと再開再生を表示するMelivraホーム画面',
       '曲リストとアルバムカバーを表示するMelivraローカル音楽ライブラリ画面',
       'ブックマークと再開再生を使えるMelivra長時間トラック再生画面',
       'ローカル音楽を整理するMelivraプレイリスト管理画面',
-      'テーマと再生オプションを管理するMelivra設定画面'
+      'テーマと再生オプションを管理するMelivra設定画面',
+      '音楽に合わせて波紋が広がるMelivraの「レコードと波紋」再生画面'
     ],
     'zh-Hans': [
       '显示最近专辑与继续播放的 Melivra 首页',
       '以歌曲列表和专辑封面浏览本地音乐的 Melivra 音乐库界面',
       '带书签和继续播放控制的 Melivra 长音轨播放界面',
       '整理本地音乐的 Melivra 播放列表管理界面',
-      '管理主题和播放选项的 Melivra 设置界面'
+      '管理主题和播放选项的 Melivra 设置界面',
+      '唱片旋转、涟漪随音乐荡开的 Melivra 黑胶涟漪播放界面'
     ],
     'zh-Hant': [
       '顯示最近專輯與繼續播放的 Melivra 首頁',
       '以歌曲清單和專輯封面瀏覽本機音樂的 Melivra 音樂庫畫面',
       '具備書籤與繼續播放控制的 Melivra 長音軌播放畫面',
       '整理本機音樂的 Melivra 播放清單管理畫面',
-      '管理主題與播放選項的 Melivra 設定畫面'
+      '管理主題與播放選項的 Melivra 設定畫面',
+      '唱片旋轉、漣漪隨音樂盪開的 Melivra 黑膠漣漪播放畫面'
     ],
     'pt-BR': [
       'Tela inicial do Melivra com álbuns recentes e retomada da reprodução',
       'Biblioteca local do Melivra com listas de músicas e capas de álbuns',
       'Tela de reprodução de faixas longas do Melivra com marcadores e retomada',
       'Tela do Melivra para criar e organizar playlists locais',
-      'Tela de configurações do Melivra para tema e reprodução'
+      'Tela de configurações do Melivra para tema e reprodução',
+      'Player do Melivra no modo “Vinil com ondas”, com disco girando e ondas no ritmo da música'
     ],
     de: [
       'Melivra-Startseite mit zuletzt verwendeten Alben und Wiedergabefortsetzung',
       'Lokale Melivra-Musikbibliothek mit Titellisten und Albumcovern',
       'Melivra-Wiedergabe langer Tracks mit Lesezeichen und Fortsetzen-Funktion',
       'Melivra-Playlistverwaltung zum Organisieren lokaler Musik',
-      'Melivra-Einstellungen für Darstellung und Wiedergabe'
+      'Melivra-Einstellungen für Darstellung und Wiedergabe',
+      'Melivra-Player im Modus „Schallplatte mit Wellen“ mit drehender Platte und Wellen zur Musik'
     ],
     fr: [
       'Écran d’accueil de Melivra avec albums récents et reprise de lecture',
       'Bibliothèque musicale locale de Melivra avec listes de titres et pochettes',
       'Lecture de piste longue dans Melivra avec marque-pages et reprise',
       'Écran Melivra de gestion des playlists de musique locale',
-      'Écran des réglages Melivra pour le thème et la lecture'
+      'Écran des réglages Melivra pour le thème et la lecture',
+      'Lecteur Melivra en mode « Vinyle et ondes » avec un disque qui tourne et des ondes au rythme de la musique'
     ],
     es: [
       'Pantalla de inicio de Melivra con álbumes recientes y reanudación de reproducción',
       'Biblioteca de música local de Melivra con listas de canciones y portadas',
       'Pantalla de Melivra para pistas largas con marcadores y reanudación',
       'Pantalla de Melivra para crear y organizar listas de reproducción locales',
-      'Pantalla de ajustes de Melivra para tema y reproducción'
+      'Pantalla de ajustes de Melivra para tema y reproducción',
+      'Reproductor de Melivra en modo “Vinilo con ondas”, con un disco girando y ondas al ritmo de la música'
     ]
   },
   papira: {
