@@ -872,6 +872,135 @@
     "internalGitHubUrl": ""
   },
   {
+    "appSlug": "melivra",
+    "appName": "Melivra",
+    "version": "1.1.2",
+    "tag": "v1.1.2",
+    "platform": "Android",
+    "releasedDate": "2026-12-01",
+    "title": "Melivra v1.1.2 (Android)",
+    "summary": "Changes in Melivra 1.1.2.",
+    "summaryKo": "Melivra 1.1.2 버전의 변경 사항이에요.",
+    "changes": [
+      "New Harmony: layer the current song over itself as a canon, or mash it up with a queued song in matching tempo and key.",
+      "New Vinyl Ripple view: a spinning record sends out ripples with your music.",
+      "Cover Aura adds a Prism flow style plus motion speed and opacity settings.",
+      "Damaged MP3s play up to the damaged point, with a notice.",
+      "Your headset's play button resumes the last queue even after the app closes.",
+      "Better tablet and landscape layouts, Pro purchase checks and playback stability."
+    ],
+    "changesKo": [
+      "새 기능 ‘하모니’: 지금 듣는 곡을 몇 마디 늦게 겹쳐 캐논으로 듣거나, 대기열의 다른 곡과 박자·키를 맞춘 매시업으로 들을 수 있어요.",
+      "플레이어 보기에 ‘레코드 파문’을 더했어요. 돌아가는 레코드에서 음악에 맞춰 파문이 퍼져요.",
+      "커버 오라에 ‘프리즘 흐름’ 스타일과 움직임 속도·투명도 설정을 더했어요.",
+      "손상된 MP3는 재생할 수 있는 지점까지 재생하고 알려 줘요.",
+      "앱이 종료된 뒤에도 이어폰의 재생 버튼으로 마지막 대기열을 이어 들을 수 있어요.",
+      "태블릿과 가로 화면의 플레이어 배치, Pro 구매 상태 확인, 재생 안정성을 개선했어요."
+    ],
+    "localizations": {
+      "ko": {
+        "summary": "Melivra 1.1.2 버전의 변경 사항이에요.",
+        "changes": [
+          "새 기능 ‘하모니’: 지금 듣는 곡을 몇 마디 늦게 겹쳐 캐논으로 듣거나, 대기열의 다른 곡과 박자·키를 맞춘 매시업으로 들을 수 있어요.",
+          "플레이어 보기에 ‘레코드 파문’을 더했어요. 돌아가는 레코드에서 음악에 맞춰 파문이 퍼져요.",
+          "커버 오라에 ‘프리즘 흐름’ 스타일과 움직임 속도·투명도 설정을 더했어요.",
+          "손상된 MP3는 재생할 수 있는 지점까지 재생하고 알려 줘요.",
+          "앱이 종료된 뒤에도 이어폰의 재생 버튼으로 마지막 대기열을 이어 들을 수 있어요.",
+          "태블릿과 가로 화면의 플레이어 배치, Pro 구매 상태 확인, 재생 안정성을 개선했어요."
+        ]
+      },
+      "en": {
+        "summary": "Changes in Melivra 1.1.2.",
+        "changes": [
+          "New Harmony: layer the current song over itself as a canon, or mash it up with a queued song in matching tempo and key.",
+          "New Vinyl Ripple view: a spinning record sends out ripples with your music.",
+          "Cover Aura adds a Prism flow style plus motion speed and opacity settings.",
+          "Damaged MP3s play up to the damaged point, with a notice.",
+          "Your headset's play button resumes the last queue even after the app closes.",
+          "Better tablet and landscape layouts, Pro purchase checks and playback stability."
+        ]
+      },
+      "ja": {
+        "summary": "Melivra 1.1.2の変更点です。",
+        "changes": [
+          "新機能「ハーモニー」：再生中の曲を数小節遅らせて重ねるカノンや、キューの別の曲とテンポとキーを合わせたマッシュアップを楽しめます。",
+          "プレーヤーの表示に「レコードと波紋」を追加しました。回るレコードから音楽に合わせて波紋が広がります。",
+          "カバーオーラに「プリズムフロー」スタイルと、動きの速さ・不透明度の設定を追加しました。",
+          "破損したMP3は再生できる位置まで再生し、お知らせします。",
+          "アプリが終了した後でも、イヤホンの再生ボタンで前回のキューの続きを再生できます。",
+          "タブレットと横向き画面のプレーヤーのレイアウト、Proの購入状況の確認、再生の安定性を改善しました。"
+        ]
+      },
+      "zh-Hans": {
+        "summary": "Melivra 1.1.2 的更新内容。",
+        "changes": [
+          "新功能“和声”：可将当前歌曲延后几小节再叠加一遍形成卡农，或与队列中的另一首歌对齐速度和调性制作混搭。",
+          "播放器新增“黑胶涟漪”视图：旋转的黑胶唱片随音乐泛起涟漪。",
+          "封面光晕新增“棱镜流光”样式，以及动态速度和不透明度设置。",
+          "损坏的 MP3 会播放到可播放的位置并提示你。",
+          "即使应用已关闭，也可以用耳机的播放键继续播放上次的队列。",
+          "改进了平板和横屏下的播放器布局、Pro 购买状态检查和播放稳定性。"
+        ]
+      },
+      "zh-Hant": {
+        "summary": "Melivra 1.1.2 的更新內容。",
+        "changes": [
+          "新功能「和聲」：可將目前歌曲延後幾小節再疊加一遍形成卡農，或與佇列中的另一首歌對齊速度和調性製作混搭。",
+          "播放器新增「黑膠漣漪」檢視：旋轉的黑膠唱片隨音樂泛起漣漪。",
+          "封面光暈新增「稜鏡流光」樣式，以及動態速度和不透明度設定。",
+          "損壞的 MP3 會播放到可播放的位置並提示你。",
+          "即使 App 已關閉，也能用耳機的播放鍵繼續播放上次的佇列。",
+          "改善平板和橫向畫面的播放器版面、Pro 購買狀態確認和播放穩定性。"
+        ]
+      },
+      "pt-BR": {
+        "summary": "Novidades do Melivra 1.1.2.",
+        "changes": [
+          "Novo: Harmonia. Sobreponha a música a ela mesma em cânone ou faça um mashup com outra da fila, com andamento e tom ajustados.",
+          "Nova visualização Vinil com ondas: um disco girando espalha ondas com a música.",
+          "A Aura da capa ganha o estilo Fluxo prismático e ajustes de velocidade e opacidade.",
+          "MP3s danificados tocam até onde for possível, com aviso.",
+          "O play do fone retoma a última fila com o app fechado.",
+          "Melhor layout em tablets e na horizontal, compras Pro e reprodução mais estáveis."
+        ]
+      },
+      "de": {
+        "summary": "Neuerungen in Melivra 1.1.2.",
+        "changes": [
+          "Neu: Harmonie. Den Song als Kanon überlagern oder als Mashup mit einem Song der Warteschlange mixen, passend in Tempo und Tonart.",
+          "Neue Ansicht „Schallplatte mit Wellen“: Wellen breiten sich zur Musik aus.",
+          "Cover-Aura: neuer Stil „Prismenfluss“, Tempo und Deckkraft.",
+          "Beschädigte MP3s spielen mit Hinweis bis zur Schadstelle.",
+          "Die Play-Taste am Headset setzt die letzte Warteschlange auch nach dem Schließen fort.",
+          "Besseres Tablet- und Querformat-Layout, stabilere Pro-Käufe und Wiedergabe."
+        ]
+      },
+      "fr": {
+        "summary": "Nouveautés de Melivra 1.1.2.",
+        "changes": [
+          "Nouveau : Harmonie. Superposez le morceau à lui-même en canon ou mixez-le avec un morceau de la file, tempo et tonalité accordés.",
+          "Nouvel affichage Vinyle et ondes : un disque qui tourne émet des ondes avec la musique.",
+          "Halo de la pochette : style Flux prismatique, vitesse et opacité.",
+          "MP3 endommagés lus jusqu’au défaut, avec un avis.",
+          "Le bouton lecture du casque reprend la dernière file, app fermée.",
+          "Mise en page tablette et paysage améliorée, achats Pro et lecture plus fiables."
+        ]
+      },
+      "es": {
+        "summary": "Novedades de Melivra 1.1.2.",
+        "changes": [
+          "Nuevo: Armonía. Superpón la canción a sí misma en canon o haz un mashup con otra de la cola con tempo y tonalidad ajustados.",
+          "Nueva vista Vinilo con ondas: un disco que gira esparce ondas con la música.",
+          "El aura de la portada suma el estilo Flujo prismático, velocidad y opacidad.",
+          "Los MP3 dañados suenan hasta el punto dañado, con aviso.",
+          "El play de los auriculares retoma la última cola con la app cerrada.",
+          "Mejor diseño en tableta y horizontal; compras Pro y reproducción más estables."
+        ]
+      }
+    },
+    "internalGitHubUrl": ""
+  },
+  {
     "appSlug": "papira",
     "appName": "Papira",
     "version": "1.0",
@@ -2009,9 +2138,9 @@
     "appName": "VaultXT",
     "version": "2.0.3",
     "tag": "v2.0.3",
-    "platform": "Android",
-    "releasedDate": "2026-11-28",
-    "title": "VaultXT v2.0.3 (Android)",
+    "platform": "iOS · Android",
+    "releasedDate": "2026-12-01",
+    "title": "VaultXT v2.0.3 (iOS · Android)",
     "summary": "Changes in VaultXT 2.0.3.",
     "summaryKo": "VaultXT 2.0.3 버전의 변경 사항이에요.",
     "changes": [
