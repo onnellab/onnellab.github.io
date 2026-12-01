@@ -52,6 +52,21 @@ const planners = [
   },
 ];
 
+const webuddingEditions = [
+  {
+    slug: 'hachana-squad-stickers-vol-02',
+    title: '하찮은 동물단 스티커 Vol.02 — 72 stickers',
+    details: '6,000원 · 개별 PNG 72장 + A4 시트 4장 + 스티커북 19쪽',
+    productUrl: 'https://webudding.com/store/product/detail/35379/',
+  },
+  {
+    slug: 'hachana-squad-2027-2028-planner',
+    title: '하찮은 동물단 2027–2028 다이어리 — 86 pages',
+    details: '12,000원 · 주간 53장 · 먼슬리 · 데일리',
+    productUrl: 'https://webudding.com/store/product/detail/35308/',
+  },
+];
+
 const stickers = [
   { slug: 'cozy-winter-stickers', title: 'Cozy Winter', alt: 'Snowman, gingerbread person, and penguin stickers.' },
   { slug: 'cozy-study-desk-stickers', title: 'Cozy Study & Desk', alt: 'Book, pencil, and desk lamp stickers.' },
@@ -167,6 +182,22 @@ const stickers = [
                   />
                   <span>{sticker.title} <span aria-hidden="true">↗</span></span>
                 </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+        <section class="webudding-collection" aria-labelledby="webudding-title">
+          <div class="section-heading">
+            <h3 id="webudding-title">Korean editions · Webudding</h3>
+            <p>The same files with Korean pages and Korean pricing, sold in won on Webudding.</p>
+          </div>
+          <ul class="webudding-list">
+            {webuddingEditions.map((edition) => (
+              <li>
+                <a class="text-link" href={edition.productUrl} aria-label={`View ${edition.title} on Webudding`}>
+                  {edition.title} <span aria-hidden="true">↗</span>
+                </a>
+                <span class="webudding-details">{edition.details}</span>
               </li>
             ))}
           </ul>
@@ -334,6 +365,11 @@ const stickers = [
   .sticker-grid a { display: flex; flex-direction: column; height: 100%; border: 1px solid var(--rule); border-radius: .45rem; background: #fbf8f2; font-size: .92rem; font-weight: 650; }
   .sticker-grid a > span { display: flex; align-items: center; justify-content: space-between; gap: .6rem; flex: 1; padding: .5rem .65rem; min-height: 44px; }
   .sticker-grid img { width: 100%; border-radius: .4rem .4rem 0 0; border-bottom: 1px solid var(--rule); }
+
+  .webudding-collection { margin-top: clamp(2.4rem, 6vw, 4.6rem); }
+  .webudding-list { display: grid; gap: .55rem; padding: 0; margin: 0; list-style: none; }
+  .webudding-list li { display: grid; gap: .1rem; border-top: 1px solid var(--rule); padding-top: .55rem; }
+  .webudding-details { color: var(--muted); font-size: .85rem; }
 
   .design-notes { background: #eae2d4; border-block: 1px solid var(--rule); }
   .notes-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .78fr); gap: clamp(1.8rem, 6vw, 7rem); align-items: center; padding-block: clamp(2.5rem, 7vw, 5rem); }
