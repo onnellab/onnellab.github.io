@@ -1,7 +1,7 @@
 # Lunary major observances, schema 1
 
-This versioned, read-only data supplement contains 29 selected annual observances:
-14 Korean national/family observances and 15 international public-interest days.
+This versioned, read-only data supplement contains 30 selected annual observances:
+15 Korean national/family observances and 15 international public-interest days.
 The supported date-rule window is 2026–2035. It is not a complete global calendar.
 National/family coverage outside South Korea and cultural/religious catalogues are
 not provided by this version. International entries are optional display labels,
@@ -35,6 +35,11 @@ UN-licensed data, an endorsed product or blanket permission to republish source
 websites. Do not expand it by copying protected descriptions or artwork.
 https://www.un.org/en/about-us/terms-of-use
 https://www.un.org/en/observances/list-days-weeks
+
+The 12·3 국민주권의 날 entry applies from 2026 under Presidential Decree No. 36862:
+https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292035
+It is a government observance, not a public holiday. Other observances on the
+same civil date retain their own identifiers.
 
 ## Delivery and maintenance
 

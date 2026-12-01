@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026-10-20.1",
+  "version": "2026-12-01.1",
   "coverage": {
     "firstYear": 2026,
     "lastYear": 2035,
@@ -368,6 +368,32 @@
       },
       "sourceUrl": "https://www.law.go.kr/LSW/flDownload.do?bylClsCd=110201&flSeq=156961859&gubun=",
       "verifiedOn": "2026-10-20"
+    },
+    {
+      "id": "kr.december_3_popular_sovereignty_day",
+      "countries": [
+        "KR"
+      ],
+      "category": "national",
+      "rule": {
+        "type": "fixed",
+        "month": 12,
+        "day": 3
+      },
+      "validFromYear": 2026,
+      "names": {
+        "ko": "12·3 국민주권의 날",
+        "en": "December 3 Popular Sovereignty Day",
+        "ja": "12・3国民主権の日",
+        "zh_Hant": "12・3國民主權日",
+        "zh_Hans": "12・3人民主权日",
+        "pt_BR": "Dia da Soberania Popular de 3 de Dezembro",
+        "de": "3. Dezember: Tag der Volkssouveränität",
+        "fr": "Journée de la souveraineté populaire du 3 décembre",
+        "es": "Día de la Soberanía Popular del 3 de Diciembre"
+      },
+      "sourceUrl": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292035",
+      "verifiedOn": "2026-12-01"
     },
     {
       "id": "international.education_day",
