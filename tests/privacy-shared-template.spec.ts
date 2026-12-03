@@ -34,6 +34,8 @@ for (const { code, segment } of locales) {
       if (app === 'melivra') {
         await expect(main).toContainText(/AI|KI|IA|\u4eba\u5de5\u667a\u80fd|\u6587\u5b57\u8d77\u3053\u3057/i);
         const processing = main.locator('section').nth(2);
+        await expect(processing.locator('li')).toHaveCount(5);
+        await expect(processing).toContainText('URI');
         for (const provider of ['OpenAI', 'Microsoft Azure Translator', 'Anthropic']) {
           await expect(processing).toContainText(provider);
         }
@@ -118,11 +120,13 @@ test('Combina describes its data flow and all nine canonical routes appear in th
   }
 });
 
-test('Combina policies fit a narrow screen with enlarged text', async ({ page }) => {
-  await page.setViewportSize({ width: 320, height: 720 });
-  for (const segment of ['de/', 'fr/', 'ja/', 'zh-hans/', 'zh-hant/']) {
-    await page.goto(`/privacy/combina/${segment}`);
-    await page.addStyleTag({ content: '.privacy-shell p, .privacy-shell li { font-size: 32px !important; }' });
-    expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(1);
-  }
-});
+for (const app of ['combina', 'melivra']) {
+  test(`${app} policies fit a narrow screen with enlarged text`, async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 720 });
+    for (const segment of ['de/', 'fr/', 'ja/', 'zh-hans/', 'zh-hant/']) {
+      await page.goto(`/privacy/${app}/${segment}`);
+      await page.addStyleTag({ content: '.privacy-shell p, .privacy-shell li { font-size: 32px !important; }' });
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(1);
+    }
+  });
+}

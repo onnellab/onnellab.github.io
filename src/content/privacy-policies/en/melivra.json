@@ -32,7 +32,7 @@
           "kind": "list",
           "items": [
             "Library browsing and ordinary audio playback occur on the device without uploading the audio.",
-            "AI transcript or translation processing starts only after the user selects audio and approves the disclosed credit estimate and upload."
+            "When you request an AI credit estimate, Melivra sends installation and file information described below before asking you to approve the upload. Melivra uploads the source audio and starts transcription or translation only after you approve."
           ]
         }
       ]
@@ -43,15 +43,16 @@
         {
           "kind": "list",
           "items": [
-            "Server-issued identifier linked to the app installation",
+            "Server-issued identifier linked to the app installation, the installation key identifier, and platform integrity evidence",
+            "Information used for the AI credit estimate, including the track identifier (which may be the file path or content URI), duration, size, and selected processing options",
             "The selected audio file for an approved AI job",
-            "Store product and transaction identifiers used to verify AI credit purchases",
+            "Store product and transaction identifiers and purchase tokens used to verify AI credit purchases",
             "AI job status, credit ledger entries, transcripts, translations, and generated result metadata"
           ]
         },
         {
           "kind": "paragraph",
-          "value": "This data is used only to verify purchases, maintain the AI credit balance, process the requested transcript or translation, return the result, prevent duplicate grants, and handle operational support. For transcription, Melivra’s server sends the selected audio to OpenAI’s transcription service. For translation, the server sends the transcript text needed for that request to Microsoft Azure Translator or, where enabled for the selected translation mode, to Anthropic. Microsoft Azure Translator can also be used if Anthropic processing fails."
+          "value": "This data is used only to verify the app installation, calculate AI credit estimates, verify purchases, maintain the AI credit balance, process the requested transcript or translation, return the result, prevent duplicate grants, and handle operational support. For transcription, Melivra’s server sends the selected audio to OpenAI’s transcription service. For translation, the server sends the transcript text needed for that request to Microsoft Azure Translator or, where enabled for the selected translation mode, to Anthropic. Microsoft Azure Translator can also be used if Anthropic processing fails."
         }
       ]
     },
