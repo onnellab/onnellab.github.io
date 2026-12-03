@@ -34,8 +34,9 @@ for (const { code, segment } of locales) {
       if (app === 'melivra') {
         await expect(main).toContainText(/AI|KI|IA|\u4eba\u5de5\u667a\u80fd|\u6587\u5b57\u8d77\u3053\u3057/i);
         const processing = main.locator('section').nth(2);
-        await expect(processing.locator('li')).toHaveCount(5);
+        await expect(processing.locator('li')).toHaveCount(6);
         await expect(processing).toContainText('URI');
+        await expect(processing).toContainText(/IP/);
         for (const provider of ['OpenAI', 'Microsoft Azure Translator', 'Anthropic']) {
           await expect(processing).toContainText(provider);
         }
