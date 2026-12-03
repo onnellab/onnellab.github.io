@@ -1,6 +1,5 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { createHash } from 'node:crypto';
 import { expect, test } from '@playwright/test';
 import {
   allPrivacyAppSlugs,
@@ -19,14 +18,6 @@ const locales = [
   { code: 'de', suffix: 'de/' }, { code: 'fr', suffix: 'fr/' },
   { code: 'es', suffix: 'es/' }
 ] as const;
-
-// Official canonical HTML immediately before the shared-template migration:
-// onnellab.github.io@18ba64c40390c7949ccca52ca454ebb831f439ce.
-// Its unchanged bytes remain published at both compatibility aliases.
-const originalPolicyBlobs = {
-  en: '4ace764afc07b03e382ae6dfbf153d04920338e0',
-  ko: '9df1a6b3944c02c45205d668934b2f5204966534'
-} as const;
 
 type PolicyElement = { tag: string; text: string };
 function policyElements(document: PolicyDocument): PolicyElement[] {
@@ -71,7 +62,7 @@ test('dynamic app privacy canonical routes have one Astro publishing source', ()
 for (const { code, suffix } of locales) {
   const canonical = `/privacy/segra/${suffix}`;
   test(`Segra ${code}: generated canonical preserves its policy source and nine-language contract`, async ({ page, request }) => {
-    // EN/KO use preserved JSON; the other seven use the existing localized copy.
+    // EN/KO use app-specific JSON; the other seven use app-specific localized copy.
     const policy = getPrivacyPolicyDocument('segra', code);
     const relative = `${canonical.slice(1)}index.html`;
     expect(fs.existsSync(path.join(publicDir, relative))).toBe(false);
@@ -88,7 +79,7 @@ for (const { code, suffix } of locales) {
     await expect(page).toHaveTitle(policy.title);
     await expect(main.locator('header h1')).toHaveText(policy.title);
     await expect(main.locator('header .intro')).toHaveText(policy.intro);
-    expect(policy.updatedAt).toBe('2026-07-30');
+    expect(policy.updatedAt).toBe('2026-12-03');
     await expect(main.locator('header time')).toHaveAttribute('datetime', policy.updatedAt);
     await expect(main.locator('header time')).toHaveText(policy.updatedAt);
     await expect(main.locator('h2')).toHaveText(policy.heading);
@@ -124,53 +115,25 @@ for (const { code, suffix } of locales) {
 
 for (const locale of ['en', 'ko'] as const) {
   const suffix = locale === 'ko' ? 'ko/' : '';
-  const canonical = `/privacy/segra/${suffix}`;
-  test(`Segra ${locale}: both static aliases retain official bytes and all 21 canonical legal elements`, async ({ page, request }) => {
-    const policy = JSON.parse(fs.readFileSync(
-      path.join(root, 'src/content/privacy-policies', locale, 'segra.json'), 'utf8'
-    )) as PolicyDocument;
-    const expectedElements = policyElements(policy);
-    expect(expectedElements).toHaveLength(21);
-    for (const route of [`/apps/segra/privacy/${suffix}`, `/segra/privacy/${suffix}`]) {
-      const relative = `${route.slice(1)}index.html`;
-      const source = fs.readFileSync(path.join(publicDir, relative));
-      const blob = createHash('sha1').update(`blob ${source.length}\0`).update(source).digest('hex');
-      expect(blob, `${route} must preserve the official pre-migration policy bytes`).toBe(originalPolicyBlobs[locale]);
-      expect(fs.readFileSync(path.join(root, 'dist', relative))).toEqual(source);
-      const response = await request.get(route);
-      expect(response.status()).toBe(200);
-      expect(await response.body()).toEqual(source);
+  test(`Historical ${locale} routes publish a redirect to the current canonical policy`, async ({ page, request }) => {
+    for (const app of ['aligna', 'melivra', 'quivra', 'segra', 'tagweaver', 'vaultxt']) {
+      const canonical = `/privacy/${app}/${suffix}`;
+      const paths = [`/apps/${app}/privacy/${suffix}`, `/${app}/privacy/${suffix}`];
+      for (const route of paths) {
+        const relative = `${route.slice(1)}index.html`;
+        expect(fs.existsSync(path.join(publicDir, relative)), route).toBe(false);
+        const response = await request.get(route);
+        expect(response.status()).toBe(200);
+        expect(await response.body()).toEqual(fs.readFileSync(path.join(root, 'dist', relative)));
 
-      await page.goto(route);
-      await expect(page.locator('html')).toHaveAttribute('lang', locale);
-      await expect(page.locator('h1')).toHaveText(policy.title);
-      await expect(page.locator('main')).toContainText('2026-07-30');
-      await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `${siteUrl}${canonical}`);
-      const originalElements = await page.locator('main h3, main p, main li').evaluateAll(nodes => {
-        const firstSection = nodes.findIndex(node => node.tagName === 'H3');
-        return nodes.slice(firstSection).map(node => ({ tag: node.tagName, text: node.textContent ?? '' }));
-      });
-      expect(originalElements).toHaveLength(21);
-      expect(originalElements).toEqual(expectedElements);
-      const alternates = await page.locator('link[rel="alternate"][hreflang]').evaluateAll(nodes =>
-        nodes.map(node => ({ lang: node.getAttribute('hreflang'), href: node.getAttribute('href') }))
-      );
-      expect(alternates).toEqual([
-        { lang: 'en', href: `${siteUrl}/privacy/segra/` },
-        { lang: 'ko', href: `${siteUrl}/privacy/segra/ko/` },
-        { lang: 'x-default', href: `${siteUrl}/privacy/segra/` }
-      ]);
-      const languageLink = page.locator('a.language-link');
-      await expect(languageLink).toHaveCount(1);
-      await expect(languageLink).toHaveText(locale === 'en' ? '한국어' : 'English');
-      await expect(languageLink).toHaveAttribute('href', `${siteUrl}/privacy/segra/${locale === 'en' ? 'ko/' : ''}`);
-
-      await page.goto(canonical);
-      const canonicalElements = await page.locator('main.privacy-shell section h3, main.privacy-shell section p, main.privacy-shell section li')
-        .evaluateAll(nodes => nodes.map(node => ({ tag: node.tagName, text: node.textContent ?? '' })));
-      expect(canonicalElements).toEqual(originalElements);
+        await page.goto(route);
+        await expect(page).toHaveURL(canonical);
+        await expect(page.locator('main.privacy-shell')).toHaveAttribute('data-app-privacy', app);
+        await expect(page.locator('main.privacy-shell')).toHaveAttribute('data-policy-locale', locale);
+        await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `${siteUrl}${canonical}`);
+      }
       const sitemap = await (await request.get('/sitemap.xml')).text();
-      expect(sitemap).not.toContain(`<loc>${siteUrl}${route}</loc>`);
+      for (const route of paths) expect(sitemap).not.toContain(`<loc>${siteUrl}${route}</loc>`);
     }
   });
 }

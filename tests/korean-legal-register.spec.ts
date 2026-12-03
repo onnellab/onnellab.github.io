@@ -37,7 +37,7 @@ test('Korean common terms clause six keeps email inside the sentence, including 
   expect(result.before).toBe('이 약관에 관한 문의는');
   expect(result.after).toBe('으로 보내실 수 있습니다.');
   expect(result.parentText).toBe('이 약관에 관한 문의는 onnellab.app@gmail.com으로 보내실 수 있습니다.');
-  await expect(page.locator('main .updated')).toContainText('2026-10-12');
+  await expect(page.locator('main .updated')).toContainText('2026-12-03');
 });
 
 test('email remains inside the sentence in all five common-terms languages', async ({ page }) => {

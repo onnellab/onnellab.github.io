@@ -4,7 +4,7 @@
   "description": "Privacy Policy for the TagWeaver app.",
   "intro": "This Privacy Policy applies to the TagWeaver app provided by ONNELLAB.",
   "updatedLabel": "Last updated",
-  "updatedAt": "2026-07-30",
+  "updatedAt": "2026-12-03",
   "heading": "Privacy Policy",
   "opening": "TagWeaver values your privacy. This app operates as described below.",
   "sections": [
@@ -13,7 +13,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "TagWeaver does not require registration or sign-in with a name, email address, or phone number. Except for an optional server feature described below, app content and usage history are not transmitted to ONNELLAB."
+          "value": "TagWeaver does not require registration or sign-in with a name, email address, or phone number. App content and usage history are not transmitted to ONNELLAB."
         }
       ]
     },
@@ -23,7 +23,7 @@
         {
           "kind": "list",
           "items": [
-            "MP3 files and metadata that the user explicitly selects",
+            "MP3 and FLAC files selected by the user, including their tags and lyrics",
             "Artwork selected from the photo library or camera",
             "App preferences and purchase entitlement stored on the device"
           ]

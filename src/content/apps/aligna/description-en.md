@@ -51,14 +51,14 @@ Preview the new names before applying your rules. Aligna focuses on renaming, no
 - Build music file names from artist, track number and title
 - Preview new names before applying changes
 
-Files are processed on your device, without accounts, ads or cloud storage. Android can rename selected files; on iOS, a new copy with the chosen name is saved instead of renaming the original directly.
+Files are processed on your device, without accounts, ads or cloud storage. Android can rename selected files. On iOS, Aligna can rename original files selected in Files when iOS grants the required access, including access to the parent folder if prompted. If another app shares only a copy, Aligna saves a new file with the chosen name.
 
 FAQ:
 Q: Which naming rules can I use?
 A: Add dates or sequence numbers, clean spaces and invalid characters, organize photos by capture date, or create music file names from track metadata.
 
 Q: Are original files changed directly?
-A: On Android, selected files can be renamed with your rules. On iOS, files are saved with new names because of system limitations.
+A: On Android, selected files can be renamed with your rules. On iOS, Aligna can rename original files selected in Files when iOS grants the required access, including access to the parent folder if prompted. If another app shares only a copy, Aligna saves a new file with the chosen name.
 
 Q: Can I preview the new file names first?
 A: Yes. Aligna lets you review the names before applying changes.
@@ -100,7 +100,7 @@ Aligna is not a file manager or cloud organizer.
 
 It is a quiet utility focused on making file names clean, consistent, and easy to browse.
 
-On iOS, files are saved with new names due to system limitations. Original files remain unchanged.
+On iOS, Aligna can rename original files selected in Files when iOS grants the required access, including access to the parent folder if prompted. If another app shares only a copy, Aligna saves a new file with the chosen name.
 
 No accounts.
 No ads.

@@ -21,9 +21,8 @@ Melivra, Papira, Lunary or Korean/English-only app policy template.
 into a shared display model. It is a presentation adapter, **not** a blanket policy.
 
 - Eight apps' EN/KO copy: `src/content/privacy-policies/{en,ko}/{app}.json`,
-  extracted without changing policy prose from the former published static HTML.
-  The source update dates are retained. Do not replace these statements with generic
-  wording unless the real app data flow has been reviewed.
+  originally extracted from the former published static HTML. Update the app's
+  revision date in its EN/KO JSON and localized source when its disclosures change.
 - Eight apps' other seven locales: `src/lib/app-privacy-localizations.ts`
   continues to provide localized statements and Melivra's server-specific disclosures.
 - Papira: `src/lib/papira-privacy-copy.ts`, preserving all nine existing versions.
@@ -31,16 +30,19 @@ into a shared display model. It is a presentation adapter, **not** a blanket pol
   documents covering selected videos, local processing and storage, purchases,
   sharing, and the separate website request/analytics context. The privacy hub
   lists Combina independently of any product or store listing.
-- Lunary: `src/lib/lunary-privacy.ts`, preserving Google Calendar and
-  Google API Services User Data Policy / Limited Use language in every locale.
+- Lunary: `src/lib/lunary-privacy.ts`, covering system calendars and Apple Reminders
+  alongside the optional Google Calendar connection. All locales include the
+  Google API Services User Data Policy and Limited Use disclosures.
 - Changes to server, analytics, payments, retention, permissions and data-sharing
   disclosures require **per-product factual verification**, not mechanical mass edits.
 
-The old `/melivra-privacy-policy/` routes have compatibility redirects implemented
-by `src/pages/[...privacyLegacy].astro`, without restoring a Melivra-only page
-folder. They point to the canonical app privacy routes. As this is a static website,
-the redirect uses client-side navigation and a refresh fallback; HTTP 301/308
-redirects require configuration at the hosting layer.
+`src/pages/[...privacyLegacy].astro` redirects the nine old
+`/melivra-privacy-policy/` routes and the English and Korean
+`/{app}/privacy/` and `/apps/{app}/privacy/` routes for Aligna, Melivra, Quivra,
+Segra, TagWeaver, and VaultXT to their current canonical equivalents. Pastenel's
+ClipNest aliases also send readers to the canonical policy. These static redirects
+use a refresh and provide links to their destinations. HTTP 301/308 redirects
+require hosting-layer configuration.
 
 The `/privacy/youtube-manager/` policy is a separate, operator-only Google/YouTube
 OAuth service (ONNELLAB Media Console), not one of the twelve consumer app policies.
@@ -55,6 +57,9 @@ hard-coded map. App product detail privacy links and sitemap URLs keep canonical
 - `npx playwright test tests/privacy-shared-template.spec.ts --project=desktop --project=mobile`
   checks every app/locale, date, headings, language links, overflow, preservation of
   EN/KO statements, and the nine historical Melivra URLs.
+- `npx playwright test tests/privacy-route-ownership.spec.ts` checks publishing
+  ownership and confirms historical English and Korean URLs lead to the current
+  policy in the browser.
 - `npx playwright test tests/papira-i18n.spec.ts tests/lunary-privacy.spec.ts tests/extended-i18n.spec.ts`
   checks product-specific privacy contracts and localized metadata.
 
@@ -63,7 +68,7 @@ hard-coded map. App product detail privacy links and sitemap URLs keep canonical
 Sonary has independent nine-language documents in `src/content/sonary-legal/`.
 Its privacy pages use the same renderer as the other consumer apps. The Sonary
 supplement at `/terms/sonary/` (and each language segment) uses that renderer too,
-and links to the unchanged common ONNELLAB terms. Privacy hubs list Sonary without
+and links to the common ONNELLAB terms. Privacy hubs list Sonary without
 creating a product listing or claiming store availability. Both document families
 are in the sitemap and link to each other.
 

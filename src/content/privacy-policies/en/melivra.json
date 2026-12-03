@@ -4,7 +4,7 @@
   "description": "Privacy Policy for the Melivra app.",
   "intro": "This Privacy Policy applies to the Melivra app provided by ONNELLAB.",
   "updatedLabel": "Last updated",
-  "updatedAt": "2026-07-30",
+  "updatedAt": "2026-12-03",
   "heading": "Privacy Policy",
   "opening": "Melivra values your privacy. This app operates as described below.",
   "sections": [
@@ -43,7 +43,7 @@
         {
           "kind": "list",
           "items": [
-            "An anonymous server-issued subject identifier",
+            "Server-issued identifier linked to the app installation",
             "The selected audio file for an approved AI job",
             "Store product and transaction identifiers used to verify AI credit purchases",
             "AI job status, credit ledger entries, transcripts, translations, and generated result metadata"
@@ -51,7 +51,7 @@
         },
         {
           "kind": "paragraph",
-          "value": "This data is used only to verify purchases, maintain the AI credit balance, process the requested transcript or translation, return the result, prevent duplicate grants, and handle operational support."
+          "value": "This data is used only to verify purchases, maintain the AI credit balance, process the requested transcript or translation, return the result, prevent duplicate grants, and handle operational support. For transcription, Melivra’s server sends the selected audio to OpenAI’s transcription service. For translation, the server sends the transcript text needed for that request to Microsoft Azure Translator or, where enabled for the selected translation mode, to Anthropic. Microsoft Azure Translator can also be used if Anthropic processing fails."
         }
       ]
     },
@@ -78,7 +78,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Uploaded source audio is not retained long-term after result generation. Job, result, transaction-verification, and credit-ledger records may be retained for service delivery, duplicate-payment prevention, accounting, dispute handling, and legal obligations. Deletion questions or requests can be sent to the contact address below."
+          "value": "The server deletes the uploaded source audio after processing and retries cleanup if deletion fails. Job, result, transaction-verification, and credit-ledger records may be retained for service delivery, duplicate-payment prevention, accounting, dispute handling, and legal obligations. Deletion questions or requests can be sent to the contact address below."
         }
       ]
     },

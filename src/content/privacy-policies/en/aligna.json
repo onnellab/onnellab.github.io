@@ -4,7 +4,7 @@
   "description": "Privacy Policy for the Aligna app.",
   "intro": "This Privacy Policy applies to the Aligna app provided by ONNELLAB.",
   "updatedLabel": "Last updated",
-  "updatedAt": "2026-07-30",
+  "updatedAt": "2026-12-03",
   "heading": "Privacy Policy",
   "opening": "Aligna values your privacy. This app operates as described below.",
   "sections": [
@@ -13,7 +13,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Aligna does not require registration or sign-in with a name, email address, or phone number. Except for an optional server feature described below, app content and usage history are not transmitted to ONNELLAB."
+          "value": "Aligna does not require registration or sign-in with a name, email address, or phone number. App content and usage history are not transmitted to ONNELLAB."
         }
       ]
     },
@@ -32,7 +32,7 @@
           "items": [
             "Preview and rename operations occur on the device.",
             "Selected files are not uploaded to an ONNELLAB server.",
-            "On iOS, renamed results are saved as new files; the originals remain unchanged."
+            "On iOS, when you grant access to an original file and any required folder, Aligna can rename the original without changing its contents. When Aligna only receives a copy, it saves a new file with the chosen name."
           ]
         }
       ]

@@ -4,7 +4,7 @@
   "description": "Quivra 앱의 개인정보 처리방침입니다.",
   "intro": "이 개인정보 처리방침은 ONNELLAB이 제공하는 Quivra 앱에 적용됩니다.",
   "updatedLabel": "최종 업데이트",
-  "updatedAt": "2026-07-30",
+  "updatedAt": "2026-12-03",
   "heading": "개인정보 처리방침",
   "opening": "Quivra는 사용자의 개인정보를 중요하게 생각하며 아래와 같은 방식으로 운영됩니다.",
   "sections": [
@@ -13,7 +13,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Quivra는 이름, 이메일 주소 또는 전화번호로 가입하거나 로그인하도록 요구하지 않습니다. 아래에 별도로 명시한 선택형 서버 기능을 제외하면 앱 콘텐츠와 사용 기록은 ONNELLAB로 전송되지 않습니다."
+          "value": "Quivra는 이름, 이메일 주소 또는 전화번호로 가입하거나 로그인하도록 요구하지 않습니다. 앱 콘텐츠와 사용 기록은 ONNELLAB로 전송되지 않습니다."
         }
       ]
     },

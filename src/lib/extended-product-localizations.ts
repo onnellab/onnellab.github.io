@@ -39,7 +39,7 @@ export const extendedProductCopy: Record<ExtendedSiteLocale, Record<string, Exte
     },
     aligna: {
       "subtitle": "Renomeador de arquivos em lote",
-      "body": "Aligna renomeia vários arquivos de uma vez usando regras claras e previsíveis.\n\nUse os mesmos padrões em fotos, músicas e documentos: adicione datas ou números sequenciais, troque espaços por sublinhados, remova caracteres inválidos e crie nomes de arquivos de música a partir das tags.\n\n## Principais recursos\n\n- Adicionar datas\n- Adicionar numeração sequencial\n- Trocar espaços por sublinhados\n- Remover caracteres inválidos\n- Organizar fotos pela data de captura\n- Criar nomes a partir de artista, número da faixa e título\n- Conferir uma prévia antes de aplicar\n\nAligna não é um gerenciador de arquivos nem um serviço em nuvem. Não exige conta, não tem anúncios e faz o processamento no dispositivo. No iOS, por limitações do sistema, o resultado é salvo como um novo arquivo com o nome escolhido; o original permanece inalterado.",
+      "body": "Aligna renomeia vários arquivos de uma vez usando regras claras e previsíveis.\n\nUse os mesmos padrões em fotos, músicas e documentos: adicione datas ou números sequenciais, troque espaços por sublinhados, remova caracteres inválidos e crie nomes de arquivos de música a partir das tags.\n\n## Principais recursos\n\n- Adicionar datas\n- Adicionar numeração sequencial\n- Trocar espaços por sublinhados\n- Remover caracteres inválidos\n- Organizar fotos pela data de captura\n- Criar nomes a partir de artista, número da faixa e título\n- Conferir uma prévia antes de aplicar\n\nAligna não é um gerenciador de arquivos nem um serviço em nuvem. Não exige conta, não tem anúncios e faz o processamento no dispositivo. No iOS, é possível renomear o arquivo original selecionado no app Arquivos com as permissões necessárias, incluindo acesso à pasta que o contém se o sistema solicitar. Se outro app compartilhar só uma cópia, o Aligna salva um novo arquivo com o nome escolhido.",
       "faqTitle": "Perguntas frequentes",
       "faq": [
         {
@@ -48,7 +48,7 @@ export const extendedProductCopy: Record<ExtendedSiteLocale, Record<string, Exte
         },
         {
           "question": "O nome do arquivo original é alterado diretamente?",
-          "answer": "No Android, arquivos selecionados podem ser renomeados. No iOS, por limitações do sistema, o resultado é salvo como um novo arquivo com o novo nome."
+          "answer": "No Android, arquivos selecionados podem ser renomeados. No iOS, é possível renomear o arquivo original selecionado no app Arquivos com as permissões necessárias, incluindo acesso à pasta que o contém se o sistema solicitar. Se outro app compartilhar só uma cópia, o Aligna salva um novo arquivo com o nome escolhido."
         },
         {
           "question": "Posso conferir os novos nomes antes de aplicar?",
@@ -215,7 +215,7 @@ export const extendedProductCopy: Record<ExtendedSiteLocale, Record<string, Exte
     },
     aligna: {
       "subtitle": "Stapel-Umbenennung von Dateien",
-      "body": "Aligna benennt mehrere Dateien mit klaren, vorhersehbaren Regeln um.\n\nWende einheitliche Namensmuster auf Fotos, Musik und Dokumente an: Datum oder laufende Nummer ergänzen, Leerzeichen ersetzen, unzulässige Zeichen entfernen oder Musikdateinamen aus Tags erzeugen.\n\n## Hauptfunktionen\n\n- Datumsangaben ergänzen\n- Laufende Nummern ergänzen\n- Leerzeichen durch Unterstriche ersetzen\n- Unzulässige Zeichen entfernen\n- Fotos nach Aufnahmedatum ordnen\n- Dateinamen aus Künstler, Tracknummer und Titel erzeugen\n- Änderungen vor dem Anwenden in der Vorschau prüfen\n\nAligna ist weder Dateimanager noch Cloud-Dienst. Es gibt kein Konto und keine Werbung; die Verarbeitung erfolgt auf dem Gerät. Unter iOS wird das Ergebnis wegen Systembeschränkungen als neue Datei mit dem gewählten Namen gespeichert; das Original bleibt unverändert.",
+      "body": "Aligna benennt mehrere Dateien mit klaren, vorhersehbaren Regeln um.\n\nWende einheitliche Namensmuster auf Fotos, Musik und Dokumente an: Datum oder laufende Nummer ergänzen, Leerzeichen ersetzen, unzulässige Zeichen entfernen oder Musikdateinamen aus Tags erzeugen.\n\n## Hauptfunktionen\n\n- Datumsangaben ergänzen\n- Laufende Nummern ergänzen\n- Leerzeichen durch Unterstriche ersetzen\n- Unzulässige Zeichen entfernen\n- Fotos nach Aufnahmedatum ordnen\n- Dateinamen aus Künstler, Tracknummer und Titel erzeugen\n- Änderungen vor dem Anwenden in der Vorschau prüfen\n\nAligna ist weder Dateimanager noch Cloud-Dienst. Es gibt kein Konto und keine Werbung; die Verarbeitung erfolgt auf dem Gerät. Unter iOS lassen sich in der Dateien-App ausgewählte Originaldateien mit den erforderlichen Zugriffsrechten umbenennen. Falls iOS danach fragt, muss auch der Zugriff auf den übergeordneten Ordner erlaubt werden. Übergibt eine andere App nur eine Kopie, speichert Aligna eine neue Datei mit dem gewählten Namen.",
       "faqTitle": "Häufige Fragen",
       "faq": [
         {
@@ -224,7 +224,7 @@ export const extendedProductCopy: Record<ExtendedSiteLocale, Record<string, Exte
         },
         {
           "question": "Wird die Originaldatei direkt umbenannt?",
-          "answer": "Unter Android können ausgewählte Dateien umbenannt werden. Unter iOS wird wegen Systembeschränkungen eine neue Datei mit dem neuen Namen gespeichert."
+          "answer": "Unter Android können ausgewählte Dateien umbenannt werden. Unter iOS lassen sich in der Dateien-App ausgewählte Originaldateien mit den erforderlichen Zugriffsrechten umbenennen. Falls iOS danach fragt, muss auch der Zugriff auf den übergeordneten Ordner erlaubt werden. Übergibt eine andere App nur eine Kopie, speichert Aligna eine neue Datei mit dem gewählten Namen."
         },
         {
           "question": "Kann ich die neuen Namen vorher prüfen?",
@@ -387,7 +387,7 @@ export const extendedProductCopy: Record<ExtendedSiteLocale, Record<string, Exte
     },
     aligna: {
       "subtitle": "Renommage de fichiers par lot",
-      "body": "Aligna renomme plusieurs fichiers avec des règles claires et prévisibles.\n\nAppliquez les mêmes conventions aux photos, musiques et documents : ajoutez une date ou une numérotation, remplacez les espaces, retirez les caractères interdits ou créez des noms de fichiers audio à partir des tags.\n\n## Fonctions principales\n\n- Ajouter des dates\n- Ajouter une numérotation\n- Remplacer les espaces par des tirets bas\n- Retirer les caractères interdits\n- Organiser les photos par date de prise de vue\n- Créer des noms à partir de l’artiste, du numéro de piste et du titre\n- Vérifier l’aperçu avant application\n\nAligna n’est ni un explorateur de fichiers ni un service cloud. Aucun compte, aucune publicité ; le traitement reste sur l’appareil. Sur iOS, les restrictions du système imposent l’enregistrement du résultat dans un nouveau fichier portant le nom choisi ; l’original reste inchangé.",
+      "body": "Aligna renomme plusieurs fichiers avec des règles claires et prévisibles.\n\nAppliquez les mêmes conventions aux photos, musiques et documents : ajoutez une date ou une numérotation, remplacez les espaces, retirez les caractères interdits ou créez des noms de fichiers audio à partir des tags.\n\n## Fonctions principales\n\n- Ajouter des dates\n- Ajouter une numérotation\n- Remplacer les espaces par des tirets bas\n- Retirer les caractères interdits\n- Organiser les photos par date de prise de vue\n- Créer des noms à partir de l’artiste, du numéro de piste et du titre\n- Vérifier l’aperçu avant application\n\nAligna n’est ni un explorateur de fichiers ni un service cloud. Aucun compte, aucune publicité ; le traitement reste sur l’appareil. Sur iOS, les fichiers d’origine sélectionnés dans l’app Fichiers peuvent être renommés avec les autorisations requises, y compris l’accès au dossier parent si iOS le demande. Si une autre app ne transmet qu’une copie, Aligna enregistre un nouveau fichier sous le nom choisi.",
       "faqTitle": "Questions fréquentes",
       "faq": [
         {
@@ -396,7 +396,7 @@ export const extendedProductCopy: Record<ExtendedSiteLocale, Record<string, Exte
         },
         {
           "question": "Le fichier original est-il renommé directement ?",
-          "answer": "Sur Android, les fichiers choisis peuvent être renommés. Sur iOS, une nouvelle copie portant le nouveau nom est enregistrée en raison des limites du système."
+          "answer": "Sur Android, les fichiers choisis peuvent être renommés. Sur iOS, les fichiers d’origine sélectionnés dans l’app Fichiers peuvent être renommés avec les autorisations requises, y compris l’accès au dossier parent si iOS le demande. Si une autre app ne transmet qu’une copie, Aligna enregistre un nouveau fichier sous le nom choisi."
         },
         {
           "question": "Puis-je vérifier les nouveaux noms avant de les appliquer ?",
@@ -559,7 +559,7 @@ export const extendedProductCopy: Record<ExtendedSiteLocale, Record<string, Exte
     },
     aligna: {
       "subtitle": "Renombrador de archivos por lotes",
-      "body": "Aligna cambia el nombre de varios archivos usando reglas claras y predecibles.\n\nAplica patrones uniformes a fotos, música y documentos: añade fechas o números correlativos, cambia espacios por guiones bajos, elimina caracteres no válidos y genera nombres de archivos de música a partir de sus etiquetas.\n\n## Funciones principales\n\n- Añadir fechas\n- Añadir numeración consecutiva\n- Sustituir espacios por guiones bajos\n- Eliminar caracteres no válidos\n- Organizar fotos por fecha de captura\n- Crear nombres con artista, número de pista y título\n- Revisar una vista previa antes de aplicar\n\nAligna no es un explorador de archivos ni un servicio en la nube. No requiere cuenta, no tiene anuncios y procesa todo en el dispositivo. En iOS, debido a las restricciones del sistema, el resultado se guarda como un archivo nuevo con el nombre elegido; el original no se modifica.",
+      "body": "Aligna cambia el nombre de varios archivos usando reglas claras y predecibles.\n\nAplica patrones uniformes a fotos, música y documentos: añade fechas o números correlativos, cambia espacios por guiones bajos, elimina caracteres no válidos y genera nombres de archivos de música a partir de sus etiquetas.\n\n## Funciones principales\n\n- Añadir fechas\n- Añadir numeración consecutiva\n- Sustituir espacios por guiones bajos\n- Eliminar caracteres no válidos\n- Organizar fotos por fecha de captura\n- Crear nombres con artista, número de pista y título\n- Revisar una vista previa antes de aplicar\n\nAligna no es un explorador de archivos ni un servicio en la nube. No requiere cuenta, no tiene anuncios y procesa todo en el dispositivo. En iOS, puedes renombrar los archivos originales seleccionados en la app Archivos con los permisos necesarios, incluido el acceso a la carpeta que los contiene si iOS lo solicita. Si otra app solo comparte una copia, Aligna guarda un archivo nuevo con el nombre elegido.",
       "faqTitle": "Preguntas frecuentes",
       "faq": [
         {
@@ -568,7 +568,7 @@ export const extendedProductCopy: Record<ExtendedSiteLocale, Record<string, Exte
         },
         {
           "question": "¿Se cambia directamente el nombre del archivo original?",
-          "answer": "En Android se pueden renombrar los archivos seleccionados. En iOS se guarda una nueva copia con el nombre nuevo debido a las restricciones del sistema."
+          "answer": "En Android se pueden renombrar los archivos seleccionados. En iOS, puedes renombrar los archivos originales seleccionados en la app Archivos con los permisos necesarios, incluido el acceso a la carpeta que los contiene si iOS lo solicita. Si otra app solo comparte una copia, Aligna guarda un archivo nuevo con el nombre elegido."
         },
         {
           "question": "¿Puedo revisar los nombres antes de aplicarlos?",

@@ -346,7 +346,7 @@ test.describe('site layout and navigation', () => {
         for (const route of [`/${slug}/privacy/${suffix}`, `/apps/${slug}/privacy/${suffix}`]) {
           const response = await page.goto(route);
           expect(response?.ok(), route).toBe(true);
-          if (slug === 'clipnest') await expect(page).toHaveURL(canonicalPath);
+          await expect(page).toHaveURL(canonicalPath);
           const main = page.locator('main');
           await expect(main.getByRole('heading', { level: 1 })).toBeVisible();
           await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://onnellab.com${canonicalPath}`);
@@ -646,8 +646,11 @@ test.describe('site layout and navigation', () => {
       await expect(main.locator(':scope > .terms-prose > section')).toHaveCount(6);
       await expect(main.locator('.terms-prose h2').first()).toHaveText(route.first);
       await expect(main.locator('.terms-prose h2').last()).toHaveText(route.last);
+      const purchases = main.locator('.terms-prose > section').nth(2);
+      await expect(purchases.locator('p')).toHaveCount(2);
+      await expect(purchases.locator('a[href="mailto:onnellab.app@gmail.com"]')).toBeVisible();
       await expect(main.locator(':scope > footer.site-footer')).toHaveCount(1);
-      await expect(main).toContainText(route.lang === 'ko' ? '2026-10-12' : '2026-08-21');
+      await expect(main).toContainText('2026-12-03');
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1)).toBe(true);
     }
   });

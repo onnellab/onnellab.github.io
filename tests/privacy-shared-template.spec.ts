@@ -33,12 +33,18 @@ for (const { code, segment } of locales) {
 
       if (app === 'melivra') {
         await expect(main).toContainText(/AI|KI|IA|\u4eba\u5de5\u667a\u80fd|\u6587\u5b57\u8d77\u3053\u3057/i);
+        const processing = main.locator('section').nth(2);
+        for (const provider of ['OpenAI', 'Microsoft Azure Translator', 'Anthropic']) {
+          await expect(processing).toContainText(provider);
+        }
       }
       if (app === 'lunary') {
         await expect(main).toContainText(/Google (?:Calendar|Kalender|Agenda)/i);
+        await expect(main).toContainText('Android');
         await expect(page.locator('a[href="https://developers.google.com/terms/api-services-user-data-policy"]')).toBeVisible();
       }
       if (app === 'papira') await expect(main).toContainText('EPUB');
+      if (app === 'tagweaver') await expect(main).toContainText(/MP3.+FLAC/);
     }
   });
 }
@@ -79,12 +85,12 @@ test('privacy directories display authoritative update dates and canonical app U
     await page.goto(path);
     const policies = page.locator('a.policy-row');
     const melivra = policies.filter({ has: page.getByRole('heading', { name: 'Melivra' }) });
-    await expect(melivra).toContainText('2026-07-30');
+    await expect(melivra).toContainText('2026-12-03');
     await expect(melivra).toHaveAttribute('href', new RegExp(`/privacy/melivra/${segment}$`));
     const papira = policies.filter({ has: page.getByRole('heading', { name: 'Papira' }) });
     await expect(papira).toContainText('2026-08-21');
     const lunary = policies.filter({ has: page.getByRole('heading', { name: 'Lunary' }) });
-    await expect(lunary).toContainText('2026-09-27');
+    await expect(lunary).toContainText('2026-12-03');
     const combina = policies.filter({ has: page.getByRole('heading', { name: 'Combina' }) });
     await expect(combina).toHaveCount(1);
     await expect(combina).toContainText('2026-11-06');

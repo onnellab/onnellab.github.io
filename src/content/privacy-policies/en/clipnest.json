@@ -4,7 +4,7 @@
   "description": "Privacy Policy for the Pastenel app.",
   "intro": "This Privacy Policy applies to the Pastenel app provided by ONNELLAB.",
   "updatedLabel": "Last updated",
-  "updatedAt": "2026-07-30",
+  "updatedAt": "2026-12-03",
   "heading": "Privacy Policy",
   "opening": "Pastenel values your privacy. This app operates as described below.",
   "sections": [
@@ -13,7 +13,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Pastenel does not require registration or sign-in with a name, email address, or phone number. Except for an optional server feature described below, app content and usage history are not transmitted to ONNELLAB."
+          "value": "Pastenel does not require registration or sign-in with a name, email address, or phone number. App content and usage history are not transmitted to ONNELLAB."
         }
       ]
     },
@@ -30,8 +30,9 @@
         {
           "kind": "list",
           "items": [
-            "Clipboard access is user-initiated; Pastenel does not continuously monitor the clipboard in the background.",
-            "Saved clipboard text is not uploaded to an ONNELLAB server."
+            "When the keyboard opens or regains focus, Pastenel can read the current clipboard text if iOS allows it. Pastenel does not continuously monitor the clipboard in the background.",
+            "Saved clipboard text is not uploaded to an ONNELLAB server.",
+            "Full Access lets the keyboard and the main app use the same on-device snippet database. You can delete saved snippets in the app or keyboard."
           ]
         }
       ]

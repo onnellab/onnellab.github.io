@@ -1,31 +1,44 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { allAppPrivacyRouteFor, allLocaleDefinitions, allSiteLocales, type AllSiteLocale } from '../lib/extended-site-i18n';
+import { getPrivacyPolicyDocument, type AllPrivacyAppSlug } from '../lib/privacy-policy-documents';
 
 export function getStaticPaths() {
-  return allSiteLocales.map((locale) => ({
+  const melivraAliases = allSiteLocales.map((locale) => ({
     params: {
       privacyLegacy: locale === 'en'
         ? 'melivra-privacy-policy'
         : `melivra-privacy-policy/${allLocaleDefinitions[locale].pathSegment}`
     },
-    props: { locale }
+    props: { locale, app: 'melivra' }
   }));
+  const oldAppPaths = ['aligna', 'melivra', 'quivra', 'segra', 'tagweaver', 'vaultxt'] as const;
+  const appAliases = oldAppPaths.flatMap((app) =>
+    (['en', 'ko'] as const).flatMap((locale) => {
+      const path = `${app}/privacy${locale === 'ko' ? '/ko' : ''}`;
+      return [path, `apps/${path}`].map((privacyLegacy) => ({
+        params: { privacyLegacy },
+        props: { locale, app }
+      }));
+    })
+  );
+  return [...melivraAliases, ...appAliases];
 }
-const { locale } = Astro.props as { locale: AllSiteLocale };
-const targetPath = allAppPrivacyRouteFor('melivra', locale);
+const { locale, app } = Astro.props as { locale: AllSiteLocale; app: AllPrivacyAppSlug };
+const targetPath = allAppPrivacyRouteFor(app, locale);
 const definition = allLocaleDefinitions[locale];
+const policy = getPrivacyPolicyDocument(app, locale);
 ---
 
 <BaseLayout
-  title="Melivra Privacy Policy"
-  description="This address has moved to the unified Melivra privacy policy."
+  title={policy.title}
+  description={policy.description}
   canonicalPath={targetPath}
   lang={definition.htmlLang}
 >
   <meta http-equiv="refresh" content={`0;url=${targetPath}`} slot="head" />
   <script is:inline define:vars={{ targetPath }}>window.location.replace(targetPath);</script>
   <main class="privacy-legacy-redirect">
-    <p><a href={targetPath}>Melivra · {definition.label}</a></p>
+    <p><a href={targetPath}>{policy.appName} · {definition.label}</a></p>
   </main>
 </BaseLayout>

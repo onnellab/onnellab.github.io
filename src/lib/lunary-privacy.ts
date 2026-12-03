@@ -24,7 +24,7 @@ const policies = {
     "description": "Privacy Policy for the Lunary calendar app and its optional Google Calendar connection.",
     "intro": "This Privacy Policy applies to the Lunary app provided by ONNELLAB.",
     "updatedLabel": "Last updated",
-    "updatedValue": "2026-09-27",
+    "updatedValue": "2026-12-03",
     "heading": "Privacy Policy",
     "opening": "Lunary values your privacy. Local calendar and cover features work without sign-in; Google Calendar access is optional and user-initiated.",
     "privacyHubLabel": "All privacy policies",
@@ -49,7 +49,8 @@ const policies = {
       {
         "title": "3. Optional Google Calendar data transfer",
         "paragraphs": [
-          "Only after you connect Google Calendar, Lunary communicates directly with Google Calendar APIs. It reads writable calendar identifiers and names plus event identifiers, titles, start/end values, update state, and synchronization metadata needed for two-way sync. Lunary may create, update, or delete event titles and date/time values in the selected calendar and uses private event identifiers to avoid duplicate events. Monthly cover images, stickers, and local event notes are not transmitted to Google. ONNELLAB does not operate an intermediary server for this synchronization."
+          "Only after you connect Google Calendar, Lunary communicates directly with Google Calendar APIs. It reads writable calendar identifiers and names plus event identifiers, titles, start/end values, update state, and synchronization metadata needed for two-way sync. Lunary may create, update, or delete event titles and date/time values in the selected calendar and uses private event identifiers to avoid duplicate events. Monthly cover images, stickers, and local event notes are not transmitted to Google. ONNELLAB does not operate an intermediary server for this synchronization.",
+          "On iOS, you can connect a calendar in Apple Calendar or a list in Apple Reminders. Lunary can read the items you choose to connect and make supported changes to event titles and times, or to reminder titles, due dates and completion status. On Android, Lunary can read a selected device calendar. It requests write access when you explicitly choose to copy a saved event to that calendar. Apple and Android integrations use the device’s calendar or reminders service."
         ]
       },
       {
@@ -67,7 +68,8 @@ const policies = {
       {
         "title": "6. Retention, disconnection, and deletion",
         "paragraphs": [
-          "App-managed local events, covers, stickers, previews, and synchronization metadata remain on the device until removed through the applicable app controls or by uninstalling the app. Disconnecting Google Calendar stops future calendar access and clears the connection-enabled and selected-calendar settings; locally stored Lunary events remain on the device. Data already stored in Google Calendar remains subject to the user’s Google account settings and Google’s retention rules. ONNELLAB does not keep copies of synchronized Google Calendar content on its own servers."
+          "App-managed local events, covers, stickers, previews, and synchronization metadata remain on the device until removed through the applicable app controls or by uninstalling the app. Disconnecting Google Calendar stops future calendar access and clears the connection-enabled and selected-calendar settings; locally stored Lunary events remain on the device. Data already stored in Google Calendar remains subject to the user’s Google account settings and Google’s retention rules. ONNELLAB does not keep copies of synchronized Google Calendar content on its own servers.",
+          "You can revoke calendar and reminders permissions in system settings. Disconnecting or revoking access stops future access. Items already saved in the connected calendar or reminders list stay there until you remove them."
         ]
       },
       {
@@ -90,7 +92,7 @@ const policies = {
     "description": "Lunary 캘린더 앱과 선택적인 Google Calendar 연동에 관한 개인정보 처리방침입니다.",
     "intro": "이 개인정보 처리방침은 ONNELLAB이 제공하는 Lunary 앱에 적용됩니다.",
     "updatedLabel": "최종 업데이트",
-    "updatedValue": "2026-09-27",
+    "updatedValue": "2026-12-03",
     "heading": "개인정보 처리방침",
     "opening": "Lunary는 사용자의 개인정보를 중요하게 생각합니다. 로컬 캘린더와 표지 기능은 로그인 없이 사용할 수 있고 Google Calendar 접근은 사용자가 직접 선택한 경우에만 활성화됩니다.",
     "privacyHubLabel": "모든 개인정보 처리방침",
@@ -115,7 +117,8 @@ const policies = {
       {
         "title": "3. 선택적인 Google Calendar 데이터 전송",
         "paragraphs": [
-          "사용자가 Google Calendar를 연결한 뒤에만 Lunary가 Google Calendar API와 직접 통신합니다. 양방향 동기화에 필요한 편집 가능한 캘린더의 ID와 이름, 일정 ID·제목·시작/종료 값·업데이트 상태·동기화 메타데이터를 읽습니다. 선택한 캘린더에서 동기화 일정의 제목과 날짜·시간을 생성·수정·삭제할 수 있고, 중복 생성을 막기 위한 비공개 일정 식별 정보를 사용합니다. 월별 표지 이미지, 스티커, 로컬 일정 메모는 Google로 전송하지 않습니다. 이 동기화를 중계하는 ONNELLAB 서버는 없습니다."
+          "사용자가 Google Calendar를 연결한 뒤에만 Lunary가 Google Calendar API와 직접 통신합니다. 양방향 동기화에 필요한 편집 가능한 캘린더의 ID와 이름, 일정 ID·제목·시작/종료 값·업데이트 상태·동기화 메타데이터를 읽습니다. 선택한 캘린더에서 동기화 일정의 제목과 날짜·시간을 생성·수정·삭제할 수 있고, 중복 생성을 막기 위한 비공개 일정 식별 정보를 사용합니다. 월별 표지 이미지, 스티커, 로컬 일정 메모는 Google로 전송하지 않습니다. 이 동기화를 중계하는 ONNELLAB 서버는 없습니다.",
+          "iOS에서는 Apple 캘린더의 캘린더나 Apple 미리 알림의 목록을 연결할 수 있습니다. Lunary는 연결한 항목을 읽고, 지원되는 범위에서 일정의 제목·시각 또는 미리 알림의 제목·마감일·완료 상태를 변경할 수 있습니다. Android에서는 선택한 기기 캘린더를 읽을 수 있습니다. 저장된 일정을 해당 캘린더에 복사하도록 직접 선택하면 쓰기 권한을 요청합니다. Apple과 Android 연동에는 기기의 캘린더 또는 미리 알림 서비스가 사용됩니다."
         ]
       },
       {
@@ -133,7 +136,8 @@ const policies = {
       {
         "title": "6. 보관, 연결 해제 및 삭제",
         "paragraphs": [
-          "앱이 관리하는 로컬 일정, 표지, 스티커, 미리보기 및 동기화 메타데이터는 해당 앱 기능으로 삭제하거나 앱을 제거할 때까지 기기에 남을 수 있습니다. Google Calendar 연결을 해제하면 이후 캘린더 접근을 중지하고 연결 활성화 및 선택 캘린더 설정을 지우며, Lunary에 로컬로 저장된 일정은 기기에 남습니다. 이미 Google Calendar에 저장된 데이터에는 사용자의 Google 계정 설정과 Google의 보관 정책이 적용됩니다. ONNELLAB 서버는 동기화된 Google Calendar 콘텐츠의 사본을 보관하지 않습니다."
+          "앱이 관리하는 로컬 일정, 표지, 스티커, 미리보기 및 동기화 메타데이터는 해당 앱 기능으로 삭제하거나 앱을 제거할 때까지 기기에 남을 수 있습니다. Google Calendar 연결을 해제하면 이후 캘린더 접근을 중지하고 연결 활성화 및 선택 캘린더 설정을 지우며, Lunary에 로컬로 저장된 일정은 기기에 남습니다. 이미 Google Calendar에 저장된 데이터에는 사용자의 Google 계정 설정과 Google의 보관 정책이 적용됩니다. ONNELLAB 서버는 동기화된 Google Calendar 콘텐츠의 사본을 보관하지 않습니다.",
+          "시스템 설정에서 캘린더와 미리 알림 접근 권한을 철회할 수 있습니다. 연결을 해제하거나 권한을 철회하면 이후 접근이 중단됩니다. 연결한 캘린더나 미리 알림 목록에 저장된 항목은 직접 삭제할 때까지 그곳에 남습니다."
         ]
       },
       {
@@ -156,7 +160,7 @@ const policies = {
     "description": "Lunaryカレンダーと任意のGoogleカレンダー連携に関するプライバシーポリシーです。",
     "intro": "本プライバシーポリシーは、ONNELLABが提供するLunaryアプリに適用されます。",
     "updatedLabel": "最終更新日",
-    "updatedValue": "2026-09-27",
+    "updatedValue": "2026-12-03",
     "heading": "プライバシーポリシー",
     "opening": "Lunaryはプライバシーを大切にしています。ローカルカレンダーと表紙はログイン不要で、Googleカレンダーへのアクセスは利用者が接続した場合にだけ有効になります。",
     "privacyHubLabel": "すべてのプライバシーポリシー",
@@ -181,7 +185,8 @@ const policies = {
       {
         "title": "3. 任意のGoogleカレンダーデータ転送",
         "paragraphs": [
-          "Googleカレンダーを接続した場合にのみ、LunaryはGoogle Calendar APIと直接通信します。双方向同期に必要な編集可能カレンダーのIDと名前、予定ID・タイトル・開始/終了値・更新状態・同期メタデータを読み取ります。選択したカレンダーで同期予定のタイトルと日付・時刻を作成・更新・削除し、重複を防ぐための非公開の予定識別情報を使用することがあります。月別の表紙画像、ステッカー、ローカル予定のメモはGoogleへ送信しません。ONNELLABはこの同期を中継するサーバーを運用しません。"
+          "Googleカレンダーを接続した場合にのみ、LunaryはGoogle Calendar APIと直接通信します。双方向同期に必要な編集可能カレンダーのIDと名前、予定ID・タイトル・開始/終了値・更新状態・同期メタデータを読み取ります。選択したカレンダーで同期予定のタイトルと日付・時刻を作成・更新・削除し、重複を防ぐための非公開の予定識別情報を使用することがあります。月別の表紙画像、ステッカー、ローカル予定のメモはGoogleへ送信しません。ONNELLABはこの同期を中継するサーバーを運用しません。",
+          "iOSではAppleのカレンダーまたはリマインダーのリストを連携できます。Lunaryは連携した項目を読み取り、対応する範囲で予定のタイトルや日時、リマインダーのタイトル、期日、完了状態を変更できます。Androidでは選択した端末のカレンダーを読み取り、保存済みの予定をそこにコピーする操作を選んだときに書き込み権限を求めます。AppleとAndroidの連携には端末のカレンダーまたはリマインダーサービスを使用します。"
         ]
       },
       {
@@ -199,7 +204,8 @@ const policies = {
       {
         "title": "6. 保存、接続解除、削除",
         "paragraphs": [
-          "アプリが管理するローカル予定、表紙、ステッカー、プレビュー、同期メタデータは、該当する削除操作またはアプリのアンインストールまで端末に残る場合があります。Googleカレンダーの接続を解除すると今後のアクセスを停止し、接続有効状態と選択カレンダー設定を消去しますが、Lunaryにローカル保存された予定は端末に残ります。すでにGoogleカレンダーに保存されたデータにはGoogleアカウント設定とGoogleの保存方針が適用されます。ONNELLABサーバーは同期したGoogleカレンダー内容のコピーを保持しません。"
+          "アプリが管理するローカル予定、表紙、ステッカー、プレビュー、同期メタデータは、該当する削除操作またはアプリのアンインストールまで端末に残る場合があります。Googleカレンダーの接続を解除すると今後のアクセスを停止し、接続有効状態と選択カレンダー設定を消去しますが、Lunaryにローカル保存された予定は端末に残ります。すでにGoogleカレンダーに保存されたデータにはGoogleアカウント設定とGoogleの保存方針が適用されます。ONNELLABサーバーは同期したGoogleカレンダー内容のコピーを保持しません。",
+          "端末の設定でカレンダーとリマインダーへのアクセス権限を取り消せます。連携を解除するか権限を取り消すと、その後のアクセスは停止します。連携したカレンダーやリマインダーのリストに保存済みの項目は、削除するまでそこに残ります。"
         ]
       },
       {
@@ -222,7 +228,7 @@ const policies = {
     "description": "Lunary 月度日历及可选 Google 日历连接的隐私政策。",
     "intro": "本隐私政策适用于 ONNELLAB 提供的 Lunary 应用。",
     "updatedLabel": "最后更新",
-    "updatedValue": "2026-09-27",
+    "updatedValue": "2026-12-03",
     "heading": "隐私政策",
     "opening": "Lunary 重视用户的隐私。本地日历和封面无需登录即可使用，只有在用户主动连接时才会访问 Google 日历。",
     "privacyHubLabel": "全部隐私政策",
@@ -247,7 +253,8 @@ const policies = {
       {
         "title": "3. 可选的 Google 日历数据传输",
         "paragraphs": [
-          "只有在用户连接 Google 日历后，Lunary 才会直接与 Google Calendar API 通信。它会读取双向同步所需的可编辑日历 ID 与名称，以及日程 ID、标题、开始/结束值、更新状态和同步元数据；也可以在所选日历中创建、更新或删除同步日程的标题和日期时间，并使用用于防止重复的私有事件标识。每月封面图片、贴纸和本地日程备注不会发送给 Google。ONNELLAB 不运行用于中转该同步的服务器。"
+          "只有在用户连接 Google 日历后，Lunary 才会直接与 Google Calendar API 通信。它会读取双向同步所需的可编辑日历 ID 与名称，以及日程 ID、标题、开始/结束值、更新状态和同步元数据；也可以在所选日历中创建、更新或删除同步日程的标题和日期时间，并使用用于防止重复的私有事件标识。每月封面图片、贴纸和本地日程备注不会发送给 Google。ONNELLAB 不运行用于中转该同步的服务器。",
+          "在 iOS 上，你可以连接 Apple 日历中的日历或 Apple 提醒事项中的列表。Lunary 可以读取你连接的项目，并在支持的范围内更改日程的标题和时间，或提醒事项的标题、截止日期和完成状态。在 Android 上，Lunary 可以读取选定的设备日历，并在你主动选择将已保存的日程复制到该日历时请求写入权限。Apple 和 Android 集成使用设备的日历或提醒事项服务。"
         ]
       },
       {
@@ -265,7 +272,8 @@ const policies = {
       {
         "title": "6. 保留、断开连接与删除",
         "paragraphs": [
-          "应用管理的本地日程、封面、贴纸、预览和同步元数据会保留在设备上，直到通过相应功能删除或卸载应用。断开 Google 日历后，Lunary 会停止后续日历访问并清除连接启用状态和所选日历设置，但已保存在 Lunary 本地的日程仍留在设备上。已存入 Google 日历的数据受用户的 Google 账号设置和 Google 保留规则约束。ONNELLAB 服务器不保存已同步 Google 日历内容的副本。"
+          "应用管理的本地日程、封面、贴纸、预览和同步元数据会保留在设备上，直到通过相应功能删除或卸载应用。断开 Google 日历后，Lunary 会停止后续日历访问并清除连接启用状态和所选日历设置，但已保存在 Lunary 本地的日程仍留在设备上。已存入 Google 日历的数据受用户的 Google 账号设置和 Google 保留规则约束。ONNELLAB 服务器不保存已同步 Google 日历内容的副本。",
+          "你可以在系统设置中撤销日历和提醒事项权限。断开连接或撤销权限后，Lunary 不再访问这些服务。已保存到所连接日历或提醒事项列表中的项目会保留，直至你将其删除。"
         ]
       },
       {
@@ -288,7 +296,7 @@ const policies = {
     "description": "Lunary 月曆與選用 Google 日曆連接的隱私權政策。",
     "intro": "本隱私權政策適用於 ONNELLAB 提供的 Lunary 應用程式。",
     "updatedLabel": "最後更新",
-    "updatedValue": "2026-09-27",
+    "updatedValue": "2026-12-03",
     "heading": "隱私權政策",
     "opening": "Lunary 重視使用者的隱私。本機月曆與封面不需登入即可使用，只有在使用者主動連接時才會存取 Google 日曆。",
     "privacyHubLabel": "全部隱私權政策",
@@ -313,7 +321,8 @@ const policies = {
       {
         "title": "3. 選用的 Google 日曆資料傳輸",
         "paragraphs": [
-          "只有在使用者連接 Google 日曆後，Lunary 才會直接與 Google Calendar API 通訊。它會讀取雙向同步所需的可編輯日曆 ID 與名稱，以及行程 ID、標題、開始/結束值、更新狀態與同步中繼資料；也能在選取的日曆中建立、更新或刪除同步行程的標題與日期時間，並使用防止重複的私有行程識別資訊。每月封面圖片、貼紙與本機行程備註不會傳送給 Google。ONNELLAB 不設置用來中介這項同步的伺服器。"
+          "只有在使用者連接 Google 日曆後，Lunary 才會直接與 Google Calendar API 通訊。它會讀取雙向同步所需的可編輯日曆 ID 與名稱，以及行程 ID、標題、開始/結束值、更新狀態與同步中繼資料；也能在選取的日曆中建立、更新或刪除同步行程的標題與日期時間，並使用防止重複的私有行程識別資訊。每月封面圖片、貼紙與本機行程備註不會傳送給 Google。ONNELLAB 不設置用來中介這項同步的伺服器。",
+          "在 iOS 上，您可以連接 Apple 行事曆中的行事曆或 Apple 提醒事項中的列表。Lunary 可讀取已連接的項目，並在支援的範圍內變更行程的標題與時間，或提醒事項的標題、截止日期與完成狀態。在 Android 上，Lunary 可讀取所選的裝置行事曆，並於您主動選擇將已儲存的行程複製到該行事曆時要求寫入權限。Apple 與 Android 整合使用裝置的行事曆或提醒事項服務。"
         ]
       },
       {
@@ -331,7 +340,8 @@ const policies = {
       {
         "title": "6. 保留、斷開連接與刪除",
         "paragraphs": [
-          "應用程式管理的本機行程、封面、貼紙、預覽與同步中繼資料會保留在裝置上，直到透過相應功能刪除或解除安裝。斷開 Google 日曆後，Lunary 會停止後續日曆存取並清除連接啟用狀態與選取日曆設定，但已在 Lunary 本機儲存的行程仍留在裝置上。已存入 Google 日曆的資料受使用者的 Google 帳號設定與 Google 保留規則約束。ONNELLAB 伺服器不保存已同步 Google 日曆內容的副本。"
+          "應用程式管理的本機行程、封面、貼紙、預覽與同步中繼資料會保留在裝置上，直到透過相應功能刪除或解除安裝。斷開 Google 日曆後，Lunary 會停止後續日曆存取並清除連接啟用狀態與選取日曆設定，但已在 Lunary 本機儲存的行程仍留在裝置上。已存入 Google 日曆的資料受使用者的 Google 帳號設定與 Google 保留規則約束。ONNELLAB 伺服器不保存已同步 Google 日曆內容的副本。",
+          "您可以在系統設定中撤銷行事曆及提醒事項的存取權限。中斷連接或撤銷權限後，Lunary 將停止存取這些服務。已儲存至所連接行事曆或提醒事項列表的項目會保留，直到您將其刪除。"
         ]
       },
       {
@@ -354,7 +364,7 @@ const policies = {
     "description": "Política de Privacidade do calendário Lunary e da conexão opcional com o Google Agenda.",
     "intro": "Esta Política de Privacidade se aplica ao app Lunary, fornecido pela ONNELLAB.",
     "updatedLabel": "Última atualização",
-    "updatedValue": "2026-09-27",
+    "updatedValue": "2026-12-03",
     "heading": "Política de Privacidade",
     "opening": "O Lunary respeita a privacidade dos usuários. O calendário local e as capas funcionam sem login; o acesso ao Google Agenda é opcional e iniciado pelo usuário.",
     "privacyHubLabel": "Todas as políticas de privacidade",
@@ -379,7 +389,8 @@ const policies = {
       {
         "title": "3. Transferência opcional de dados do Google Agenda",
         "paragraphs": [
-          "Somente após a conexão, o Lunary se comunica diretamente com as APIs do Google Agenda. Ele lê IDs e nomes de agendas editáveis, além de IDs, títulos, início/fim, estado de atualização e metadados necessários à sincronização bidirecional. Pode criar, atualizar ou excluir títulos e datas/horários dos eventos sincronizados na agenda escolhida e usar identificadores privados de evento para evitar duplicatas. Capas, adesivos e notas locais não são enviados ao Google. A ONNELLAB não opera servidor intermediário para essa sincronização."
+          "Somente após a conexão, o Lunary se comunica diretamente com as APIs do Google Agenda. Ele lê IDs e nomes de agendas editáveis, além de IDs, títulos, início/fim, estado de atualização e metadados necessários à sincronização bidirecional. Pode criar, atualizar ou excluir títulos e datas/horários dos eventos sincronizados na agenda escolhida e usar identificadores privados de evento para evitar duplicatas. Capas, adesivos e notas locais não são enviados ao Google. A ONNELLAB não opera servidor intermediário para essa sincronização.",
+          "No iOS, você pode conectar um calendário do Calendário da Apple ou uma lista do app Lembretes. O Lunary pode ler os itens conectados e, quando compatível, alterar o título e o horário de eventos ou o título, o prazo e o status de conclusão de lembretes. No Android, o Lunary pode ler um calendário selecionado no dispositivo e pede permissão de escrita quando você escolhe copiar um evento salvo para esse calendário. Essas integrações usam os serviços de calendário ou lembretes do dispositivo."
         ]
       },
       {
@@ -397,7 +408,8 @@ const policies = {
       {
         "title": "6. Retenção, desconexão e exclusão",
         "paragraphs": [
-          "Eventos, capas, adesivos, prévias e metadados de sincronização locais ficam no dispositivo até serem removidos pelos controles aplicáveis ou pela desinstalação. Desconectar o Google Agenda interrompe novos acessos e limpa a configuração de conexão e da agenda selecionada; eventos locais do Lunary permanecem no aparelho. Dados já presentes no Google Agenda seguem as configurações da conta e as regras de retenção do Google. A ONNELLAB não guarda cópias do conteúdo sincronizado em seus servidores."
+          "Eventos, capas, adesivos, prévias e metadados de sincronização locais ficam no dispositivo até serem removidos pelos controles aplicáveis ou pela desinstalação. Desconectar o Google Agenda interrompe novos acessos e limpa a configuração de conexão e da agenda selecionada; eventos locais do Lunary permanecem no aparelho. Dados já presentes no Google Agenda seguem as configurações da conta e as regras de retenção do Google. A ONNELLAB não guarda cópias do conteúdo sincronizado em seus servidores.",
+          "Você pode revogar as permissões de calendário e lembretes nos ajustes do sistema. Desconectar ou revogar o acesso interrompe acessos futuros. Os itens já salvos no calendário ou na lista de lembretes conectada permanecem lá até que você os exclua."
         ]
       },
       {
@@ -420,7 +432,7 @@ const policies = {
     "description": "Datenschutzerklärung für den Lunary-Monatskalender und die optionale Google-Kalender-Verbindung.",
     "intro": "Diese Datenschutzerklärung gilt für die von ONNELLAB bereitgestellte App Lunary.",
     "updatedLabel": "Zuletzt aktualisiert",
-    "updatedValue": "2026-09-27",
+    "updatedValue": "2026-12-03",
     "heading": "Datenschutzerklärung",
     "opening": "Lunary legt Wert auf Datenschutz. Der lokale Kalender und die Monatscover funktionieren ohne Anmeldung; der Zugriff auf Google Kalender ist optional und wird nur nach ausdrücklicher Verbindung aktiviert.",
     "privacyHubLabel": "Alle Datenschutzerklärungen",
@@ -445,7 +457,8 @@ const policies = {
       {
         "title": "3. Optionale Übertragung von Google-Kalender-Daten",
         "paragraphs": [
-          "Erst nach dem Verbinden kommuniziert Lunary direkt mit den Google-Calendar-APIs. Es liest IDs und Namen bearbeitbarer Kalender sowie Termin-ID, Titel, Start/Ende, Aktualisierungsstatus und Synchronisierungsmetadaten, die für den bidirektionalen Abgleich nötig sind. Lunary kann Titel und Datum/Uhrzeit synchronisierter Termine im ausgewählten Kalender erstellen, ändern oder löschen und private Termin-IDs verwenden, um Duplikate zu vermeiden. Coverbilder, Sticker und lokale Notizen werden nicht an Google gesendet. ONNELLAB betreibt keinen Zwischenserver für diese Synchronisierung."
+          "Erst nach dem Verbinden kommuniziert Lunary direkt mit den Google-Calendar-APIs. Es liest IDs und Namen bearbeitbarer Kalender sowie Termin-ID, Titel, Start/Ende, Aktualisierungsstatus und Synchronisierungsmetadaten, die für den bidirektionalen Abgleich nötig sind. Lunary kann Titel und Datum/Uhrzeit synchronisierter Termine im ausgewählten Kalender erstellen, ändern oder löschen und private Termin-IDs verwenden, um Duplikate zu vermeiden. Coverbilder, Sticker und lokale Notizen werden nicht an Google gesendet. ONNELLAB betreibt keinen Zwischenserver für diese Synchronisierung.",
+          "Unter iOS können Sie einen Kalender in Apple Kalender oder eine Liste in Apple Erinnerungen verbinden. Lunary kann die verbundenen Einträge lesen und im unterstützten Umfang Titel und Uhrzeit von Terminen oder Titel, Fälligkeitsdatum und Erledigungsstatus von Erinnerungen ändern. Unter Android kann Lunary einen ausgewählten Gerätekalender lesen und fragt nach Schreibzugriff, wenn Sie einen gespeicherten Termin ausdrücklich dorthin kopieren möchten. Diese Integrationen verwenden die Kalender- oder Erinnerungsdienste des Geräts."
         ]
       },
       {
@@ -463,7 +476,8 @@ const policies = {
       {
         "title": "6. Aufbewahrung, Trennung und Löschung",
         "paragraphs": [
-          "Lokale Termine, Cover, Sticker, Vorschauen und Synchronisierungsmetadaten bleiben bis zur Löschung über die entsprechenden Funktionen oder bis zur Deinstallation auf dem Gerät. Das Trennen von Google Kalender beendet künftige Zugriffe und löscht Verbindungs- und Kalenderauswahl-Einstellungen; lokal in Lunary gespeicherte Termine bleiben erhalten. Bereits in Google Kalender gespeicherte Daten unterliegen den Kontoeinstellungen und Aufbewahrungsregeln von Google. ONNELLAB speichert keine Kopien synchronisierter Google-Kalender-Inhalte auf eigenen Servern."
+          "Lokale Termine, Cover, Sticker, Vorschauen und Synchronisierungsmetadaten bleiben bis zur Löschung über die entsprechenden Funktionen oder bis zur Deinstallation auf dem Gerät. Das Trennen von Google Kalender beendet künftige Zugriffe und löscht Verbindungs- und Kalenderauswahl-Einstellungen; lokal in Lunary gespeicherte Termine bleiben erhalten. Bereits in Google Kalender gespeicherte Daten unterliegen den Kontoeinstellungen und Aufbewahrungsregeln von Google. ONNELLAB speichert keine Kopien synchronisierter Google-Kalender-Inhalte auf eigenen Servern.",
+          "Sie können die Berechtigungen für Kalender und Erinnerungen in den Systemeinstellungen widerrufen. Nach dem Trennen der Verbindung oder dem Widerruf greift Lunary nicht mehr darauf zu. Bereits im verbundenen Kalender oder in der Erinnerungsliste gespeicherte Einträge bleiben dort, bis Sie sie löschen."
         ]
       },
       {
@@ -486,7 +500,7 @@ const policies = {
     "description": "Politique de confidentialité du calendrier Lunary et de sa connexion facultative à Google Agenda.",
     "intro": "La présente Politique de confidentialité s’applique à l’app Lunary fournie par ONNELLAB.",
     "updatedLabel": "Dernière mise à jour",
-    "updatedValue": "2026-09-27",
+    "updatedValue": "2026-12-03",
     "heading": "Politique de confidentialité",
     "opening": "Lunary respecte votre vie privée. Le calendrier local et les couvertures fonctionnent sans connexion ; l’accès à Google Agenda est facultatif et déclenché par l’utilisateur.",
     "privacyHubLabel": "Toutes les politiques de confidentialité",
@@ -511,7 +525,8 @@ const policies = {
       {
         "title": "3. Transfert facultatif de données Google Agenda",
         "paragraphs": [
-          "Après connexion uniquement, Lunary communique directement avec les API Google Agenda. L’app lit les identifiants et noms des agendas modifiables ainsi que les identifiants, titres, valeurs de début/fin, états de mise à jour et métadonnées nécessaires à la synchronisation bidirectionnelle. Elle peut créer, modifier ou supprimer le titre et la date ou l’heure des événements synchronisés dans l’agenda choisi, et utiliser des identifiants privés d’événement pour éviter les doublons. Couvertures, autocollants et notes locales ne sont pas envoyés à Google. ONNELLAB n’exploite aucun serveur intermédiaire pour cette synchronisation."
+          "Après connexion uniquement, Lunary communique directement avec les API Google Agenda. L’app lit les identifiants et noms des agendas modifiables ainsi que les identifiants, titres, valeurs de début/fin, états de mise à jour et métadonnées nécessaires à la synchronisation bidirectionnelle. Elle peut créer, modifier ou supprimer le titre et la date ou l’heure des événements synchronisés dans l’agenda choisi, et utiliser des identifiants privés d’événement pour éviter les doublons. Couvertures, autocollants et notes locales ne sont pas envoyés à Google. ONNELLAB n’exploite aucun serveur intermédiaire pour cette synchronisation.",
+          "Sur iOS, vous pouvez connecter un calendrier dans Calendrier d’Apple ou une liste dans Rappels d’Apple. Lunary peut lire les éléments connectés et, selon les opérations prises en charge, modifier le titre et l’heure des événements ou le titre, l’échéance et l’état d’achèvement des rappels. Sur Android, Lunary peut lire un calendrier sélectionné sur l’appareil et demande l’autorisation d’écriture lorsque vous choisissez d’y copier un événement enregistré. Ces intégrations utilisent les services de calendrier ou de rappels de l’appareil."
         ]
       },
       {
@@ -529,7 +544,8 @@ const policies = {
       {
         "title": "6. Conservation, déconnexion et suppression",
         "paragraphs": [
-          "Événements, couvertures, autocollants, aperçus et métadonnées de synchronisation restent sur l’appareil jusqu’à leur suppression par les commandes prévues ou la désinstallation. Déconnecter Google Agenda arrête les futurs accès et efface les réglages de connexion et d’agenda choisi ; les événements enregistrés localement dans Lunary restent sur l’appareil. Les données déjà présentes dans Google Agenda suivent les réglages du compte et les règles de conservation de Google. ONNELLAB ne conserve aucune copie du contenu Google Agenda synchronisé sur ses serveurs."
+          "Événements, couvertures, autocollants, aperçus et métadonnées de synchronisation restent sur l’appareil jusqu’à leur suppression par les commandes prévues ou la désinstallation. Déconnecter Google Agenda arrête les futurs accès et efface les réglages de connexion et d’agenda choisi ; les événements enregistrés localement dans Lunary restent sur l’appareil. Les données déjà présentes dans Google Agenda suivent les réglages du compte et les règles de conservation de Google. ONNELLAB ne conserve aucune copie du contenu Google Agenda synchronisé sur ses serveurs.",
+          "Vous pouvez retirer les autorisations de calendrier et de rappels dans les réglages système. Après une déconnexion ou un retrait d’autorisation, Lunary cesse d’y accéder. Les éléments déjà enregistrés dans le calendrier ou la liste de rappels connectés y restent jusqu’à leur suppression."
         ]
       },
       {
@@ -552,7 +568,7 @@ const policies = {
     "description": "Política de privacidad del calendario Lunary y su conexión opcional con Google Calendar.",
     "intro": "Esta Política de privacidad se aplica a la app Lunary, proporcionada por ONNELLAB.",
     "updatedLabel": "Última actualización",
-    "updatedValue": "2026-09-27",
+    "updatedValue": "2026-12-03",
     "heading": "Política de privacidad",
     "opening": "Lunary respeta la privacidad de sus usuarios. El calendario local y las portadas funcionan sin iniciar sesión; el acceso a Google Calendar es opcional y solo se activa cuando el usuario decide conectarlo.",
     "privacyHubLabel": "Todas las políticas de privacidad",
@@ -577,7 +593,8 @@ const policies = {
       {
         "title": "3. Transferencia opcional de datos de Google Calendar",
         "paragraphs": [
-          "Solo después de conectarlo, Lunary se comunica directamente con las API de Google Calendar. Lee IDs y nombres de calendarios editables, además de IDs, títulos, valores de inicio/fin, estado de actualización y metadatos necesarios para la sincronización bidireccional. Puede crear, actualizar o eliminar el título y la fecha u hora de eventos sincronizados en el calendario elegido y usar identificadores privados de eventos para evitar duplicados. Las portadas, pegatinas y notas locales no se envían a Google. ONNELLAB no opera un servidor intermediario para esta sincronización."
+          "Solo después de conectarlo, Lunary se comunica directamente con las API de Google Calendar. Lee IDs y nombres de calendarios editables, además de IDs, títulos, valores de inicio/fin, estado de actualización y metadatos necesarios para la sincronización bidireccional. Puede crear, actualizar o eliminar el título y la fecha u hora de eventos sincronizados en el calendario elegido y usar identificadores privados de eventos para evitar duplicados. Las portadas, pegatinas y notas locales no se envían a Google. ONNELLAB no opera un servidor intermediario para esta sincronización.",
+          "En iOS puedes conectar un calendario de Calendario de Apple o una lista de Recordatorios de Apple. Lunary puede leer los elementos conectados y, cuando se admite, cambiar el título y la hora de los eventos o el título, la fecha de vencimiento y el estado de los recordatorios. En Android, Lunary puede leer un calendario seleccionado en el dispositivo y solicita permiso de escritura cuando eliges copiar a ese calendario un evento guardado. Estas integraciones usan los servicios de calendario o recordatorios del dispositivo."
         ]
       },
       {
@@ -595,7 +612,8 @@ const policies = {
       {
         "title": "6. Conservación, desconexión y eliminación",
         "paragraphs": [
-          "Los eventos, portadas, pegatinas, vistas previas y metadatos de sincronización locales permanecen en el dispositivo hasta que se eliminan mediante los controles correspondientes o se desinstala la app. Desconectar Google Calendar detiene futuros accesos y borra la configuración de conexión y del calendario elegido; los eventos guardados localmente en Lunary permanecen en el dispositivo. Los datos ya presentes en Google Calendar se rigen por la configuración de la cuenta y las reglas de conservación de Google. ONNELLAB no guarda copias del contenido sincronizado de Google Calendar en sus servidores."
+          "Los eventos, portadas, pegatinas, vistas previas y metadatos de sincronización locales permanecen en el dispositivo hasta que se eliminan mediante los controles correspondientes o se desinstala la app. Desconectar Google Calendar detiene futuros accesos y borra la configuración de conexión y del calendario elegido; los eventos guardados localmente en Lunary permanecen en el dispositivo. Los datos ya presentes en Google Calendar se rigen por la configuración de la cuenta y las reglas de conservación de Google. ONNELLAB no guarda copias del contenido sincronizado de Google Calendar en sus servidores.",
+          "Puedes revocar los permisos de calendario y recordatorios en los ajustes del sistema. Al desconectar un servicio o revocar el acceso, Lunary deja de acceder a él. Los elementos ya guardados en el calendario o la lista de recordatorios conectados permanecen allí hasta que los elimines."
         ]
       },
       {
