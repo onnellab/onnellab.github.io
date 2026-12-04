@@ -117,7 +117,12 @@ def main():
     if args.attempts < 1 or args.interval < 0:
         parser.error("attempts must be >= 1 and interval must be >= 0")
 
-    expected = args.expected.read_bytes()
+    # The site build installs this lock even if an old collection job updates public/ops.
+    checkout = Path(__file__).resolve().parents[1]
+    legacy_expected = checkout / "public/ops/index.html"
+    launcher = checkout / "scripts/ops-live/lock.html"
+    expected_path = launcher if args.expected.resolve() == legacy_expected and launcher.is_file() else args.expected
+    expected = expected_path.read_bytes()
     for attempt in range(1, args.attempts + 1):
         try:
             result = verify(expected)

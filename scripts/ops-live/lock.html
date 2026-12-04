@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+<meta name="googlebot" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+<meta name="naverbot" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+<meta name="yeti" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+<meta name="referrer" content="no-referrer"><meta http-equiv="Cache-Control" content="no-store">
+<title>ONNELLAB Ops · 비공개</title>
+<link rel="icon" href="/favicon.svg?v=20261008-open-monogram-v1" type="image/svg+xml">
+<link rel="icon" href="/favicon-32x32.png?v=20261008-open-monogram-v1" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/ops/icon-180.png?v=20261008-open-monogram-v1">
+<link rel="manifest" href="/ops/manifest.webmanifest">
+<style>
+:root{color-scheme:light;font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}body{margin:0;min-height:100dvh;display:grid;place-items:center;background:#faf8f5;color:#302f35;padding:20px}
+section{width:min(440px,100%);background:#fff;border:1px solid #ddd6e6;border-radius:20px;padding:36px;box-shadow:0 12px 32px #4739580c}
+.mark{display:inline-block;padding:7px 12px;border-radius:30px;background:#f1eafb;color:#654e85;font-size:12px;font-weight:700}
+h1{font-size:26px;margin:22px 0 9px}p{color:#726c79;font-size:14px;line-height:1.65;margin:0 0 22px}
+label{display:block;font-size:13px;font-weight:720;margin-bottom:8px}
+input{width:100%;border:1px solid #cfc5d7;border-radius:10px;padding:14px 13px;font:inherit;font-size:16px}
+input:focus-visible{outline:2px solid #c1a3e5;outline-offset:2px}
+button{width:100%;border:0;border-radius:10px;background:#c6b2e5;color:#21192e;margin-top:14px;padding:15px;font-weight:750;font-size:15px;cursor:pointer;min-height:48px}
+button:disabled{opacity:.5}#message{min-height:23px;margin-top:14px;color:#a53535;font-size:13px}
+small{display:block;color:#8f8992;font-size:12px;line-height:1.6;margin-top:20px}
+@media(max-width:500px){section{padding:27px 20px}}
+</style></head>
+<body><section>
+<span class="mark">ONNELLAB / Private Ops</span>
+<h1>운영 대시보드 잠금</h1>
+<p>운영 데이터는 암호화되어 있어요. 비밀번호를 입력하면 이 브라우저 탭에서 열 수 있어요.</p>
+<form id="unlock" method="post" autocomplete="on">
+<label for="password">비밀번호</label>
+<input type="password" autocomplete="current-password" id="password" required autofocus>
+<button id="submit" type="submit" disabled>대시보드 열기</button>
+<div id="message" role="status" aria-live="polite">최신 운영 데이터 확인 중…</div>
+</form>
+<small>암호화된 정적 페이지예요. 비밀번호는 서버로 전송되지 않지만 웹서버에서 접근 자체를 차단하는 방식은 아니에요.</small>
+</section>
+<noscript>운영 데이터를 열려면 JavaScript가 필요해요.</noscript>
+<script defer src="/ops/live-dashboard.js?v=1"></script>
+</body></html>
