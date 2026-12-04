@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="ko" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">복사한 재생목록의 실제 파일 위치 확인</title>
+<desc id="desc">폴더 복사 → 복사본 열기 → 실제 경로 확인</desc>
+<rect width="1200" height="675" fill="#fbf7ef"/>
+<rect x="42" y="42" width="1116" height="591" rx="30" fill="#fffdf9" stroke="#ded7ca" stroke-width="2"/>
+<g font-family="Noto Sans CJK KR, system-ui, sans-serif" fill="#30302c">
+<text x="72" y="131" font-size="42" font-weight="700"><tspan>복사한 재생목록의 실제 파일 위치 확인</tspan></text>
+<text x="72" y="178" font-size="24" fill="#59554e"><tspan>작업 순서 그림</tspan></text>
+<g transform="translate(72 240)"><rect width="324" height="206" rx="23" fill="#e7f2fb" stroke="#d7cfc3" stroke-width="2"/><circle cx="162" cy="63" r="26" fill="#fffdf9"/><text x="162" y="73" text-anchor="middle" font-size="26" font-weight="700"><tspan>1</tspan></text><text x="162" y="143" text-anchor="middle" font-size="25" font-weight="620"><tspan>폴더 복사</tspan></text></g>
+<g transform="translate(438 240)"><rect width="324" height="206" rx="23" fill="#ebe6f4" stroke="#d7cfc3" stroke-width="2"/><circle cx="162" cy="63" r="26" fill="#fffdf9"/><text x="162" y="73" text-anchor="middle" font-size="26" font-weight="700"><tspan>2</tspan></text><text x="162" y="143" text-anchor="middle" font-size="25" font-weight="620"><tspan>복사본 열기</tspan></text></g>
+<g transform="translate(804 240)"><rect width="324" height="206" rx="23" fill="#f8e8db" stroke="#d7cfc3" stroke-width="2"/><circle cx="162" cy="63" r="26" fill="#fffdf9"/><text x="162" y="73" text-anchor="middle" font-size="26" font-weight="700"><tspan>3</tspan></text><text x="162" y="143" text-anchor="middle" font-size="25" font-weight="620"><tspan>실제 경로 확인</tspan></text></g>
+<path d="M405 343H429m-8-8 8 8-8 8" fill="none" stroke="#615c55" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M771 343H795m-8-8 8 8-8 8" fill="none" stroke="#615c55" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- ONNELLAB approved monogram -->
+  <svg x="76" y="562" width="42" height="42" viewBox="0 0 1254 1254"><path fill="#282723" d="M 271 475 L 259 501 L 250 527 L 243 556 L 239 584 L 238 611 L 239 612 L 240 642 L 244 667 L 251 694 L 260 719 L 272 745 L 281 761 L 306 796 L 343 833 L 364 849 L 388 864 L 427 882 L 468 894 L 500 899 L 541 900 L 542 899 L 556 899 L 583 895 L 622 885 L 653 873 L 677 861 L 691 852 L 691 729 L 668 751 L 649 766 L 628 779 L 599 792 L 575 799 L 552 803 L 520 804 L 519 803 L 509 803 L 496 801 L 475 796 L 456 789 L 431 776 L 403 755 L 386 738 L 366 711 L 354 689 L 344 663 L 338 639 L 336 625 L 336 612 L 335 611 L 336 587 L 339 569 L 343 553 L 351 531 L 363 508 L 380 484 L 400 463 L 413 452 L 430 440 L 456 426 L 480 417 L 505 411 L 519 409 L 531 409 L 532 408 L 549 408 L 550 409 L 561 409 L 575 411 L 596 416 L 620 425 L 648 441 L 669 458 L 688 479 L 701 498 L 715 527 L 722 549 L 727 582 L 727 872 L 730 880 L 738 889 L 746 893 L 751 894 L 1048 894 L 1058 890 L 1065 882 L 1067 877 L 1067 817 L 1062 807 L 1054 801 L 1047 799 L 824 799 L 823 798 L 823 574 L 822 573 L 820 547 L 812 513 L 803 487 L 790 459 L 779 440 L 759 412 L 744 395 L 727 379 L 708 364 L 683 348 L 652 333 L 626 324 L 591 316 L 568 314 L 567 313 L 552 313 L 551 312 L 550 313 L 549 312 L 514 313 L 513 314 L 504 314 L 484 317 L 454 324 L 423 335 L 394 349 L 364 368 L 346 382 L 307 421 L 293 439 Z"/></svg>
+  <text x="128" y="586" font-size="25" font-weight="620"><tspan>ONNELLAB Blog</tspan></text>
+</g>
+</svg>
