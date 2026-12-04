@@ -1,19 +1,19 @@
 {
-  "appName": "Sonary",
-  "title": "Sonary Privacy Policy",
-  "description": "Sonary is an AI voice practice app without an app account. This policy explains local data, external AI processing and the information needed for payments.",
-  "intro": "Sonary is an AI voice practice app without an app account. This policy explains local data, external AI processing and the information needed for payments.",
+  "appName": "Cielrin",
+  "title": "Cielrin Privacy Policy",
+  "description": "Cielrin is an AI voice practice app without an app account. This policy explains local data, external AI processing and the information needed for payments.",
+  "intro": "Cielrin is an AI voice practice app without an app account. This policy explains local data, external AI processing and the information needed for payments.",
   "updatedLabel": "Last updated",
-  "updatedAt": "2026-10-12",
+  "updatedAt": "2026-12-04",
   "heading": "About this policy",
-  "opening": "Sonary is an AI voice practice app without an app account. This policy explains local data, external AI processing and the information needed for payments.",
+  "opening": "Cielrin is an AI voice practice app without an app account. This policy explains local data, external AI processing and the information needed for payments.",
   "sections": [
     {
       "title": "Local settings and microphone",
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Language, voice, favorites, subtitles and an optional name stay on the device. Optional progress summaries contain aggregate patterns, not transcripts. Microphone permission is used for calls; revoking it prevents microphone use."
+          "value": "Language, voice, favorites, subtitles, Study mode preferences, an optional name and any partner portrait images you choose to register stay only on your device (excluded from cloud backup) and are never uploaded. Optional progress summaries contain aggregate patterns, not transcripts. Microphone permission is used for calls; revoking it prevents microphone use."
         }
       ]
     },
@@ -22,7 +22,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Speech recognition uses Whisper on the device. Audio, recognized text, AI replies and conversation context are used only for the current call in memory. Sonary does not permanently save recordings, transcripts, call history or Residue; references are released when a call ends or fails."
+          "value": "Voice activity detection runs on the device so silence is not sent. Spoken audio segments, recognized text, AI replies and conversation context are used only for the current call in memory. Cielrin does not permanently save recordings, transcripts, call history or Residue; references are released when a call ends or fails."
         }
       ]
     },
@@ -31,7 +31,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "For AI replies, necessary recognized text and current context are sent through the Sonary server to OpenAI for replies, with Responses storage disabled. Selected speech providers receive text needed for synthesis. This is different from local non-storage: OpenAI may retain abuse-monitoring logs for up to 30 days. If Modal Functions is used for speech synthesis, its inputs and outputs may be retained for up to 7 days."
+          "value": "During calls, spoken audio segments and current conversation context are routed through the Cielrin gateway hosted on DigitalOcean in Singapore to OpenAI for speech recognition and AI reply generation, with Responses storage disabled. Reply text is routed through the Singapore gateway to Fish Audio (standard API) for speech synthesis. Local non-storage is distinct from third-party provider retention: OpenAI may retain abuse-monitoring logs for up to 30 days, and Fish Audio may process and retain synthesis inputs and outputs under its own privacy policy and terms."
         }
       ]
     },
@@ -49,7 +49,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "App Store or Google Play handles payment details. Sonary uses only necessary transaction identifiers, verification evidence, product and billing period, balances, reservations and settled usage seconds. These are accounting records, not conversation history. No advertising or tracking SDK is used by the current app."
+          "value": "App Store or Google Play handles payment details. Cielrin uses only necessary transaction identifiers, verification evidence, product and billing period, balances, reservations and settled usage seconds. These are accounting records, not conversation history. No advertising or tracking SDK is used by the current app."
         }
       ]
     },
@@ -83,7 +83,7 @@
   ],
   "externalLinks": [
     {
-      "label": "Sonary-specific Terms",
+      "label": "Cielrin-specific Terms",
       "href": "/terms/sonary/"
     },
     {
@@ -95,8 +95,8 @@
       "href": "https://developers.openai.com/api/docs/guides/your-data"
     },
     {
-      "label": "Modal — Security",
-      "href": "https://modal.com/docs/guide/security"
+      "label": "Fish Audio — Privacy Policy",
+      "href": "https://fish.audio/privacy/"
     }
   ]
 }

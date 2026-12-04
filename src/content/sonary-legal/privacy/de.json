@@ -1,19 +1,19 @@
 {
-  "appName": "Sonary",
-  "title": "Sonary Datenschutzerklärung",
-  "description": "Sonary ist eine KI-App für Sprachübungen ohne App-Konto. Diese Erklärung beschreibt lokale Daten, externe KI-Verarbeitung und notwendige Zahlungsinformationen.",
-  "intro": "Sonary ist eine KI-App für Sprachübungen ohne App-Konto. Diese Erklärung beschreibt lokale Daten, externe KI-Verarbeitung und notwendige Zahlungsinformationen.",
+  "appName": "Cielrin",
+  "title": "Cielrin Datenschutzerklärung",
+  "description": "Cielrin ist eine KI-App für Sprachübungen ohne App-Konto. Diese Erklärung beschreibt lokale Daten, externe KI-Verarbeitung und notwendige Zahlungsinformationen.",
+  "intro": "Cielrin ist eine KI-App für Sprachübungen ohne App-Konto. Diese Erklärung beschreibt lokale Daten, externe KI-Verarbeitung und notwendige Zahlungsinformationen.",
   "updatedLabel": "Zuletzt aktualisiert",
-  "updatedAt": "2026-10-12",
+  "updatedAt": "2026-12-04",
   "heading": "Zu dieser Erklärung",
-  "opening": "Sonary ist eine KI-App für Sprachübungen ohne App-Konto. Diese Erklärung beschreibt lokale Daten, externe KI-Verarbeitung und notwendige Zahlungsinformationen.",
+  "opening": "Cielrin ist eine KI-App für Sprachübungen ohne App-Konto. Diese Erklärung beschreibt lokale Daten, externe KI-Verarbeitung und notwendige Zahlungsinformationen.",
   "sections": [
     {
       "title": "Geräteeinstellungen und Mikrofon",
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Sprache, Stimme, Favoriten, Untertitel und ein optionaler Name bleiben auf dem Gerät. Freiwillige Fortschrittsübersichten enthalten zusammengefasste Muster, keine Transkripte. Die Mikrofonberechtigung gilt für Gespräche; ein Widerruf verhindert die Nutzung."
+          "value": "Sprache, Stimme, Favoriten, Untertitel, Lernmodus-Einstellungen, ein optionaler Name sowie selbst hinterlegte Porträtbilder bleiben ausschließlich auf dem Gerät (vom Cloud-Backup ausgeschlossen) und werden nicht hochgeladen. Freiwillige Fortschrittsübersichten enthalten zusammengefasste Muster, keine Transkripte. Die Mikrofonberechtigung gilt für Gespräche; ein Widerruf verhindert die Nutzung."
         }
       ]
     },
@@ -22,7 +22,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Die Spracherkennung nutzt Whisper auf dem Gerät. Audio, erkannter Text, KI-Antworten und Kontext werden nur im Arbeitsspeicher des aktuellen Gesprächs verwendet. Sonary speichert keine Aufnahmen, Transkripte, Gesprächsverläufe oder Residue dauerhaft; Referenzen werden beim Ende oder bei Fehlern freigegeben."
+          "value": "Die Stille-Erkennung läuft lokal auf dem Gerät, sodass Pausen nicht übertragen werden. Gesprochene Audioabschnitte, erkannter Text, KI-Antworten und Kontext werden nur im Arbeitsspeicher des aktuellen Gesprächs verwendet. Cielrin speichert keine Aufnahmen, Transkripte, Gesprächsverläufe oder Residue dauerhaft; Referenzen werden beim Ende oder bei Fehlern freigegeben."
         }
       ]
     },
@@ -31,7 +31,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Für KI-Antworten gelangen nötiger Text und aktueller Kontext über den Sonary-Server zu OpenAI; die Speicherung von Responses ist deaktiviert. Ausgewählte Sprachdienstleister erhalten Text zur Synthese. Lokale Nicht-Speicherung ist davon zu unterscheiden: OpenAI kann Protokolle zur Missbrauchskontrolle bis zu 30 Tage aufbewahren. Bei Sprachsynthese mit Modal Functions können Ein- und Ausgaben bis zu 7 Tage aufbewahrt werden."
+          "value": "Während eines Gesprächs werden gesprochene Audioabschnitte und der aktuelle Gesprächskontext über das bei DigitalOcean in Singapur gehostete Cielrin-Gateway an OpenAI zur Spracherkennung und Antwortgenerierung gesendet (mit deaktivierter Responses-Speicherung). Der Antworttext wird über das Gateway in Singapur zur Sprachsynthese an Fish Audio (Standard-API) übermittelt. Lokale Nicht-Speicherung unterscheidet sich von der Aufbewahrung durch Drittanbieter: OpenAI kann Protokolle zur Missbrauchsüberwachung bis zu 30 Tage aufbewahren, und Fish Audio kann Ein- und Ausgaben gemäß der eigenen Datenschutzrichtlinie und Bedingungen verarbeiten und aufbewahren."
         }
       ]
     },
@@ -40,7 +40,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Das Gateway nutzt DigitalOcean in Singapur. Ohne Anmeldung können öffentliche Schlüssel, Schlüsselkennung, App-Identität, Zähler und Integritätsnachweise verwendet werden. Empfänger, Länder und Aufbewahrungsfristen der externen Verarbeitung werden offengelegt; erforderliche Einwilligungen werden eingeholt. Relevante Anbieter- oder Regionsänderungen werden vor Nutzung mitgeteilt."
+          "value": "Das Gateway wird bei DigitalOcean in Singapur gehostet. Ohne Anmeldung können öffentliche Schlüssel, Schlüsselkennung, App-Identität, Zähler und Integritätsnachweise verwendet werden. Empfänger, Länder und Aufbewahrungsfristen der externen Verarbeitung werden offengelegt; erforderliche Einwilligungen werden eingeholt. Relevante Anbieter- oder Regionsänderungen werden vor Nutzung mitgeteilt."
         }
       ]
     },
@@ -49,7 +49,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "App Store oder Google Play verarbeitet Zahlungsdaten. Sonary verwendet nur notwendige Transaktionskennungen, Prüfbelege, Produkte, Abrechnungszeiträume, Guthaben, Reservierungen und abgerechnete Sekunden. Dies sind Abrechnungsdaten, kein Gesprächsverlauf. Die aktuelle App nutzt keine Werbe- oder Tracking-SDKs."
+          "value": "App Store oder Google Play verarbeitet Zahlungsdaten. Cielrin verwendet nur notwendige Transaktionskennungen, Prüfbelege, Produkte, Abrechnungszeiträume, Guthaben, Reservierungen und abgerechnete Sekunden. Dies sind Abrechnungsdaten, kein Gesprächsverlauf. Die aktuelle App nutzt keine Werbe- oder Tracking-SDKs."
         }
       ]
     },
@@ -83,7 +83,7 @@
   ],
   "externalLinks": [
     {
-      "label": "Sonary Nutzungsbedingungen",
+      "label": "Cielrin Nutzungsbedingungen",
       "href": "/terms/sonary/de/"
     },
     {
@@ -95,8 +95,8 @@
       "href": "https://developers.openai.com/api/docs/guides/your-data"
     },
     {
-      "label": "Modal — Security",
-      "href": "https://modal.com/docs/guide/security"
+      "label": "Fish Audio — Privacy Policy",
+      "href": "https://fish.audio/privacy/"
     }
   ]
 }

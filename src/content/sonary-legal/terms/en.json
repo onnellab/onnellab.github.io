@@ -1,19 +1,19 @@
 {
-  "appName": "Sonary",
-  "title": "Sonary-specific Terms",
-  "description": "These Sonary-specific terms supplement the common ONNELLAB terms. Please also read the privacy policy.",
-  "intro": "These Sonary-specific terms supplement the common ONNELLAB terms. Please also read the privacy policy.",
+  "appName": "Cielrin",
+  "title": "Cielrin-specific Terms",
+  "description": "These Cielrin-specific terms supplement the common ONNELLAB terms. Please also read the privacy policy.",
+  "intro": "These Cielrin-specific terms supplement the common ONNELLAB terms. Please also read the privacy policy.",
   "updatedLabel": "Last updated",
-  "updatedAt": "2026-10-12",
+  "updatedAt": "2026-12-04",
   "heading": "About these terms",
-  "opening": "These Sonary-specific terms supplement the common ONNELLAB terms. Please also read the privacy policy.",
+  "opening": "These Cielrin-specific terms supplement the common ONNELLAB terms. Please also read the privacy policy.",
   "sections": [
     {
       "title": "Service scope",
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Sonary provides short AI voice practice, not calls to real people or emergency services. Replies may be inaccurate and do not constitute professional advice or a guarantee of learning results."
+          "value": "Cielrin provides short AI voice practice, not calls to real people or emergency services. Replies may be inaccurate and do not constitute professional advice or a guarantee of learning results."
         }
       ]
     },
@@ -76,7 +76,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "The common ONNELLAB terms also apply; these Sonary-specific provisions govern this subject matter if they differ. Material changes will be disclosed before taking effect. Questions: onnellab.app@gmail.com"
+          "value": "The common ONNELLAB terms also apply; these Cielrin-specific provisions govern this subject matter if they differ. Material changes will be disclosed before taking effect. Questions: onnellab.app@gmail.com"
         }
       ]
     }

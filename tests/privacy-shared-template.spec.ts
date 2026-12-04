@@ -26,7 +26,8 @@ for (const { code, segment } of locales) {
       await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(10);
       await expect(page.locator('[data-locale-choice]')).toHaveCount(9);
       await expect(main.locator('section h3')).toHaveCount(8);
-      await expect(main.locator('header h1')).toContainText(new RegExp(publicSlug, 'i'));
+      const expectedTitle = app === 'sonary' ? 'cielrin' : publicSlug;
+      await expect(main.locator('header h1')).toContainText(new RegExp(expectedTitle, 'i'));
       await expect(main.locator('header time')).toHaveAttribute('datetime', /^2026-\d{2}-\d{2}$/);
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
       expect(overflow, `${route} horizontal overflow`).toBeLessThanOrEqual(1);

@@ -1,10 +1,10 @@
 {
-  "appName": "Sonary",
-  "title": "Termos do Sonary",
+  "appName": "Cielrin",
+  "title": "Termos do Cielrin",
   "description": "Estes termos complementam os termos comuns da ONNELLAB. Leia também a política de privacidade.",
   "intro": "Estes termos complementam os termos comuns da ONNELLAB. Leia também a política de privacidade.",
   "updatedLabel": "Última atualização",
-  "updatedAt": "2026-10-12",
+  "updatedAt": "2026-12-04",
   "heading": "Aplicação dos termos",
   "opening": "Estes termos complementam os termos comuns da ONNELLAB. Leia também a política de privacidade.",
   "sections": [
@@ -13,7 +13,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Sonary oferece práticas curtas de voz com IA, não ligações para pessoas reais nem serviços de emergência. Respostas podem estar incorretas e não são orientação profissional nem garantia de aprendizado."
+          "value": "Cielrin oferece práticas curtas de voz com IA, não ligações para pessoas reais nem serviços de emergência. Respostas podem estar incorretas e não são orientação profissional nem garantia de aprendizado."
         }
       ]
     },
@@ -76,7 +76,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Os termos comuns da ONNELLAB também se aplicam; as disposições específicas do Sonary prevalecem sobre o mesmo assunto em caso de diferença. Mudanças relevantes serão comunicadas antes de vigorar. Contato: onnellab.app@gmail.com"
+          "value": "Os termos comuns da ONNELLAB também se aplicam; as disposições específicas do Cielrin prevalecem sobre o mesmo assunto em caso de diferença. Mudanças relevantes serão comunicadas antes de vigorar. Contato: onnellab.app@gmail.com"
         }
       ]
     }

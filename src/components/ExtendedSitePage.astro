@@ -215,7 +215,7 @@ const appItems = productSources.map((source) => {
 }).sort((a, b) => a.title.localeCompare(b.title, 'en', { sensitivity: 'base' }));
 const privacyItems = [
   ...appItems,
-  { title: 'Sonary', privacy: allAppPrivacyRouteFor('sonary', locale), privacyDate: getPrivacyPolicyDocument('sonary', locale).updatedAt, platforms: ['iOS', 'Android'] }
+  { title: 'Cielrin', privacy: allAppPrivacyRouteFor('sonary', locale), privacyDate: getPrivacyPolicyDocument('sonary', locale).updatedAt, platforms: ['iOS', 'Android'] }
 ].sort((a, b) => a.title.localeCompare(b.title, 'en'));
 const featured = appItems.find((item) => item.slug === 'tagweaver');
 const releasedAppLinks = new Map(productSources.filter((source) => statusKind(source.meta.status) === 'released')

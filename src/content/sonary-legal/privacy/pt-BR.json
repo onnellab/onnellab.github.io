@@ -1,19 +1,19 @@
 {
-  "appName": "Sonary",
-  "title": "Sonary Política de Privacidade",
-  "description": "Sonary é um app de prática de voz com IA, sem conta no app. Esta política explica dados locais, processamento externo por IA e informações necessárias para pagamentos.",
-  "intro": "Sonary é um app de prática de voz com IA, sem conta no app. Esta política explica dados locais, processamento externo por IA e informações necessárias para pagamentos.",
+  "appName": "Cielrin",
+  "title": "Cielrin Política de Privacidade",
+  "description": "Cielrin é um app de prática de voz com IA, sem conta no app. Esta política explica dados locais, processamento externo por IA e informações necessárias para pagamentos.",
+  "intro": "Cielrin é um app de prática de voz com IA, sem conta no app. Esta política explica dados locais, processamento externo por IA e informações necessárias para pagamentos.",
   "updatedLabel": "Última atualização",
-  "updatedAt": "2026-10-12",
+  "updatedAt": "2026-12-04",
   "heading": "Sobre a política",
-  "opening": "Sonary é um app de prática de voz com IA, sem conta no app. Esta política explica dados locais, processamento externo por IA e informações necessárias para pagamentos.",
+  "opening": "Cielrin é um app de prática de voz com IA, sem conta no app. Esta política explica dados locais, processamento externo por IA e informações necessárias para pagamentos.",
   "sections": [
     {
       "title": "Configurações e microfone",
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Idioma, voz, favoritos, legendas e nome opcional ficam no dispositivo. Resumos opcionais de progresso contêm padrões agregados, não transcrições. A permissão de microfone é usada nas chamadas; revogá-la impede seu uso."
+          "value": "Idioma, voz, favoritos, legendas, modo de estudo, nome opcional e quaisquer imagens de perfil que você cadastrar permanecem apenas no aparelho (excluídas do backup na nuvem) e nunca são enviadas. Resumos opcionais de progresso contêm padrões agregados, não transcrições. A permissão de microfone é usada nas chamadas; revogá-la impede seu uso."
         }
       ]
     },
@@ -22,7 +22,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "O reconhecimento de voz usa Whisper no dispositivo. Áudio, texto reconhecido, respostas e contexto são usados apenas na memória da chamada atual. Sonary não salva permanentemente gravações, transcrições, histórico de chamadas ou Residue; as referências são liberadas ao encerrar ou ocorrer um erro."
+          "value": "A detecção de atividade de voz roda no dispositivo para que o silêncio não seja enviado. Trechos de áudio falados, texto reconhecido, respostas de IA e contexto são usados apenas na memória da chamada atual. O Cielrin não salva permanentemente gravações, transcrições, histórico de chamadas ou Residue; as referências são liberadas ao encerrar ou ocorrer um erro."
         }
       ]
     },
@@ -31,7 +31,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Para gerar respostas, o texto necessário e o contexto atual passam pelo servidor Sonary até a OpenAI, com armazenamento de Responses desativado. Provedores de voz selecionados recebem o texto para síntese. Isso difere de não salvar localmente: a OpenAI pode manter registros de monitoramento de abuso por até 30 dias. Se Modal Functions for usado na síntese de voz, entradas e saídas podem ser mantidas por até 7 dias."
+          "value": "Durante as chamadas, os trechos de fala e o contexto atual passam pelo gateway do Cielrin hospedado na DigitalOcean, em Singapura, até a OpenAI para reconhecimento de fala e geração de respostas (com armazenamento de Responses desativado). O texto da resposta passa pelo gateway em Singapura até a Fish Audio (API padrão) para síntese de voz. Não salvar localmente difere da retenção de terceiros: a OpenAI pode manter registros de monitoramento de abuso por até 30 dias, e a Fish Audio pode tratar e reter entradas e saídas conforme sua própria política de privacidade e termos."
         }
       ]
     },
@@ -40,7 +40,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "O gateway usa DigitalOcean em Singapura. A autenticação da instalação pode usar chave pública, identificador da chave, identidade do app, contadores e evidências de integridade, sem login. Informamos destinatários, países e retenção do processamento externo e obtemos consentimento quando necessário. Alterações de provedor ou região que afetem o tratamento serão informadas antes do uso."
+          "value": "O gateway é hospedado na DigitalOcean em Singapura. A autenticação da instalação pode usar chave pública, identificador da chave, identidade do app, contadores e evidências de integridade, sem login. Informamos destinatários, países e retenção do processamento externo e obtemos consentimento quando necessário. Alterações de provedor ou região que afetem o tratamento serão informadas antes do uso."
         }
       ]
     },
@@ -49,7 +49,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "App Store ou Google Play trata os dados de pagamento. Sonary usa apenas identificadores de transação, evidências de verificação, produto, período de cobrança, saldos, reservas e segundos liquidados necessários. São registros contábeis, não histórico de conversas. O app atual não usa SDK de publicidade ou rastreamento."
+          "value": "App Store ou Google Play trata os dados de pagamento. Cielrin usa apenas identificadores de transação, evidências de verificação, produto, período de cobrança, saldos, reservas e segundos liquidados necessários. São registros contábeis, não histórico de conversas. O app atual não usa SDK de publicidade ou rastreamento."
         }
       ]
     },
@@ -83,7 +83,7 @@
   ],
   "externalLinks": [
     {
-      "label": "Termos do Sonary",
+      "label": "Termos do Cielrin",
       "href": "/terms/sonary/pt-br/"
     },
     {
@@ -95,8 +95,8 @@
       "href": "https://developers.openai.com/api/docs/guides/your-data"
     },
     {
-      "label": "Modal — Security",
-      "href": "https://modal.com/docs/guide/security"
+      "label": "Fish Audio — Privacy Policy",
+      "href": "https://fish.audio/privacy/"
     }
   ]
 }

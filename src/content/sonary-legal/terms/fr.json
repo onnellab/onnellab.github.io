@@ -1,19 +1,19 @@
 {
-  "appName": "Sonary",
-  "title": "Conditions de Sonary",
-  "description": "Ces conditions complètent les conditions communes ONNELLAB pour Sonary. Consultez aussi la politique de confidentialité.",
-  "intro": "Ces conditions complètent les conditions communes ONNELLAB pour Sonary. Consultez aussi la politique de confidentialité.",
+  "appName": "Cielrin",
+  "title": "Conditions de Cielrin",
+  "description": "Ces conditions complètent les conditions communes ONNELLAB pour Cielrin. Consultez aussi la politique de confidentialité.",
+  "intro": "Ces conditions complètent les conditions communes ONNELLAB pour Cielrin. Consultez aussi la politique de confidentialité.",
   "updatedLabel": "Dernière mise à jour",
-  "updatedAt": "2026-10-12",
+  "updatedAt": "2026-12-04",
   "heading": "Application des conditions",
-  "opening": "Ces conditions complètent les conditions communes ONNELLAB pour Sonary. Consultez aussi la politique de confidentialité.",
+  "opening": "Ces conditions complètent les conditions communes ONNELLAB pour Cielrin. Consultez aussi la politique de confidentialité.",
   "sections": [
     {
       "title": "Objet du service",
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Sonary propose de courtes pratiques vocales avec IA, pas des appels à des personnes réelles ou aux urgences. Les réponses peuvent être inexactes et ne constituent ni conseil professionnel ni garantie de résultat."
+          "value": "Cielrin propose de courtes pratiques vocales avec IA, pas des appels à des personnes réelles ou aux urgences. Les réponses peuvent être inexactes et ne constituent ni conseil professionnel ni garantie de résultat."
         }
       ]
     },
@@ -76,7 +76,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Les conditions communes ONNELLAB s’appliquent aussi ; les dispositions Sonary prévalent sur le même sujet en cas de différence. Les changements importants seront annoncés avant leur effet. Contact : onnellab.app@gmail.com"
+          "value": "Les conditions communes ONNELLAB s’appliquent aussi ; les dispositions Cielrin prévalent sur le même sujet en cas de différence. Les changements importants seront annoncés avant leur effet. Contact : onnellab.app@gmail.com"
         }
       ]
     }

@@ -1,10 +1,10 @@
 {
-  "appName": "Sonary",
-  "title": "Sonary 使用条款",
+  "appName": "Cielrin",
+  "title": "Cielrin 使用条款",
   "description": "本条款补充 ONNELLAB 公共条款，请同时阅读隐私政策。",
   "intro": "本条款补充 ONNELLAB 公共条款，请同时阅读隐私政策。",
   "updatedLabel": "最后更新",
-  "updatedAt": "2026-10-12",
+  "updatedAt": "2026-12-04",
   "heading": "条款适用",
   "opening": "本条款补充 ONNELLAB 公共条款，请同时阅读隐私政策。",
   "sections": [
@@ -13,7 +13,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Sonary 提供简短 AI 语音练习，不连接真人电话或紧急服务。回复可能不准确，不构成专业建议或学习效果保证。"
+          "value": "Cielrin 提供简短 AI 语音练习，不连接真人电话或紧急服务。回复可能不准确，不构成专业建议或学习效果保证。"
         }
       ]
     },
@@ -76,7 +76,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "ONNELLAB 公共条款同时适用；同一事项不同之处以 Sonary 补充规定为准。重大变更在生效前告知。联系：onnellab.app@gmail.com"
+          "value": "ONNELLAB 公共条款同时适用；同一事项不同之处以 Cielrin 补充规定为准。重大变更在生效前告知。联系：onnellab.app@gmail.com"
         }
       ]
     }

@@ -1,19 +1,19 @@
 {
-  "appName": "Sonary",
-  "title": "Sonary 개인정보처리방침",
-  "description": "Sonary는 앱 계정 없이 사용하는 AI 음성 연습 앱입니다. 이 방침은 기기 내 정보, 외부 AI 처리와 결제에 필요한 정보의 처리를 설명합니다.",
-  "intro": "Sonary는 앱 계정 없이 사용하는 AI 음성 연습 앱입니다. 이 방침은 기기 내 정보, 외부 AI 처리와 결제에 필요한 정보의 처리를 설명합니다.",
+  "appName": "Cielrin",
+  "title": "Cielrin 개인정보처리방침",
+  "description": "Cielrin은 앱 계정 없이 사용하는 AI 음성 연습 앱입니다. 이 방침은 기기 내 정보, 외부 AI 처리와 결제에 필요한 정보의 처리를 설명합니다.",
+  "intro": "Cielrin은 앱 계정 없이 사용하는 AI 음성 연습 앱입니다. 이 방침은 기기 내 정보, 외부 AI 처리와 결제에 필요한 정보의 처리를 설명합니다.",
   "updatedLabel": "최종 업데이트",
-  "updatedAt": "2026-10-12",
+  "updatedAt": "2026-12-04",
   "heading": "개인정보 처리 안내",
-  "opening": "Sonary는 앱 계정 없이 사용하는 AI 음성 연습 앱입니다. 이 방침은 기기 내 정보, 외부 AI 처리와 결제에 필요한 정보의 처리를 설명합니다.",
+  "opening": "Cielrin은 앱 계정 없이 사용하는 AI 음성 연습 앱입니다. 이 방침은 기기 내 정보, 외부 AI 처리와 결제에 필요한 정보의 처리를 설명합니다.",
   "sections": [
     {
       "title": "기기 설정과 마이크",
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "언어, 음성, 즐겨찾기, 자막과 선택 입력 이름은 기기에 저장합니다. 선택한 진도 요약은 원문이 아닌 집계 패턴만 포함합니다. 마이크 권한은 통화에 사용하며 권한을 철회하면 마이크를 사용할 수 없습니다."
+          "value": "언어, 음성, 즐겨찾기, 자막, 공부 모드 설정, 선택 입력 이름과 사용자가 직접 등록한 상대방 이미지는 기기에만 저장하며 클라우드 백업에서 제외합니다. 선택한 진도 요약은 원문이 아닌 집계 패턴만 포함합니다. 마이크 권한은 통화에 사용하며 권한을 철회하면 마이크를 사용할 수 없습니다."
         }
       ]
     },
@@ -22,7 +22,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "음성 인식은 기기 내 Whisper로 처리합니다. 녹음, 인식 문장, AI 답변과 대화 문맥은 현재 통화 중 메모리에서만 사용합니다. Sonary는 녹음·발화 원문·통화 기록·Residue를 영구 저장하지 않으며 종료나 오류 시 참조를 해제합니다."
+          "value": "말하는 구간 감지는 기기 내에서 처리하여 침묵 구간은 전송하지 않습니다. 발화 음성 구간, 인식 문장, AI 답변과 대화 문맥은 현재 통화 중 메모리에서만 사용합니다. Cielrin은 녹음·발화 원문·통화 기록·Residue를 영구 저장하지 않으며 종료나 오류 시 참조를 해제합니다."
         }
       ]
     },
@@ -31,7 +31,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "AI 답변을 위해 필요한 인식 문장과 현재 문맥을 Sonary 서버를 거쳐 OpenAI에 보내 답변을 만듭니다. Responses 저장은 비활성화합니다. 선택한 음성 공급자에는 합성에 필요한 문장을 보냅니다. 기기 내 미저장과 공급자 보존은 다릅니다. OpenAI의 오남용 모니터링 로그는 최대 30일 보존될 수 있습니다. 음성 합성에 Modal Functions를 사용하면 입출력은 최대 7일 보존될 수 있습니다."
+          "value": "통화 중 발화 음성 구간과 현재 대화 문맥은 싱가포르의 DigitalOcean에 호스팅된 Cielrin 게이트웨이를 거쳐 OpenAI로 전송되어 음성 인식과 AI 답변 생성에 사용합니다. OpenAI Responses 저장은 비활성화합니다. 생성된 답변 문장은 싱가포르 게이트웨이를 거쳐 Fish Audio(표준 API)로 전송되어 음성 합성에 사용합니다. 기기 내 미저장과 외부 공급자 보존은 다릅니다. OpenAI의 오남용 모니터링 로그는 최대 30일 보존될 수 있으며, Fish Audio는 자체 개인정보처리방침 및 약관에 따라 입출력을 처리·보존할 수 있습니다."
         }
       ]
     },
@@ -49,7 +49,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "결제 정보는 App Store 또는 Google Play가 처리합니다. Sonary는 거래 식별자·검증 증거·상품·결제 기간·잔액·예약·정산 사용 초 등 필요한 최소 정보만 사용합니다. 이는 정산 정보이며 대화 기록이 아닙니다. 현재 앱에는 광고·추적 SDK가 없습니다."
+          "value": "결제 정보는 App Store 또는 Google Play가 처리합니다. Cielrin은 거래 식별자·검증 증거·상품·결제 기간·잔액·예약·정산 사용 초 등 필요한 최소 정보만 사용합니다. 이는 정산 정보이며 대화 기록이 아닙니다. 현재 앱에는 광고·추적 SDK가 없습니다."
         }
       ]
     },
@@ -83,7 +83,7 @@
   ],
   "externalLinks": [
     {
-      "label": "Sonary 이용약관",
+      "label": "Cielrin 이용약관",
       "href": "/terms/sonary/ko/"
     },
     {
@@ -95,8 +95,8 @@
       "href": "https://developers.openai.com/api/docs/guides/your-data"
     },
     {
-      "label": "Modal — Security",
-      "href": "https://modal.com/docs/guide/security"
+      "label": "Fish Audio — Privacy Policy",
+      "href": "https://fish.audio/privacy/"
     }
   ]
 }

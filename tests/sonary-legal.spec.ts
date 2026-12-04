@@ -14,16 +14,18 @@ for (const [locale, segment] of locales) {
       await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://onnellab.com${route}`);
       await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(10);
       await expect(main.locator('section h3')).toHaveCount(8);
-      await expect(main.locator('header time')).toHaveAttribute('datetime', '2026-10-12');
+      await expect(main.locator('header time')).toHaveAttribute('datetime', '2026-12-04');
       await expect(page.locator(`a[href="/${kind === 'privacy' ? 'terms' : 'privacy'}/sonary/${segment}"]`)).toBeVisible();
       await expect(page.locator('.external-policy-links').locator(`a[href="/terms/${segment}"]`)).toBeVisible();
       const text = await main.innerText();
       expect(text).not.toMatch(/not yet available|not yet on sale|まだ提供していません|아직 제공되지|尚未开放|尚未開放|noch nicht verfügbar|ainda não estão disponíveis|ne sont pas encore disponibles|aún no están disponibles/);
       if (kind === 'privacy') {
-        expect(text).toContain('OpenAI'); expect(text).toContain('Modal');
-        expect(text).toMatch(/30/); expect(text).toMatch(/7/);
+        expect(text).toContain('Cielrin');
+        expect(text).toContain('OpenAI'); expect(text).toContain('Fish Audio'); expect(text).toContain('DigitalOcean');
+        expect(text).toMatch(/30/);
         await expect(main.locator('section a[href="mailto:onnellab.app@gmail.com"]')).toBeVisible();
-      } else { expect(text).toMatch(/60/); expect(text).toMatch(/120/); expect(text).toMatch(/30/); expect(text).toMatch(/1/); }
+        await expect(page.locator('.external-policy-links a[href="https://fish.audio/privacy/"]')).toBeVisible();
+      } else { expect(text).toContain('Cielrin'); expect(text).toMatch(/60/); expect(text).toMatch(/120/); expect(text).toMatch(/30/); expect(text).toMatch(/1/); }
       // Keyboard-operated language selector must keep navigation within this document family.
       const summary = page.locator('.locale-menu summary');
       await summary.focus(); await page.keyboard.press('Enter');

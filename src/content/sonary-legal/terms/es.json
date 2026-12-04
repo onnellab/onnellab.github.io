@@ -1,10 +1,10 @@
 {
-  "appName": "Sonary",
-  "title": "Condiciones de Sonary",
+  "appName": "Cielrin",
+  "title": "Condiciones de Cielrin",
   "description": "Estas condiciones complementan las condiciones comunes de ONNELLAB. Consulte también la política de privacidad.",
   "intro": "Estas condiciones complementan las condiciones comunes de ONNELLAB. Consulte también la política de privacidad.",
   "updatedLabel": "Última actualización",
-  "updatedAt": "2026-10-12",
+  "updatedAt": "2026-12-04",
   "heading": "Aplicación de las condiciones",
   "opening": "Estas condiciones complementan las condiciones comunes de ONNELLAB. Consulte también la política de privacidad.",
   "sections": [
@@ -13,7 +13,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Sonary ofrece prácticas breves de voz con IA, no llamadas a personas reales ni servicios de emergencia. Las respuestas pueden ser incorrectas y no son asesoramiento profesional ni garantía de aprendizaje."
+          "value": "Cielrin ofrece prácticas breves de voz con IA, no llamadas a personas reales ni servicios de emergencia. Las respuestas pueden ser incorrectas y no son asesoramiento profesional ni garantía de aprendizaje."
         }
       ]
     },
@@ -76,7 +76,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "También se aplican las condiciones comunes de ONNELLAB; las disposiciones de Sonary prevalecen sobre el mismo asunto si difieren. Los cambios importantes se comunicarán antes de entrar en vigor. Contacto: onnellab.app@gmail.com"
+          "value": "También se aplican las condiciones comunes de ONNELLAB; las disposiciones de Cielrin prevalecen sobre el mismo asunto si difieren. Los cambios importantes se comunicarán antes de entrar en vigor. Contacto: onnellab.app@gmail.com"
         }
       ]
     }

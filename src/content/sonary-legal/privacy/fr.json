@@ -1,19 +1,19 @@
 {
-  "appName": "Sonary",
-  "title": "Sonary Politique de confidentialité",
-  "description": "Sonary est une application de pratique vocale avec IA, sans compte dans l’application. Cette politique décrit les données locales, le traitement externe par IA et les informations nécessaires aux paiements.",
-  "intro": "Sonary est une application de pratique vocale avec IA, sans compte dans l’application. Cette politique décrit les données locales, le traitement externe par IA et les informations nécessaires aux paiements.",
+  "appName": "Cielrin",
+  "title": "Cielrin Politique de confidentialité",
+  "description": "Cielrin est une application de pratique vocale avec IA, sans compte dans l’application. Cette politique décrit les données locales, le traitement externe par IA et les informations nécessaires aux paiements.",
+  "intro": "Cielrin est une application de pratique vocale avec IA, sans compte dans l’application. Cette politique décrit les données locales, le traitement externe par IA et les informations nécessaires aux paiements.",
   "updatedLabel": "Dernière mise à jour",
-  "updatedAt": "2026-10-12",
+  "updatedAt": "2026-12-04",
   "heading": "À propos de cette politique",
-  "opening": "Sonary est une application de pratique vocale avec IA, sans compte dans l’application. Cette politique décrit les données locales, le traitement externe par IA et les informations nécessaires aux paiements.",
+  "opening": "Cielrin est une application de pratique vocale avec IA, sans compte dans l’application. Cette politique décrit les données locales, le traitement externe par IA et les informations nécessaires aux paiements.",
   "sections": [
     {
       "title": "Réglages et microphone",
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Langue, voix, favoris, sous-titres et nom facultatif restent sur l’appareil. Les résumés facultatifs de progression contiennent des tendances agrégées, pas de transcription. Le microphone sert aux appels ; retirer l’autorisation empêche son utilisation."
+          "value": "Langue, voix, favoris, sous-titres, mode étude, nom facultatif et images de portrait que vous enregistrez restent uniquement sur votre appareil (exclus de la sauvegarde cloud) et ne sont jamais envoyés. Les résumés facultatifs de progression contiennent des tendances agrégées, pas de transcription. Le microphone sert aux appels ; retirer l’autorisation empêche son utilisation."
         }
       ]
     },
@@ -22,7 +22,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "La reconnaissance vocale utilise Whisper sur l’appareil. Audio, texte reconnu, réponses et contexte sont utilisés uniquement en mémoire pour l’appel en cours. Sonary ne conserve pas durablement d’enregistrements, de transcriptions, d’historique d’appels ni de Residue ; les références sont libérées à la fin ou en cas d’erreur."
+          "value": "La détection de la voix s’effectue sur l’appareil afin de ne pas envoyer les silences. Les segments audio parlés, le texte reconnu, les réponses IA et le contexte sont utilisés uniquement en mémoire pour l’appel en cours. Cielrin ne conserve pas durablement d’enregistrements, de transcriptions, d’historique d’appels ni de Residue ; les références sont libérées à la fin ou en cas d’erreur."
         }
       ]
     },
@@ -31,7 +31,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Pour générer des réponses, le texte nécessaire et le contexte actuel passent par le serveur Sonary vers OpenAI, avec le stockage de Responses désactivé. Les fournisseurs vocaux choisis reçoivent le texte nécessaire à la synthèse. Cela diffère de l’absence de stockage local : OpenAI peut conserver des journaux de surveillance des abus jusqu’à 30 jours. Si Modal Functions est utilisé pour la synthèse vocale, ses entrées et sorties peuvent être conservées jusqu’à 7 jours."
+          "value": "Pendant les appels, les segments vocaux et le contexte actuel transitent par la passerelle Cielrin hébergée chez DigitalOcean à Singapour vers OpenAI pour la reconnaissance vocale et la génération des réponses (avec le stockage de Responses désactivé). Le texte des réponses transite par la passerelle de Singapour vers Fish Audio (API standard) pour la synthèse vocale. L’absence de stockage local diffère de la conservation par les prestataires : OpenAI peut conserver des journaux de surveillance des abus jusqu’à 30 jours, et Fish Audio peut traiter et conserver les entrées et sorties conformément à sa propre politique de confidentialité et à ses conditions."
         }
       ]
     },
@@ -40,7 +40,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "La passerelle utilise DigitalOcean à Singapour. L’installation peut être authentifiée sans connexion par clé publique, identifiant de clé, identité de l’application, compteurs et preuves d’intégrité. Les destinataires, pays et durées du traitement externe sont précisés et les consentements requis obtenus. Les changements de fournisseur ou de région affectant le traitement seront annoncés avant utilisation."
+          "value": "La passerelle est hébergée chez DigitalOcean à Singapour. L’installation peut être authentifiée sans connexion par clé publique, identifiant de clé, identité de l’application, compteurs et preuves d’intégrité. Les destinataires, pays et durées du traitement externe sont précisés et les consentements requis obtenus. Les changements de fournisseur ou de région affectant le traitement seront annoncés avant utilisation."
         }
       ]
     },
@@ -49,7 +49,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "App Store ou Google Play traite les données de paiement. Sonary utilise uniquement les identifiants de transaction, preuves de vérification, produit, période, soldes, réservations et secondes facturées nécessaires. Ce sont des données comptables, pas un historique de conversations. L’application actuelle n’utilise pas de SDK publicitaire ou de suivi."
+          "value": "App Store ou Google Play traite les données de paiement. Cielrin utilise uniquement les identifiants de transaction, preuves de vérification, produit, période, soldes, réservations et secondes facturées nécessaires. Ce sont des données comptables, pas un historique de conversations. L’application actuelle n’utilise pas de SDK publicitaire ou de suivi."
         }
       ]
     },
@@ -83,7 +83,7 @@
   ],
   "externalLinks": [
     {
-      "label": "Conditions de Sonary",
+      "label": "Conditions de Cielrin",
       "href": "/terms/sonary/fr/"
     },
     {
@@ -95,8 +95,8 @@
       "href": "https://developers.openai.com/api/docs/guides/your-data"
     },
     {
-      "label": "Modal — Security",
-      "href": "https://modal.com/docs/guide/security"
+      "label": "Fish Audio — Privacy Policy",
+      "href": "https://fish.audio/privacy/"
     }
   ]
 }

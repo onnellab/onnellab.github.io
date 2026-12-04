@@ -1,12 +1,12 @@
 {
-  "appName": "Sonary",
-  "title": "Sonary 利用規約",
-  "description": "共通ONNELLAB規約を補足するSonary規約です。プライバシーポリシーもご確認ください。",
-  "intro": "共通ONNELLAB規約を補足するSonary規約です。プライバシーポリシーもご確認ください。",
+  "appName": "Cielrin",
+  "title": "Cielrin 利用規約",
+  "description": "共通ONNELLAB規約を補足するCielrin規約です。プライバシーポリシーもご確認ください。",
+  "intro": "共通ONNELLAB規約を補足するCielrin規約です。プライバシーポリシーもご確認ください。",
   "updatedLabel": "最終更新",
-  "updatedAt": "2026-10-12",
+  "updatedAt": "2026-12-04",
   "heading": "規約の適用",
-  "opening": "共通ONNELLAB規約を補足するSonary規約です。プライバシーポリシーもご確認ください。",
+  "opening": "共通ONNELLAB規約を補足するCielrin規約です。プライバシーポリシーもご確認ください。",
   "sections": [
     {
       "title": "サービスの範囲",
@@ -76,7 +76,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "共通ONNELLAB規約も適用され、同じ事項で異なる場合はSonaryの補足規定を優先します。重要な変更は発効前に通知します。連絡先: onnellab.app@gmail.com"
+          "value": "共通ONNELLAB規約も適用され、同じ事項で異なる場合はCielrinの補足規定を優先します。重要な変更は発効前に通知します。連絡先: onnellab.app@gmail.com"
         }
       ]
     }

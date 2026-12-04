@@ -1,19 +1,19 @@
 {
-  "appName": "Sonary",
-  "title": "Sonary 隱私權政策",
-  "description": "Sonary 是不需應用程式帳號的 AI 語音練習工具。本政策說明本機資料、外部 AI 處理及付款所需資訊。",
-  "intro": "Sonary 是不需應用程式帳號的 AI 語音練習工具。本政策說明本機資料、外部 AI 處理及付款所需資訊。",
+  "appName": "Cielrin",
+  "title": "Cielrin 隱私權政策",
+  "description": "Cielrin 是不需應用程式帳號的 AI 語音練習工具。本政策說明本機資料、外部 AI 處理及付款所需資訊。",
+  "intro": "Cielrin 是不需應用程式帳號的 AI 語音練習工具。本政策說明本機資料、外部 AI 處理及付款所需資訊。",
   "updatedLabel": "最後更新",
-  "updatedAt": "2026-10-12",
+  "updatedAt": "2026-12-04",
   "heading": "隱私說明",
-  "opening": "Sonary 是不需應用程式帳號的 AI 語音練習工具。本政策說明本機資料、外部 AI 處理及付款所需資訊。",
+  "opening": "Cielrin 是不需應用程式帳號的 AI 語音練習工具。本政策說明本機資料、外部 AI 處理及付款所需資訊。",
   "sections": [
     {
       "title": "本機設定與麥克風",
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "語言、聲音、收藏、字幕與選填姓名儲存於裝置。自願啟用的進度摘要僅含彙總模式，不含發言原文。麥克風權限用於通話；撤銷後無法使用麥克風。"
+          "value": "語言、聲音、收藏、字幕、學習模式設定、選填姓名及您自行登錄的對象頭像圖片僅儲存於本機（排除雲端備份），絕不會上傳至伺服器。自願啟用的進度摘要僅含彙總模式，不含發言原文。麥克風權限用於通話；撤銷後無法使用麥克風。"
         }
       ]
     },
@@ -22,7 +22,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "語音辨識使用裝置內 Whisper。錄音、辨識文字、AI 回覆及情境僅用於目前通話的記憶體。Sonary 不永久儲存錄音、原文、通話歷史或 Residue，結束或發生錯誤時解除參照。"
+          "value": "語音活動偵測於裝置端執行，靜音片段不會傳送。說話語音片段、辨識文字、AI 回覆及對話脈絡僅於目前通話期間在記憶體中使用。Cielrin 不會永久儲存錄音、發言原文、通話紀錄或 Residue，通話結束或發生錯誤時即釋放參照。"
         }
       ]
     },
@@ -31,7 +31,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "產生 AI 回覆時，必要的辨識文字與情境經 Sonary 伺服器傳送至 OpenAI，關閉 Responses 儲存以產生回覆。選定語音供應商接收合成所需文字。本機不儲存不代表供應商不保留；OpenAI 的濫用監控紀錄可能保留最多 30 天。若使用 Modal Functions 合成語音，其輸入輸出可能保留最多 7 天。"
+          "value": "通話期間，說話語音片段與目前對話脈絡會經由託管於新加坡 DigitalOcean 的 Cielrin 閘道傳送至 OpenAI，用於語音辨識與產生 AI 回覆（並停用 Responses 儲存）。回覆文字會經由新加坡閘道傳送至 Fish Audio（標準 API）進行語音合成。本機不儲存與外部供應商保留政策不同：OpenAI 的濫用監控紀錄可能保留最多 30 天，Fish Audio 亦可能依其隱私權政策與條款處理或保留輸入與輸出資料。"
         }
       ]
     },
@@ -40,7 +40,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "閘道使用新加坡 DigitalOcean。可不經登入使用公開金鑰、金鑰識別碼、應用程式身分、計數器與平台完整性證據。外部處理的接收方、處理國家及保留期間會予以說明，並取得必要同意。影響處理的供應商或地區變更會於使用前告知。"
+          "value": "閘道託管於新加坡的 DigitalOcean。無需登入即可使用公開金鑰、金鑰識別碼、應用程式身分、計數器與平台完整性證據進行安裝驗證。外部處理的接收方、處理國家及保留期間皆會清楚說明並取得必要同意。影響處理流程的供應商或地區變更將於使用前告知。"
         }
       ]
     },
@@ -49,7 +49,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "App Store 或 Google Play 處理付款資訊。Sonary 僅使用必要的交易識別碼、驗證證據、商品、計費期間、餘額、預留與結算秒數。這些是結算紀錄，不是對話歷史。目前應用程式不含廣告或追蹤 SDK。"
+          "value": "App Store 或 Google Play 處理付款資訊。Cielrin 僅使用必要的交易識別碼、驗證證據、商品、計費期間、餘額、預留與結算秒數。這些是結算紀錄，不是對話歷史。目前應用程式不含廣告或追蹤 SDK。"
         }
       ]
     },
@@ -83,7 +83,7 @@
   ],
   "externalLinks": [
     {
-      "label": "Sonary 使用條款",
+      "label": "Cielrin 使用條款",
       "href": "/terms/sonary/zh-hant/"
     },
     {
@@ -95,8 +95,8 @@
       "href": "https://developers.openai.com/api/docs/guides/your-data"
     },
     {
-      "label": "Modal — Security",
-      "href": "https://modal.com/docs/guide/security"
+      "label": "Fish Audio — Privacy Policy",
+      "href": "https://fish.audio/privacy/"
     }
   ]
 }
