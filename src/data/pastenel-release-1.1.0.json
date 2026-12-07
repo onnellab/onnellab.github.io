@@ -1,0 +1,118 @@
+{
+  "appSlug": "pastenel",
+  "appName": "Pastenel",
+  "version": "1.1.0",
+  "tag": "v1.1.0",
+  "platform": "iOS",
+  "releasedDate": "2026-12-01",
+  "title": "Pastenel v1.1.0",
+  "summary": "Pro unlocked with an offer code can now be recovered with Restore purchase, and it’s checked automatically when you open the app.",
+  "summaryKo": "오퍼 코드로 받은 Pro도 '구매 복원'으로 되찾을 수 있고, 앱을 열면 자동으로 확인해요.",
+  "changes": [
+    "Pro unlocked with an offer code can now be recovered with Restore purchase, and it’s checked automatically when you open the app.",
+    "Long-pressing a clip opens the Edit and Delete menu instead of deleting it right away.",
+    "Clips saved with the keyboard appear as soon as you return to the app.",
+    "Your history opens correctly even if you used the keyboard before opening the app.",
+    "You’ll be told when a purchase is waiting for approval or when deleting, editing or pinning fails."
+  ],
+  "changesKo": [
+    "오퍼 코드로 받은 Pro도 '구매 복원'으로 되찾을 수 있고, 앱을 열면 자동으로 확인해요.",
+    "클립을 길게 누르면 바로 지우지 않고 편집·삭제 메뉴가 열려요.",
+    "키보드로 저장한 클립이 앱으로 돌아오면 바로 보여요.",
+    "앱을 열기 전에 키보드를 먼저 써도 기록을 정상적으로 불러와요.",
+    "구매가 승인을 기다리는 중이거나 삭제·편집·고정에 실패하면 알려 드려요."
+  ],
+  "localizations": {
+    "ko": {
+      "summary": "오퍼 코드로 받은 Pro도 '구매 복원'으로 되찾을 수 있고, 앱을 열면 자동으로 확인해요.",
+      "changes": [
+        "오퍼 코드로 받은 Pro도 '구매 복원'으로 되찾을 수 있고, 앱을 열면 자동으로 확인해요.",
+        "클립을 길게 누르면 바로 지우지 않고 편집·삭제 메뉴가 열려요.",
+        "키보드로 저장한 클립이 앱으로 돌아오면 바로 보여요.",
+        "앱을 열기 전에 키보드를 먼저 써도 기록을 정상적으로 불러와요.",
+        "구매가 승인을 기다리는 중이거나 삭제·편집·고정에 실패하면 알려 드려요."
+      ]
+    },
+    "en": {
+      "summary": "Pro unlocked with an offer code can now be recovered with Restore purchase, and it’s checked automatically when you open the app.",
+      "changes": [
+        "Pro unlocked with an offer code can now be recovered with Restore purchase, and it’s checked automatically when you open the app.",
+        "Long-pressing a clip opens the Edit and Delete menu instead of deleting it right away.",
+        "Clips saved with the keyboard appear as soon as you return to the app.",
+        "Your history opens correctly even if you used the keyboard before opening the app.",
+        "You’ll be told when a purchase is waiting for approval or when deleting, editing or pinning fails."
+      ]
+    },
+    "ja": {
+      "summary": "オファーコードで利用できるようになったProも「購入を復元」で戻せるようになり、アプリを開くと自動で確認します。",
+      "changes": [
+        "オファーコードで利用できるようになったProも「購入を復元」で戻せるようになり、アプリを開くと自動で確認します。",
+        "クリップを長押しすると、すぐに削除せず「編集」「削除」メニューが開きます。",
+        "キーボードで保存したクリップが、アプリに戻るとすぐに表示されます。",
+        "アプリを開く前にキーボードを使っても、履歴を正しく読み込みます。",
+        "購入が承認待ちのときや、削除・編集・ピン留めに失敗したときにお知らせします。"
+      ]
+    },
+    "zh-Hans": {
+      "summary": "通过优惠代码获得的 Pro 现在也可以用“恢复购买”找回，打开 App 时也会自动检查。",
+      "changes": [
+        "通过优惠代码获得的 Pro 现在也可以用“恢复购买”找回，打开 App 时也会自动检查。",
+        "长按剪贴内容会打开“编辑”和“删除”菜单，而不会直接删除。",
+        "用键盘保存的内容在返回 App 后会立即显示。",
+        "即使在打开 App 之前先使用了键盘，也能正常载入历史记录。",
+        "购买正在等待批准，或删除、编辑、置顶失败时会提示你。"
+      ]
+    },
+    "zh-Hant": {
+      "summary": "透過優惠代碼取得的 Pro 現在也能用「回復購買項目」找回，開啟 App 時也會自動檢查。",
+      "changes": [
+        "透過優惠代碼取得的 Pro 現在也能用「回復購買項目」找回，開啟 App 時也會自動檢查。",
+        "長按剪貼內容會開啟「編輯」和「刪除」選單，不會直接刪除。",
+        "用鍵盤儲存的內容在回到 App 後會立即顯示。",
+        "即使在開啟 App 前先使用鍵盤，也能正常載入歷史記錄。",
+        "購買正在等待核准，或刪除、編輯、釘選失敗時會通知你。"
+      ]
+    },
+    "pt-BR": {
+      "summary": "O Pro desbloqueado com um código de oferta agora pode ser recuperado em Restaurar compra e é verificado automaticamente ao abrir o app.",
+      "changes": [
+        "O Pro desbloqueado com um código de oferta agora pode ser recuperado em Restaurar compra e é verificado automaticamente ao abrir o app.",
+        "Tocar e segurar um clipe abre o menu Editar e Excluir em vez de excluí-lo na hora.",
+        "Os clipes salvos pelo teclado aparecem assim que você volta ao app.",
+        "O histórico abre corretamente mesmo se você usou o teclado antes de abrir o app.",
+        "Você é avisado quando uma compra aguarda aprovação ou quando não é possível excluir, editar ou fixar."
+      ]
+    },
+    "de": {
+      "summary": "Per Angebotscode erhaltenes Pro lässt sich über „Kauf wiederherstellen“ zurückholen und wird beim App-Start automatisch geprüft.",
+      "changes": [
+        "Per Angebotscode erhaltenes Pro lässt sich über „Kauf wiederherstellen“ zurückholen und wird beim App-Start automatisch geprüft.",
+        "Langes Drücken auf einen Clip öffnet das Menü „Bearbeiten“ und „Löschen“, statt ihn sofort zu löschen.",
+        "Mit der Tastatur gespeicherte Clips erscheinen, sobald du zur App zurückkehrst.",
+        "Der Verlauf lädt korrekt, auch wenn du die Tastatur vor der App genutzt hast.",
+        "Du erfährst, wenn ein Kauf auf Genehmigung wartet oder Löschen, Bearbeiten oder Anheften scheitert."
+      ]
+    },
+    "fr": {
+      "summary": "Le Pro obtenu avec un code d’offre se récupère avec « Restaurer l’achat » et est vérifié automatiquement à l’ouverture de l’app.",
+      "changes": [
+        "Le Pro obtenu avec un code d’offre se récupère avec « Restaurer l’achat » et est vérifié automatiquement à l’ouverture de l’app.",
+        "Un appui prolongé sur un clip ouvre le menu Modifier/Supprimer au lieu de le supprimer aussitôt.",
+        "Les clips enregistrés avec le clavier s’affichent dès votre retour dans l’app.",
+        "L’historique s’ouvre correctement même si le clavier a servi avant l’app.",
+        "Vous êtes averti si un achat attend une approbation ou si une suppression, modification ou épinglage échoue."
+      ]
+    },
+    "es": {
+      "summary": "El Pro obtenido con un código de oferta ahora se puede recuperar con Restaurar compra y se comprueba automáticamente al abrir la app.",
+      "changes": [
+        "El Pro obtenido con un código de oferta ahora se puede recuperar con Restaurar compra y se comprueba automáticamente al abrir la app.",
+        "Mantener pulsado un clip abre el menú Editar y Eliminar en lugar de borrarlo al instante.",
+        "Los clips guardados con el teclado aparecen en cuanto vuelves a la app.",
+        "El historial se abre correctamente aunque hayas usado el teclado antes de abrir la app.",
+        "Te avisamos cuando una compra espera aprobación o cuando falla eliminar, editar o fijar."
+      ]
+    }
+  },
+  "internalGitHubUrl": "https://github.com/onnellab/clipnest/commit/975ef3d74f5eb07591ee04482979453ca6bc4a2d"
+}
