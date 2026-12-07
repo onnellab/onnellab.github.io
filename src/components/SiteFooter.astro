@@ -4,9 +4,10 @@ import { allRouteFor, type AllSiteLocale } from '../lib/extended-site-i18n';
 type Props = {
   locale: AllSiteLocale;
   privacyHref?: string;
+  termsHref?: string;
 };
 
-const { locale, privacyHref = allRouteFor('privacy', locale) } = Astro.props;
+const { locale, privacyHref = allRouteFor('privacy', locale), termsHref = allRouteFor('terms', locale) } = Astro.props;
 const labels: Record<AllSiteLocale, { privacy: string; terms: string }> = {
   en: { privacy: 'Privacy Policy', terms: 'Terms' },
   ko: { privacy: '개인정보 처리방침', terms: '이용약관' },
@@ -22,7 +23,7 @@ const labels: Record<AllSiteLocale, { privacy: string; terms: string }> = {
 
 <footer class="site-footer">
   <a href={privacyHref}>{labels[locale].privacy}</a>
-  <a href={allRouteFor('terms', locale)}>{labels[locale].terms}</a>
+  <a href={termsHref}>{labels[locale].terms}</a>
   <a href="mailto:onnellab.app@gmail.com">onnellab.app@gmail.com</a>
   <span>© ONNELLAB</span>
 </footer>

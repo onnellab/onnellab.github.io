@@ -56,7 +56,8 @@ const footerLabels = {
 } as const;
 const allNineHreflangs = ['en', 'ko', 'ja', 'zh-Hans', 'zh-Hant', 'pt-BR', 'de', 'fr', 'es', 'x-default'];
 const productPages = productSlugs.flatMap((slug) => [`/apps/${slug}/`, `/apps/${slug}/ko/`]);
-const privacySlugs = ['aligna', 'combina', 'lunary', 'melivra', 'meriq', 'papira', 'pastenel', 'quivra', 'segra', 'sonary', 'tagweaver', 'vaultxt'];
+// Rows sort by app title; Cielrin keeps its policy at the legacy /privacy/sonary/ URL.
+const privacySlugs = ['aligna', 'sonary', 'combina', 'lunary', 'melivra', 'meriq', 'papira', 'pastenel', 'quivra', 'segra', 'tagweaver', 'vaultxt'];
 const legacyPrivacySlugs = ['aligna', 'clipnest', 'melivra', 'quivra', 'segra', 'tagweaver', 'vaultxt'];
 const privacyUrls = privacySlugs.map((slug) => `https://onnellab.com/privacy/${slug}/`);
 const koreanPrivacyUrls = privacySlugs.map((slug) => `https://onnellab.com/privacy/${slug}/ko/`);
@@ -722,6 +723,7 @@ test.describe('app and privacy collections', () => {
     await page.goto('/apps/ko/');
     await expect(page.locator('[data-app-row] h2')).toHaveText([
       'Aligna',
+      'Cielrin',
       'Combina',
       'Lunary',
       'Melivra',
@@ -741,6 +743,7 @@ test.describe('app and privacy collections', () => {
 
     await expect(melivraBadge).toHaveText('출시됨');
     await expect(meriqBadge).toHaveText('출시 준비 중');
+    await expect(page.locator('[data-app-row]').filter({ hasText: 'Cielrin' }).locator('.status-badge')).toHaveText('출시 준비 중');
     await expect(papiraBadge).toHaveText('출시됨');
     await expect(releasedBadge).toHaveText('출시됨');
     await expect(page.locator('[data-apps-page]')).not.toContainText('Released');

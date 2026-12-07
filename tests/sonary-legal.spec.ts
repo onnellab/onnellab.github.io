@@ -5,6 +5,10 @@ const locales = [
 ] as const;
 for (const [locale, segment] of locales) {
   test(`${locale}: Sonary legal navigation and launch copy`, async ({ page, request }) => {
+    await page.goto(`/apps/cielrin/${segment}`);
+    const footer = page.locator('.site-footer');
+    await expect(footer.locator(`a[href="https://onnellab.com/privacy/sonary/${segment}"]`)).toHaveCount(1);
+    await expect(footer.locator(`a[href="/terms/sonary/${segment}"]`)).toHaveCount(1);
     for (const kind of ['privacy', 'terms']) {
       const route = `/${kind}/sonary/${segment}`;
       await page.goto(route);

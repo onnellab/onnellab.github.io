@@ -1,6 +1,53 @@
 import type { AllSiteLocale } from './extended-site-i18n';
 
 const screenshotAltCopy = {
+  cielrin: {
+    "en": [
+      "Cielrin voice samples with play buttons and favorite stars",
+      "Call language picker in Cielrin",
+      "Cielrin call setup with the situation, language and Study mode switch"
+    ],
+    "ko": [
+      "목소리별 재생 버튼과 즐겨찾기 별표가 있는 Cielrin 미리듣기 화면",
+      "Cielrin에서 통화 언어를 고르는 목록",
+      "상황과 언어를 선택하고 공부 모드를 켜는 Cielrin 통화 설정"
+    ],
+    "ja": [
+      "再生ボタンとお気に入りの星が並ぶCielrinの試聴画面",
+      "Cielrinの通話言語を選ぶリスト",
+      "場面と言語を選び、学習モードを切り替えるCielrinの通話設定"
+    ],
+    "zh-Hans": [
+      "Cielrin 声音试听列表，每种声音旁都有播放和收藏按钮",
+      "Cielrin 的通话语言选择列表",
+      "Cielrin 的通话设置，可选择场景、语言并开启学习模式"
+    ],
+    "zh-Hant": [
+      "Cielrin 聲音試聽清單，每個聲音旁都有播放及加入最愛的按鈕",
+      "Cielrin 的通話語言選單",
+      "Cielrin 通話設定，可選擇情境、語言並開啟學習模式"
+    ],
+    "pt-BR": [
+      "Amostras de voz no Cielrin com botões para ouvir e marcar como favorita",
+      "Lista de idiomas para uma chamada no Cielrin",
+      "Configuração da chamada no Cielrin com situação, idioma e modo de estudo"
+    ],
+    "de": [
+      "Cielrin-Stimmenliste mit Wiedergabetasten und Sternen für Favoriten",
+      "Sprachauswahl für ein Gespräch in Cielrin",
+      "Cielrin-Gesprächseinstellungen mit Situation, Sprache und Schalter für den Lernmodus"
+    ],
+    "fr": [
+      "Liste des voix de Cielrin avec boutons d’écoute et étoiles pour les favoris",
+      "Choix de la langue d’appel dans Cielrin",
+      "Réglages d’appel de Cielrin avec la situation, la langue et le mode étude"
+    ],
+    "es": [
+      "Lista de voces de Cielrin con botones para escuchar y guardar en favoritos",
+      "Selector de idioma de llamada en Cielrin",
+      "Ajustes de llamada de Cielrin con la situación, el idioma y el modo de estudio"
+    ]
+  },
   combina: {
     "en": [
       "Combina home screen with options to merge, trim, and compress videos",

@@ -67,7 +67,7 @@ test('VaultXT has concise authored web titles without changing its hero or store
   }
 });
 
-for (const app of ['lunary', 'meriq']) {
+for (const app of ['cielrin', 'lunary', 'meriq']) {
   test(`${app}: prerelease pages show their status and never claim installation availability`, async ({ page }) => {
     const preparing = {
       en: 'Preparing for release', ko: '출시 준비 중', ja: 'リリース準備中',

@@ -26,6 +26,7 @@ const locales = [
 // Keep schema descriptive and verifiable: no commerce/review claims, only real application semantics.
 const schemaClassifications: Record<string, { applicationCategory: string; applicationSubCategory: string }> = {
   aligna: { applicationCategory: 'UtilitiesApplication', applicationSubCategory: 'File Renaming Utility' },
+  cielrin: { applicationCategory: 'EducationalApplication', applicationSubCategory: 'Speaking Practice' },
   clipnest: { applicationCategory: 'UtilitiesApplication', applicationSubCategory: 'Clipboard Utility' },
   combina: { applicationCategory: 'MultimediaApplication', applicationSubCategory: 'Video Utility' },
   lunary: { applicationCategory: 'LifestyleApplication', applicationSubCategory: 'Monthly Calendar' },

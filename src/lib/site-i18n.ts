@@ -122,6 +122,10 @@ export function papiraPrivacyLocaleAlternates(): Array<{ lang: string; path: str
   ];
 }
 
+export function productPrivacyDocumentSlug(slug: string): string {
+  return slug === 'cielrin' ? 'sonary' : slug;
+}
+
 export function appPublicRouteSlug(slug: string): string {
   return slug === 'clipnest' ? 'pastenel' : slug;
 }

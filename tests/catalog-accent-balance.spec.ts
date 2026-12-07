@@ -2,6 +2,7 @@ import { expect, test } from '@playwright/test';
 
 const expectedAccents: Record<string, [string, string, string]> = {
   aligna: ['#bcd3c5', '#edf5ef', '#436253'],
+  cielrin: ['#c4d9e2', '#eef6fa', '#405d70'],
   pastenel: ['#e6cbd2', '#fbf1f3', '#754f5d'],
   combina: ['#d6cdd2', '#f7f0f3', '#674f5b'],
   lunary: ['#ced3eb', '#f2f3fb', '#566387'],

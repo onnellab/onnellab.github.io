@@ -1,4 +1,4 @@
-import { appPublicRouteSlug, papiraPrivacyLocaleDefinitions, routeFor, type LocalizedPage, type PapiraPrivacyLocale } from './site-i18n';
+import { appPublicRouteSlug, productPrivacyDocumentSlug, papiraPrivacyLocaleDefinitions, routeFor, type LocalizedPage, type PapiraPrivacyLocale } from './site-i18n';
 
 export const extendedSiteLocales = ['pt-BR', 'de', 'fr', 'es'] as const;
 export type ExtendedSiteLocale = (typeof extendedSiteLocales)[number];
@@ -40,7 +40,7 @@ export function allProductRouteFor(slug: string, locale: AllSiteLocale): string 
 
 export function allAppPrivacyRouteFor(slug: string, locale: AllSiteLocale): string {
   const segment = allLocaleDefinitions[locale].pathSegment;
-  const publicSlug = appPublicRouteSlug(slug);
+  const publicSlug = appPublicRouteSlug(productPrivacyDocumentSlug(slug));
   return segment ? `/privacy/${publicSlug}/${segment}/` : `/privacy/${publicSlug}/`;
 }
 

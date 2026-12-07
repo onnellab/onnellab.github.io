@@ -6,6 +6,7 @@ import { getProductIndexItems } from '../lib/products';
 import { allPrivacyAppSlugs, getPrivacyPolicyDocument, type AllPrivacyAppSlug } from '../lib/privacy-policy-documents';
 import {
   appPublicRouteSlug,
+  productPrivacyDocumentSlug,
   contentLocale,
   localeAlternates,
   localeDefinitions,
@@ -163,7 +164,7 @@ const existingPolicyHref = (href: string) => {
 };
 const policies = existingApps.map((app) => {
   const publicSlug = app.privacy.match(/\/privacy\/([^/?#]+)\/?$/)?.[1];
-  const slug = app.slug;
+  const slug = productPrivacyDocumentSlug(app.slug);
   if (!publicSlug || publicSlug !== appPublicRouteSlug(slug) || !(allPrivacyAppSlugs as readonly string[]).includes(slug)) {
     throw new Error(`Missing canonical privacy source for ${app.title}`);
   }
@@ -173,9 +174,7 @@ const policies = existingApps.map((app) => {
     date: getPrivacyPolicyDocument(slug as AllPrivacyAppSlug, locale).updatedAt,
     platforms: app.platforms
   };
-}).concat([
-  {title: 'Cielrin', href: existingPolicyHref('/privacy/sonary/'), date: getPrivacyPolicyDocument('sonary', locale).updatedAt, platforms: ['iOS', 'Android']}
-]).sort((a, b) => a.title.localeCompare(b.title, 'en', { sensitivity: 'base' }));
+}).sort((a, b) => a.title.localeCompare(b.title, 'en', { sensitivity: 'base' }));
 const email = 'onnellab.app@gmail.com';
 const emailIndex = copy.contactBody.indexOf(email);
 const contactBefore = emailIndex >= 0 ? copy.contactBody.slice(0, emailIndex) : copy.contactBody;
