@@ -317,7 +317,8 @@ export function pageBodyDescription(copy: ProductCopy): string {
 }
 
 export function getProductSource(slug: string): ProductSource {
-  const source = getProductSources().find((item) => item.slug === slug);
+  const sourceSlug = slug === 'pastenel' ? 'clipnest' : slug;
+  const source = getProductSources().find((item) => item.slug === sourceSlug);
   if (!source) throw new Error(`Unknown product slug: ${slug}`);
   return source;
 }

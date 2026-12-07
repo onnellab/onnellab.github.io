@@ -1,3 +1,4 @@
+import pastenelRelease110 from '../data/pastenel-release-1.1.0.json' with { type: 'json' };
 import generatedStoreReleaseNotes from '../data/store-release-notes.json' with { type: 'json' };
 
 export type ReleaseNote = {
@@ -17,6 +18,7 @@ export type ReleaseNote = {
 };
 
 const authoredReleaseNotes: ReleaseNote[] = [
+  pastenelRelease110,
   {
     appSlug: 'vaultxt',
     appName: 'VaultXT',
@@ -203,7 +205,8 @@ export function getReleaseNote(appSlug: string, version: string): ReleaseNote | 
 
 export function latestReleaseNoteForApp(appSlug: string): ReleaseNote | undefined {
   return releaseNotes
-    .filter((note) => note.appSlug === appSlug)
+    .filter((note) => note.appSlug === appSlug ||
+      (appSlug === 'clipnest' && note.appSlug === 'pastenel'))
     .sort((a, b) => b.releasedDate.localeCompare(a.releasedDate)
       || b.version.localeCompare(a.version, undefined, { numeric: true }))[0];
 }
