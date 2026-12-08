@@ -638,8 +638,8 @@
     const e = expected();
     const rows = pf.pages.map((p) => {
       const st = pageStatus(p);
-      const diff = (st.dw === 0 && st.dh === 0) ? '0.000'
-        : (st.dw >= 0 ? '+' : '') + st.dw.toFixed(3) + ' / ' + (st.dh >= 0 ? '+' : '') + st.dh.toFixed(3);
+      const d = Math.abs(st.dw) >= Math.abs(st.dh) ? st.dw : st.dh;
+      const diff = Math.abs(d) < 0.0005 ? '0' : (d > 0 ? '+' : '') + d.toFixed(3);
       const locked = !pro.active && p.n > FREE_PAGES;
       return '<tr' + (p.n === pf.current ? ' class="is-current"' : '') + '>'
         + '<td><button type="button" class="page-btn" data-page="' + p.n + '"'
@@ -648,16 +648,19 @@
         + '<span>' + p.n + '</span>'
         + '<span>' + p.w.toFixed(3) + '</span>'
         + '<span>' + p.h.toFixed(3) + '</span>'
+        + '<span>' + diff + '</span>'
         + '<span class="status ' + st.kind + '">' + st.text + '</span>'
         + '</button></td></tr>';
     });
     $('#reportBody').innerHTML = rows.join('');
     const bad = pf.pages.filter((p) => pageStatus(p).kind === 'bad').length;
     const warn = pf.pages.filter((p) => pageStatus(p).kind === 'warn').length;
-    $('#reportTitle').textContent = 'Page report · ' + pf.pages.length + ' page' + (pf.pages.length === 1 ? '' : 's');
-    $('#reportSub').textContent = e.label + ' spec ' + e.w.toFixed(3) + ' × ' + e.h.toFixed(3) + ' in. '
-      + (bad ? bad + ' wrong size' : 'No page is the wrong size')
-      + (warn ? ', ' + warn + ' off spec' : '') + '.';
+    $('#reportTitle').textContent = 'Page report, ' + pf.pages.length + ' page' + (pf.pages.length === 1 ? '' : 's');
+    const sizeNote = bad ? bad + ' page' + (bad === 1 ? ' is' : 's are') + ' not the size the spec asks for'
+      : (warn ? warn + ' page' + (warn === 1 ? ' is' : 's are') + ' slightly off the spec' : 'every page matches the spec');
+    const lockNote = pro.active ? '' : ' Rows ' + (FREE_PAGES + 1) + ' to ' + pf.pages.length + ' open with Pro.';
+    $('#reportSub').textContent = e.label + ' spec ' + e.w.toFixed(3) + ' × ' + e.h.toFixed(3) + ' in, this file '
+      + sizeNote + '.' + (pf.pages.length > FREE_PAGES ? lockNote : '');
     $$('.page-btn').forEach((b) => {
       b.addEventListener('click', () => {
         const n = Number(b.dataset.page);
@@ -668,6 +671,39 @@
         showPage(n);
       });
     });
+    renderSuggestion();
+  }
+
+  function near(a, b) { return Math.abs(a - b) <= TOL; }
+
+  function matchSuggestion() {
+    const first = pf.pages[0];
+    if (!first) return null;
+    const s = pf.spec || spec();
+    for (const t of TRIMS) {
+      if (near(first.w, t.w) && near(first.h, t.h)) {
+        return { trim: t.id, bleed: false, pages: pf.pages.length, label: 'Set the spec to ' + in2(t.w) + ' × ' + in2(t.h) + ' in, no bleed, ' + pf.pages.length + ' pages' };
+      }
+      if (near(first.w, t.w + BLEED) && near(first.h, t.h + BLEED * 2)) {
+        return { trim: t.id, bleed: true, pages: pf.pages.length, label: 'Set the spec to ' + in2(t.w) + ' × ' + in2(t.h) + ' in with bleed, ' + pf.pages.length + ' pages' };
+      }
+    }
+    void s;
+    return null;
+  }
+
+  function renderSuggestion() {
+    const button = $('#matchButton');
+    const suggestion = matchSuggestion();
+    const s = pf.spec || spec();
+    const already = suggestion && suggestion.trim === state.trim && suggestion.bleed === state.bleed && suggestion.pages === s.pages;
+    pf.suggestion = suggestion;
+    if (!suggestion || already) {
+      button.hidden = true;
+      return;
+    }
+    button.hidden = false;
+    button.textContent = suggestion.label;
   }
 
   /* ---------- rendering ---------- */
@@ -1209,6 +1245,17 @@
     });
     guideInputs().forEach((i) => i.addEventListener('change', drawOverlay));
     $('#fixButton').addEventListener('click', fixAllPages);
+    $('#matchButton').addEventListener('click', () => {
+      const sug = pf.suggestion;
+      if (!sug) return;
+      state.trim = sug.trim;
+      state.bleed = sug.bleed;
+      state.pages = sug.pages;
+      readSpecIntoForm();
+      persistSpec();
+      renderSpec();
+      refreshPreflight();
+    });
     $('#templatePdfButton').addEventListener('click', templatePdf);
     $('#templatePngButton').addEventListener('click', templatePng);
     $('#resetButton').addEventListener('click', () => {
