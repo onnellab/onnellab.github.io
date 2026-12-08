@@ -274,16 +274,16 @@
     return seg.join('');
   }
 
-  function dimensionH(x1, x2, y, label) {
+  function dimensionH(x1, x2, y, label, fs) {
     return '<path d="M' + x1 + ' ' + y + 'H' + x2 + 'M' + x1 + ' ' + (y - 0.07) + 'V' + (y + 0.07)
       + 'M' + x2 + ' ' + (y - 0.07) + 'V' + (y + 0.07) + '" stroke="#5d6560" stroke-width="0.008" fill="none"/>'
-      + svgText((x1 + x2) / 2, y + 0.32, label, { size: 0.44 });
+      + svgText((x1 + x2) / 2, y + 0.34, label, { size: fs });
   }
 
-  function dimensionV(x, y1, y2, label) {
+  function dimensionV(x, y1, y2, label, fs) {
     return '<path d="M' + x + ' ' + y1 + 'V' + y2 + 'M' + (x - 0.07) + ' ' + y1 + 'H' + (x + 0.07)
       + 'M' + (x - 0.07) + ' ' + y2 + 'H' + (x + 0.07) + '" stroke="#5d6560" stroke-width="0.008" fill="none"/>'
-      + svgText(x + 0.16, (y1 + y2) / 2, label, { size: 0.44, rotate: -90, anchor: 'middle' });
+      + svgText(x + 0.18, (y1 + y2) / 2, label, { size: fs, rotate: -90, anchor: 'middle' });
   }
 
   function coverDiagram(s) {
@@ -297,6 +297,7 @@
     const foldA = tx + (tw - s.spine) / 2;
     const foldB = foldA + s.spine;
     const safeIn = SAFE_COVER;
+    const fs = W * 0.0285;
     const parts = [];
 
     parts.push('<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Cover spread diagram for '
@@ -322,21 +323,21 @@
     if (bc.x > tx + 0.2) {
       parts.push('<rect x="' + bc.x + '" y="' + bc.y + '" width="' + bc.w + '" height="' + bc.h
         + '" fill="none" stroke="#e0a41c" stroke-width="0.012" stroke-dasharray="0.05 0.05"/>');
-      parts.push(svgText(bc.x + bc.w / 2, bc.y + bc.h / 2, 'barcode', { size: 0.4, fill: '#a2760f' }));
+      parts.push(svgText(bc.x + bc.w / 2, bc.y + bc.h / 2, 'barcode', { size: fs * 0.95, fill: '#a2760f' }));
     }
 
     parts.push(cropMarks(tx, ty, tw, th, 0.3));
 
-    parts.push(svgText(tx + (foldA - tx) / 2, ty + th / 2, 'back cover', { size: 0.44 }));
-    parts.push(svgText(foldB + (tx + tw - foldB) / 2, ty + th / 2, 'front cover', { size: 0.44 }));
-    parts.push(svgText((foldA + foldB) / 2, y - 0.16, 'spine ' + inFmt(s.spine) + ' in', { size: 0.42, fill: '#a8245c' }));
+    parts.push(svgText(tx + (foldA - tx) / 2, ty + th / 2, 'back cover', { size: fs }));
+    parts.push(svgText(foldB + (tx + tw - foldB) / 2, ty + th / 2, 'front cover', { size: fs }));
+    parts.push(svgText((foldA + foldB) / 2, y - 0.12, 'spine ' + inFmt(s.spine) + ' in', { size: fs * 0.92, fill: '#a8245c' }));
     parts.push('<path d="M' + foldA + ' ' + (y - 0.06) + 'V' + (ty - 0.02) + 'M' + foldB + ' ' + (y - 0.06) + 'V' + (ty - 0.02)
       + '" stroke="#a8245c" stroke-width="0.008"/>');
 
-    parts.push(dimensionH(x, x + s.coverW, y + s.coverH + 0.26,
-      in2(s.coverW) + ' in wide, ' + px(s.coverW) + ' px at 300 DPI'));
-    parts.push(dimensionV(x + s.coverW + 0.3, y, y + s.coverH,
-      in2(s.coverH) + ' in tall'));
+    parts.push(dimensionH(x, x + s.coverW, y + s.coverH + 0.34,
+      in2(s.coverW) + ' in wide, ' + px(s.coverW) + ' px at 300 DPI', fs));
+    parts.push(dimensionV(x + s.coverW + 0.34, y, y + s.coverH,
+      in2(s.coverH) + ' in tall', fs));
 
     parts.push('</svg>');
     return parts.join('');
@@ -357,6 +358,7 @@
     const gut = s.gutter;
     const boxL = tx + (insideLeft ? gut : out);
     const boxR = tx + tw - (insideLeft ? out : gut);
+    const fs = W * 0.03;
     const parts = [];
 
     parts.push('<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Interior page diagram for '
@@ -384,11 +386,11 @@
     parts.push(cropMarks(tx, ty, tw, th, 0.3));
 
     parts.push(svgText(gutterRect.x + gutterRect.w / 2, ty + th / 2, 'gutter ' + inFmt(gut) + ' in',
-      { size: 0.4, rotate: -90, fill: '#a2760f' }));
+      { size: fs * 0.85, rotate: -90, fill: '#a2760f' }));
 
-    parts.push(dimensionH(x, x + s.intW, y + s.intH + 0.26,
-      inFmt(s.intW) + ' in, ' + px(s.intW) + ' px at 300 DPI'));
-    parts.push(dimensionV(x + s.intW + 0.28, y, y + s.intH, inFmt(s.intH) + ' in'));
+    parts.push(dimensionH(x, x + s.intW, y + s.intH + 0.34,
+      inFmt(s.intW) + ' in, ' + px(s.intW) + ' px at 300 DPI', fs));
+    parts.push(dimensionV(x + s.intW + 0.34, y, y + s.intH, inFmt(s.intH) + ' in', fs));
 
     parts.push('</svg>');
     return parts.join('');
