@@ -661,8 +661,8 @@
     const sizeNote = bad ? bad + ' page' + (bad === 1 ? ' is' : 's are') + ' not the size the spec asks for'
       : (warn ? warn + ' page' + (warn === 1 ? ' is' : 's are') + ' slightly off the spec' : 'every page matches the spec');
     const lockNote = pro.active ? '' : ' Rows ' + (FREE_PAGES + 1) + ' to ' + pf.pages.length + ' open with Pro.';
-    $('#reportSub').textContent = e.label + ' spec ' + e.w.toFixed(3) + ' × ' + e.h.toFixed(3) + ' in, this file '
-      + sizeNote + '.' + (pf.pages.length > FREE_PAGES ? lockNote : '');
+    $('#reportSub').textContent = e.label + ' spec ' + e.w.toFixed(3) + ' × ' + e.h.toFixed(3) + ' in. '
+      + sizeNote.charAt(0).toUpperCase() + sizeNote.slice(1) + '.' + (pf.pages.length > FREE_PAGES ? lockNote : '');
     $$('.page-btn').forEach((b) => {
       b.addEventListener('click', () => {
         const n = Number(b.dataset.page);
@@ -1048,7 +1048,13 @@
         const dims = { w: size.width / 72, h: size.height / 72 };
         let scale = 1, dx = 0, dy = 0;
         const hasMargin = ink && (ink.x1 - ink.x0) < dims.w - 0.02 && (ink.y1 - ink.y0) < dims.h - 0.02;
-        if (hasMargin) {
+        const insetIn = inset / 72;
+        const targetWIn = targetW / 72;
+        const targetHIn = targetH / 72;
+        const alreadyClear = ink
+          && ink.x0 >= insetIn - 0.005 && ink.x1 <= targetWIn - insetIn + 0.005
+          && ink.y0 >= insetIn - 0.005 && ink.y1 <= targetHIn - insetIn + 0.005;
+        if (hasMargin && !alreadyClear) {
           const inkW = (ink.x1 - ink.x0) * 72;
           const inkH = (ink.y1 - ink.y0) * 72;
           scale = Math.min(availW / inkW, availH / inkH, 1);
@@ -1074,9 +1080,11 @@
       const bytes = await out.save();
       const name = 'trimguard_fixed_' + s.trim.id + '_' + s.pages + 'p.pdf';
       download(new Blob([bytes], { type: 'application/pdf' }), name);
-      $('#licenseState').textContent = 'Fixed PDF saved: ' + name + '. ' + scaled + ' page'
-        + (scaled === 1 ? '' : 's') + ' scaled into the ' + SAFE_INTERIOR + ' in safe area, every page set to '
-        + (s.trimW + b) + ' × ' + (s.trimH + b * 2) + ' in.';
+      $('#licenseState').textContent = 'Fixed PDF saved: ' + name + '. ' + (scaled
+        ? scaled + ' page' + (scaled === 1 ? '' : 's') + ' moved into the ' + SAFE_INTERIOR + ' in safe area'
+        : 'every page already clears the ' + SAFE_INTERIOR + ' in safe area')
+        + ', all pages set to ' + (Math.round((s.trimW + b) * 1000) / 1000) + ' × '
+        + (Math.round((s.trimH + b * 2) * 1000) / 1000) + ' in.';
     } catch (err) {
       $('#licenseState').textContent = 'The fix stopped: ' + (err && err.message ? err.message : 'the PDF writer failed') + '. The original file is untouched.';
     } finally {
