@@ -199,15 +199,16 @@
         </div>
 
         <div class="pf-report">
-          <div class="report-head">
+            <div class="report-head">
             <h3 id="reportTitle">Page report</h3>
             <p class="report-sub" id="reportSub"></p>
+            <button type="button" class="btn btn-quiet match-btn" id="matchButton" hidden></button>
           </div>
           <div class="table-wrap">
             <table class="report-table">
               <caption class="sr-only">Measured page size against the spec, one row per page</caption>
               <thead>
-                <tr><th scope="col">Page</th><th scope="col">Size (in)</th><th scope="col">Difference</th><th scope="col">Status</th></tr>
+                <tr><th scope="col">Page</th><th scope="col">Width</th><th scope="col">Height</th><th scope="col">Difference</th><th scope="col">Status</th></tr>
               </thead>
               <tbody id="reportBody"></tbody>
             </table>
