@@ -862,7 +862,7 @@
     }
 
     const edge = pf.mode === 'cover' ? 'Cover spread' : 'Interior page';
-    label(edge + ' · ' + (s.bleed ? 'bleed on' : 'no bleed'), 0.06, dims.h - 0.1, '#3b4441');
+    label(edge + ', ' + (s.bleed ? 'bleed on' : 'no bleed'), 0.06, dims.h - 0.1, '#3b4441');
   }
 
   function guideInputs() { return $$('#guideToggles input'); }
@@ -929,8 +929,12 @@
     const ct = ink.y0 - trim.y;
     const cb = (trim.y + trim.h) - ink.y1;
     const min = Math.min(cl, cr, ct, cb);
-    if (min < -0.005) return 'runs past the trim on ' + (min === cl ? 'left' : min === cr ? 'right' : min === ct ? 'top' : 'bottom');
     const side = min === cl ? 'left' : min === cr ? 'right' : min === ct ? 'top' : 'bottom';
+    if (min < -0.005) {
+      if (pf.mode === 'cover') return 'full bleed, ink reaches the page edge';
+      const outsideEdge = side === 'top' || side === 'bottom' || ((side === 'left') !== insideLeft);
+      return outsideEdge ? 'bleed art on the ' + side + ' edge' : 'ink crosses the gutter trim';
+    }
     const need = pf.mode === 'cover' ? 0.25
       : (side === 'left' || side === 'right')
         ? ((side === 'left') === insideLeft ? s.gutter : s.outside)
@@ -1106,6 +1110,17 @@
 
   async function templatePdf() {
     if (!requirePro('Cover templates are a Pro export.')) return;
+    const stateEl = $('#licenseState');
+    stateEl.textContent = 'Building the cover template';
+    try {
+      const name = await buildTemplatePdf();
+      stateEl.textContent = 'Cover template saved: ' + name;
+    } catch (err) {
+      stateEl.textContent = 'The template export stopped: ' + (err && err.message ? err.message : 'the PDF writer failed') + '.';
+    }
+  }
+
+  async function buildTemplatePdf() {
     const s = spec();
     const g = coverGeometry(s);
     const { PDFDocument, rgb } = PDFLib;
@@ -1142,11 +1157,15 @@
     text('fold', g.foldA - 12, g.trim.y + g.trim.h / 2, 6, pink);
     doc.setTitle('TrimGuard cover template ' + s.trim.id + ' ' + s.pages + 'p');
     const bytes = await doc.save();
-    download(new Blob([bytes], { type: 'application/pdf' }), 'trimguard_cover_' + s.trim.id + '_' + s.pages + 'p.pdf');
+    const name = 'trimguard_cover_' + s.trim.id + '_' + s.pages + 'p.pdf';
+    download(new Blob([bytes], { type: 'application/pdf' }), name);
+    return name;
   }
 
   async function templatePng() {
     if (!requirePro('Cover templates are a Pro export.')) return;
+    const stateEl = $('#licenseState');
+    stateEl.textContent = 'Rendering the PNG at 300 DPI';
     const s = spec();
     const g = coverGeometry(s);
     const dpi = 300;
@@ -1185,7 +1204,13 @@
     ctx.fillText('TrimGuard ' + in2(s.coverW) + ' x ' + in2(s.coverH) + ' in, spine ' + inFmt(s.spine) + ' in', 0.18 * dpi, 0.3 * dpi);
     ctx.restore();
     c.toBlob((blob) => {
-      if (blob) download(blob, 'trimguard_cover_' + s.trim.id + '_' + s.pages + 'p.png');
+      const name = 'trimguard_cover_' + s.trim.id + '_' + s.pages + 'p.png';
+      if (blob) {
+        download(blob, name);
+        stateEl.textContent = 'Cover template saved: ' + name;
+      } else {
+        stateEl.textContent = 'The PNG could not be written in this browser. Try the PDF template instead.';
+      }
     }, 'image/png');
   }
 
