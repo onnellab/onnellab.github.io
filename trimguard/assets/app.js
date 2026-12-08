@@ -46,6 +46,10 @@
 
   const pro = { active: false, demo: false, key: '', email: '' };
 
+  window.__tgErrors = [];
+  window.addEventListener('error', (e) => window.__tgErrors.push(String(e.message)));
+  window.addEventListener('unhandledrejection', (e) => window.__tgErrors.push('rejection: ' + String(e.reason)));
+
   const $ = (sel, root) => (root || document).querySelector(sel);
   const $$ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
 
@@ -251,7 +255,7 @@
   function svgText(x, y, text, opts) {
     const o = opts || {};
     return '<text x="' + x + '" y="' + y + '" text-anchor="' + (o.anchor || 'middle') + '"'
-      + ' font-family="IBM Plex Mono, monospace" font-size="' + (o.size || 0.3) + '"'
+      + ' font-family="IBM Plex Mono, monospace" font-size="' + (o.size || 0.44) + '"'
       + ' fill="' + (o.fill || '#5d6560') + '"'
       + (o.rotate ? ' transform="rotate(' + o.rotate + ' ' + x + ' ' + y + ')"' : '')
       + '>' + text + '</text>';
@@ -273,13 +277,13 @@
   function dimensionH(x1, x2, y, label) {
     return '<path d="M' + x1 + ' ' + y + 'H' + x2 + 'M' + x1 + ' ' + (y - 0.07) + 'V' + (y + 0.07)
       + 'M' + x2 + ' ' + (y - 0.07) + 'V' + (y + 0.07) + '" stroke="#5d6560" stroke-width="0.008" fill="none"/>'
-      + svgText((x1 + x2) / 2, y + 0.32, label, { size: 0.3 });
+      + svgText((x1 + x2) / 2, y + 0.32, label, { size: 0.44 });
   }
 
   function dimensionV(x, y1, y2, label) {
     return '<path d="M' + x + ' ' + y1 + 'V' + y2 + 'M' + (x - 0.07) + ' ' + y1 + 'H' + (x + 0.07)
       + 'M' + (x - 0.07) + ' ' + y2 + 'H' + (x + 0.07) + '" stroke="#5d6560" stroke-width="0.008" fill="none"/>'
-      + svgText(x + 0.16, (y1 + y2) / 2, label, { size: 0.3, rotate: -90, anchor: 'middle' });
+      + svgText(x + 0.16, (y1 + y2) / 2, label, { size: 0.44, rotate: -90, anchor: 'middle' });
   }
 
   function coverDiagram(s) {
@@ -318,14 +322,14 @@
     if (bc.x > tx + 0.2) {
       parts.push('<rect x="' + bc.x + '" y="' + bc.y + '" width="' + bc.w + '" height="' + bc.h
         + '" fill="none" stroke="#e0a41c" stroke-width="0.012" stroke-dasharray="0.05 0.05"/>');
-      parts.push(svgText(bc.x + bc.w / 2, bc.y + bc.h / 2, 'barcode', { size: 0.26, fill: '#a2760f' }));
+      parts.push(svgText(bc.x + bc.w / 2, bc.y + bc.h / 2, 'barcode', { size: 0.4, fill: '#a2760f' }));
     }
 
     parts.push(cropMarks(tx, ty, tw, th, 0.3));
 
-    parts.push(svgText(tx + (foldA - tx) / 2, ty + th / 2, 'back cover', { size: 0.3 }));
-    parts.push(svgText(foldB + (tx + tw - foldB) / 2, ty + th / 2, 'front cover', { size: 0.3 }));
-    parts.push(svgText((foldA + foldB) / 2, y - 0.16, 'spine ' + inFmt(s.spine) + ' in', { size: 0.28, fill: '#a8245c' }));
+    parts.push(svgText(tx + (foldA - tx) / 2, ty + th / 2, 'back cover', { size: 0.44 }));
+    parts.push(svgText(foldB + (tx + tw - foldB) / 2, ty + th / 2, 'front cover', { size: 0.44 }));
+    parts.push(svgText((foldA + foldB) / 2, y - 0.16, 'spine ' + inFmt(s.spine) + ' in', { size: 0.42, fill: '#a8245c' }));
     parts.push('<path d="M' + foldA + ' ' + (y - 0.06) + 'V' + (ty - 0.02) + 'M' + foldB + ' ' + (y - 0.06) + 'V' + (ty - 0.02)
       + '" stroke="#a8245c" stroke-width="0.008"/>');
 
@@ -380,7 +384,7 @@
     parts.push(cropMarks(tx, ty, tw, th, 0.3));
 
     parts.push(svgText(gutterRect.x + gutterRect.w / 2, ty + th / 2, 'gutter ' + inFmt(gut) + ' in',
-      { size: 0.26, rotate: -90, fill: '#a2760f' }));
+      { size: 0.4, rotate: -90, fill: '#a2760f' }));
 
     parts.push(dimensionH(x, x + s.intW, y + s.intH + 0.26,
       inFmt(s.intW) + ' in, ' + px(s.intW) + ' px at 300 DPI'));
