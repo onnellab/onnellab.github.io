@@ -3,49 +3,76 @@ import type { AllSiteLocale } from './extended-site-i18n';
 const screenshotAltCopy = {
   cielrin: {
     "en": [
-      "Cielrin voice samples with play buttons and favorite stars",
-      "Call language picker in Cielrin",
-      "Cielrin call setup with the situation, language and Study mode switch"
+      "Cielrin: Practice a foreign-language call with AI — Hear a natural voice and follow along with captions.",
+      "Cielrin: Quick calls, about 1–2 minutes — Pick a voice, situation, and language, then start.",
+      "Cielrin: 9 situations, from interviews to work — Interviews, business calls, complaints, everyday chats, and more.",
+      "Cielrin: 20 curated, delicate AI voices — Clear, light, neutral, or subtly nasal—preview all 20 free.",
+      "Cielrin: Learn by repeating natural phrases — Study mode suggests a natural phrase to repeat—no scores.",
+      "Cielrin: Call in 9 languages — English, Japanese, Spanish, and more—choose and start talking."
     ],
     "ko": [
-      "목소리별 재생 버튼과 즐겨찾기 별표가 있는 Cielrin 미리듣기 화면",
-      "Cielrin에서 통화 언어를 고르는 목록",
-      "상황과 언어를 선택하고 공부 모드를 켜는 Cielrin 통화 설정"
+      "Cielrin: 실제 전화처럼 AI와 외국어 통화 — AI 목소리와 자막으로 대화 흐름을 따라가며 편하게 말해 보세요.",
+      "Cielrin: 잠깐 1~2분, 바로 통화 — 목소리·상황·통화 언어만 고르면 바로 시작할 수 있어요.",
+      "Cielrin: 면접·업무·일상, 9가지 상황 — 면접, 비즈니스 콜, 클레임 대응까지 필요한 장면을 골라요.",
+      "Cielrin: 선별된 20가지 미성 — 맑고 가늘고 나긋나긋한, 중성적인, 은은한 비음이 섞인 미성까지 무료로 미리 들어보세요.",
+      "Cielrin: 따라 말하며 자연스러운 표현 익히기 — 공부 모드가 더 자연스러운 표현을 알려 줘요. 점수는 없어요.",
+      "Cielrin: 9개 언어로 바로 통화 — 영어·일본어·중국어·스페인어 등 9개 언어 중에서 골라요."
     ],
     "ja": [
-      "再生ボタンとお気に入りの星が並ぶCielrinの試聴画面",
-      "Cielrinの通話言語を選ぶリスト",
-      "場面と言語を選び、学習モードを切り替えるCielrinの通話設定"
+      "Cielrin: 電話のようにAIと外国語で会話 — 自然な声と字幕で、会話の流れを追いながら話せます。",
+      "Cielrin: 1〜2分ほどの通話をすぐに — 声・シーン・通話言語を選ぶだけで始められます。",
+      "Cielrin: 面接・仕事・日常の9つの場面 — 面接、ビジネス電話、クレーム対応など場面を選べます。",
+      "Cielrin: 厳選20種の繊細な声 — 澄んだ声、細くやわらかな声、中性的な声、ほんのり鼻にかかった声まで無料で試聴できます。",
+      "Cielrin: 復唱して自然な表現を身につける — 学習モードが自然な言い方を提案します。採点はありません。",
+      "Cielrin: 9言語ですぐに通話 — 英語・韓国語・中国語・スペイン語など、話したい言語を選べます。"
     ],
     "zh-Hans": [
-      "Cielrin 声音试听列表，每种声音旁都有播放和收藏按钮",
-      "Cielrin 的通话语言选择列表",
-      "Cielrin 的通话设置，可选择场景、语言并开启学习模式"
+      "Cielrin: 像真实通话一样，用外语和 AI 聊天 — 自然的声音配上字幕，轻松跟上对话。",
+      "Cielrin: 简短通话，约 1～2 分钟 — 选好声音、情境和通话语言就能开始。",
+      "Cielrin: 面试、商务、日常等 9 种情境 — 面试、商务电话、处理投诉等，按需选择情境。",
+      "Cielrin: 精选 20 款细腻声线 — 清透、纤细柔和、中性，乃至略带鼻音的声线，通话前可免费试听全部 20 款。",
+      "Cielrin: 跟读自然表达，说得更地道 — 学习模式会提示更自然的说法，不打分。",
+      "Cielrin: 9 种语言，即刻通话 — 英语、日语、韩语、西班牙语等，任选一种开口说。"
     ],
     "zh-Hant": [
-      "Cielrin 聲音試聽清單，每個聲音旁都有播放及加入最愛的按鈕",
-      "Cielrin 的通話語言選單",
-      "Cielrin 通話設定，可選擇情境、語言並開啟學習模式"
+      "Cielrin: 像真實通話一樣，用外語和 AI 聊天 — 自然的聲音搭配字幕，輕鬆跟上對話。",
+      "Cielrin: 簡短通話，約 1～2 分鐘 — 選好聲音、情境和通話語言就能開始。",
+      "Cielrin: 面試、商務、日常等 9 種情境 — 面試、商務電話、處理客訴等，依需求選擇情境。",
+      "Cielrin: 嚴選 20 款細膩聲線 — 清透、纖細柔和、中性，乃至略帶鼻音的聲線，通話前可免費試聽全部 20 款。",
+      "Cielrin: 跟著說，說得更道地 — 學習模式會提示更自然的說法，不打分數。",
+      "Cielrin: 9 種語言，立即通話 — 英語、日語、韓語、西班牙語等，任選一種開口說。"
     ],
     "pt-BR": [
-      "Amostras de voz no Cielrin com botões para ouvir e marcar como favorita",
-      "Lista de idiomas para uma chamada no Cielrin",
-      "Configuração da chamada no Cielrin com situação, idioma e modo de estudo"
+      "Cielrin: Pratique um idioma em uma ligação com a IA — Uma voz natural com legendas para acompanhar a conversa.",
+      "Cielrin: Ligações rápidas, de uns 1 a 2 minutos — Escolha voz, situação e idioma e comece na hora.",
+      "Cielrin: 9 situações: entrevista, trabalho e mais — Entrevistas, ligações de trabalho, reclamações e o dia a dia.",
+      "Cielrin: 20 vozes delicadas selecionadas — Claras, finas, neutras ou levemente anasaladas—ouça todas grátis.",
+      "Cielrin: Repita frases naturais — O modo de estudo sugere uma frase natural para repetir, sem pontuação.",
+      "Cielrin: Ligue em 9 idiomas — Inglês, espanhol, japonês e mais: escolha e comece a falar."
     ],
     "de": [
-      "Cielrin-Stimmenliste mit Wiedergabetasten und Sternen für Favoriten",
-      "Sprachauswahl für ein Gespräch in Cielrin",
-      "Cielrin-Gesprächseinstellungen mit Situation, Sprache und Schalter für den Lernmodus"
+      "Cielrin: Fremdsprachen am Telefon mit KI üben — Natürliche Stimme mit Untertiteln, damit du dem Gespräch folgst.",
+      "Cielrin: Kurze Anrufe, etwa 1–2 Minuten — Stimme, Situation und Sprache wählen – und loslegen.",
+      "Cielrin: 9 Situationen: Bewerbung, Job, Alltag — Vorstellungsgespräch, Geschäftsanruf, Beschwerde und mehr.",
+      "Cielrin: 20 ausgewählte, feine KI-Stimmen — Klar, zart, neutral oder leicht nasal – alle 20 kostenlos vorhören.",
+      "Cielrin: Natürliche Sätze nachsprechen — Der Lernmodus schlägt natürliche Formulierungen vor – ohne Bewertung.",
+      "Cielrin: In 9 Sprachen telefonieren — Englisch, Spanisch, Japanisch und mehr – einfach auswählen."
     ],
     "fr": [
-      "Liste des voix de Cielrin avec boutons d’écoute et étoiles pour les favoris",
-      "Choix de la langue d’appel dans Cielrin",
-      "Réglages d’appel de Cielrin avec la situation, la langue et le mode étude"
+      "Cielrin: Pratiquez une langue au téléphone avec l’IA — Une voix naturelle et des sous-titres pour suivre la conversation.",
+      "Cielrin: Des appels rapides, environ 1 à 2 minutes — Choisissez la voix, la situation et la langue, puis lancez l’appel.",
+      "Cielrin: 9 situations : entretien, travail, quotidien — Entretiens, appels professionnels, réclamations et plus encore.",
+      "Cielrin: 20 voix fines sélectionnées — Claires, douces, neutres ou légèrement nasales : écoute gratuite.",
+      "Cielrin: Répétez des tournures naturelles — Le mode étude propose une formulation naturelle à répéter, sans notation.",
+      "Cielrin: Appelez en 9 langues — Anglais, espagnol, japonais et plus : choisissez et parlez."
     ],
     "es": [
-      "Lista de voces de Cielrin con botones para escuchar y guardar en favoritos",
-      "Selector de idioma de llamada en Cielrin",
-      "Ajustes de llamada de Cielrin con la situación, el idioma y el modo de estudio"
+      "Cielrin: Practica un idioma en una llamada con la IA — Una voz natural con subtítulos para seguir la conversación.",
+      "Cielrin: Llamadas rápidas, de unos 1 a 2 minutos — Elige voz, situación e idioma, y empieza al momento.",
+      "Cielrin: 9 situaciones: entrevistas, trabajo y más — Entrevistas, llamadas de trabajo, reclamaciones y charlas cotidianas.",
+      "Cielrin: 20 voces delicadas seleccionadas — Claras, finas, neutras o con leve matiz nasal: escucha gratis.",
+      "Cielrin: Repite frases naturales — El modo de estudio te sugiere una frase natural para repetir, sin puntuación.",
+      "Cielrin: Llama en 9 idiomas — Inglés, japonés, francés y más: elige y empieza a hablar."
     ]
   },
   combina: {
