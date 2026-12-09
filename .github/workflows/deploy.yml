@@ -14,7 +14,8 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # ubuntu-latest (26.04) mirrors 404 on Playwright's dbus deps; pin until they sync.
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     permissions:
       contents: read
