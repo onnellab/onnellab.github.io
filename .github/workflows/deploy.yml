@@ -74,7 +74,9 @@ jobs:
         run: npm run test:brand
 
       - name: Install existing homepage test browser
-        run: npx playwright install --with-deps chromium
+        run: |
+          sudo apt-get update
+          npx playwright install --with-deps chromium
 
       - name: Verify legacy and reviewed homepage artwork at desktop and mobile widths
         run: npx playwright test tests/home-showcase.spec.ts tests/home-reviewed-artwork.spec.ts tests/home-hero-drag.spec.ts --project=desktop --workers=2 --reporter=line
