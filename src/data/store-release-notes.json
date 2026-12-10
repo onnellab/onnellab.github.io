@@ -1557,6 +1557,113 @@
     "internalGitHubUrl": ""
   },
   {
+    "appSlug": "segra",
+    "appName": "Segra",
+    "version": "1.0.8",
+    "tag": "v1.0.8",
+    "platform": "iOS",
+    "releasedDate": "2026-12-07",
+    "title": "Segra v1.0.8 (iOS)",
+    "summary": "Changes in Segra 1.0.8.",
+    "summaryKo": "Segra 1.0.8 버전의 변경 사항이에요.",
+    "changes": [
+      "Redesigned Home, Audio Trim, Audio Merge, Audio Video, and Settings for easier reading.",
+      "View open-source licenses in Settings.",
+      "Fixed an issue that prevented the editor from reopening when you selected the same file again in Audio Trim.",
+      "When Audio Trim cannot read a file, it now shows an error message instead of loading indefinitely."
+    ],
+    "changesKo": [
+      "홈, 오디오 자르기, 오디오 합치기, 오디오 영상 만들기, 설정 화면을 더 읽기 쉽게 새로 디자인했어요.",
+      "설정에서 오픈소스 라이선스를 확인할 수 있어요.",
+      "오디오 자르기에서 같은 파일을 다시 선택해도 편집기가 열리도록 수정했어요.",
+      "오디오 자르기에서 파일을 읽지 못할 때 로딩이 끝나지 않던 문제를 고쳤어요. 이제 문제를 안내하는 메시지가 표시돼요."
+    ],
+    "localizations": {
+      "ko": {
+        "summary": "Segra 1.0.8 버전의 변경 사항이에요.",
+        "changes": [
+          "홈, 오디오 자르기, 오디오 합치기, 오디오 영상 만들기, 설정 화면을 더 읽기 쉽게 새로 디자인했어요.",
+          "설정에서 오픈소스 라이선스를 확인할 수 있어요.",
+          "오디오 자르기에서 같은 파일을 다시 선택해도 편집기가 열리도록 수정했어요.",
+          "오디오 자르기에서 파일을 읽지 못할 때 로딩이 끝나지 않던 문제를 고쳤어요. 이제 문제를 안내하는 메시지가 표시돼요."
+        ]
+      },
+      "en": {
+        "summary": "Changes in Segra 1.0.8.",
+        "changes": [
+          "Redesigned Home, Audio Trim, Audio Merge, Audio Video, and Settings for easier reading.",
+          "View open-source licenses in Settings.",
+          "Fixed an issue that prevented the editor from reopening when you selected the same file again in Audio Trim.",
+          "When Audio Trim cannot read a file, it now shows an error message instead of loading indefinitely."
+        ]
+      },
+      "ja": {
+        "summary": "Segra 1.0.8の変更点です。",
+        "changes": [
+          "ホーム、オーディオのトリミング・結合、音声からの動画作成、設定の画面を見やすくしました。",
+          "設定からオープンソースライセンスを確認できます。",
+          "オーディオのトリミングで同じファイルを再選択したときに編集画面が開かない問題を修正しました。",
+          "トリミングでファイルを読み込めないとき、読み込みが終わらない代わりにエラーメッセージを表示します。"
+        ]
+      },
+      "zh-Hans": {
+        "summary": "Segra 1.0.8 的更新内容。",
+        "changes": [
+          "重新设计了首页、音频裁剪、音频合并、音频转视频和设置界面，使内容更易阅读。",
+          "可在设置中查看开源许可。",
+          "修复了在音频裁剪中再次选择同一文件时无法重新打开编辑器的问题。",
+          "音频裁剪无法读取文件时，现在会显示错误提示，不再一直加载。"
+        ]
+      },
+      "zh-Hant": {
+        "summary": "Segra 1.0.8 的更新內容。",
+        "changes": [
+          "重新設計了首頁、音訊裁剪、音訊合併、音訊轉影片和設定畫面，讓內容更容易閱讀。",
+          "可在設定中查看開放原始碼授權。",
+          "修正了在音訊裁剪中重新選取同一檔案時無法再次開啟編輯器的問題。",
+          "音訊裁剪無法讀取檔案時，現在會顯示錯誤訊息，不再一直載入。"
+        ]
+      },
+      "pt-BR": {
+        "summary": "Novidades do Segra 1.0.8.",
+        "changes": [
+          "As telas Início, Cortar áudio, Juntar áudio, Criar vídeo com áudio e Configurações foram redesenhadas para facilitar a leitura.",
+          "Consulte as licenças de código aberto nas Configurações.",
+          "Corrigimos um erro que impedia o editor de reabrir ao selecionar novamente o mesmo arquivo em Cortar áudio.",
+          "Se um arquivo não puder ser lido em Cortar áudio, agora aparece uma mensagem de erro em vez de um carregamento contínuo."
+        ]
+      },
+      "de": {
+        "summary": "Neuerungen in Segra 1.0.8.",
+        "changes": [
+          "Startseite, Audio zuschneiden, Audio zusammenfügen, Video aus Audio erstellen und Einstellungen wurden für bessere Lesbarkeit neu gestaltet.",
+          "Open-Source-Lizenzen lassen sich in den Einstellungen einsehen.",
+          "Beim erneuten Auswählen derselben Datei unter „Audio zuschneiden“ öffnet sich der Editor jetzt wieder.",
+          "Kann „Audio zuschneiden“ eine Datei nicht lesen, erscheint jetzt eine Fehlermeldung, statt endlos zu laden."
+        ]
+      },
+      "fr": {
+        "summary": "Nouveautés de Segra 1.0.8.",
+        "changes": [
+          "Les écrans d’accueil, de découpe et de fusion audio, de création de vidéo à partir d’un son et de réglages ont été repensés pour être plus lisibles.",
+          "Les licences open source sont accessibles dans les réglages.",
+          "La sélection du même fichier dans l’outil de découpe audio rouvre désormais l’éditeur.",
+          "Si l’outil de découpe ne peut pas lire un fichier, il affiche une erreur au lieu de charger indéfiniment."
+        ]
+      },
+      "es": {
+        "summary": "Novedades de Segra 1.0.8.",
+        "changes": [
+          "Rediseñamos Inicio, Cortar audio, Unir audio, Crear video a partir de audio y Ajustes para que sean más fáciles de leer.",
+          "Las licencias de código abierto se pueden consultar en Ajustes.",
+          "Al volver a seleccionar el mismo archivo en Cortar audio, el editor se abre de nuevo.",
+          "Si Cortar audio no puede leer un archivo, ahora muestra un mensaje de error en vez de quedarse cargando."
+        ]
+      }
+    },
+    "internalGitHubUrl": ""
+  },
+  {
     "appSlug": "tagweaver",
     "appName": "TagWeaver",
     "version": "2.5.2",
