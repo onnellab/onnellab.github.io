@@ -32,6 +32,22 @@ const deploymentStatusTerms: Record<AllSiteLocale, RegExp> = {
   es: /revisión|aprobación|estado en las tiendas|se distribuye/i
 };
 
+// A purchase awaiting approval (Ask to Buy) is an app feature, not the app's store status.
+const purchaseApprovalTerms: Partial<Record<AllSiteLocale, RegExp>> = {
+  en: /\bpurchase is waiting for approval\b/gi,
+  ko: /구매가 승인을 기다리는 중/g,
+  ja: /購入が承認待ち/g,
+  'zh-Hans': /购买正在等待批准/g,
+  'pt-BR': /compra aguarda aprovação/gi,
+  fr: /achat attend une approbation/gi,
+  es: /compra espera aprobación/gi
+};
+
+function withoutPurchaseApproval(text: string, locale: AllSiteLocale): string {
+  const terms = purchaseApprovalTerms[locale];
+  return terms ? text.replace(terms, '') : text;
+}
+
 function releasePathFor(note: ReleaseNote, locale: AllSiteLocale): string {
   if (locale === 'en') return releaseNotePath(note);
   if (locale === 'ko') return releaseNoteKoPath(note);
@@ -74,6 +90,22 @@ test('English status detection preserves preview feature descriptions', () => {
   }
 });
 
+test('purchase approval wording does not hide store status wording', () => {
+  const samples: Partial<Record<AllSiteLocale, [purchase: string, status: string]>> = {
+    en: ['a purchase is waiting for approval', 'The update is waiting for approval'],
+    ko: ['구매가 승인을 기다리는 중', '업데이트가 승인을 기다리는 중'],
+    ja: ['購入が承認待ち', 'アップデートが承認待ち'],
+    'zh-Hans': ['购买正在等待批准', '更新正在等待批准'],
+    'pt-BR': ['uma compra aguarda aprovação', 'a atualização aguarda aprovação'],
+    fr: ['un achat attend une approbation', 'la mise à jour attend une approbation'],
+    es: ['una compra espera aprobación', 'la actualización espera aprobación']
+  };
+  for (const [locale, [purchase, status]] of Object.entries(samples) as [AllSiteLocale, [string, string]][]) {
+    expect(withoutPurchaseApproval(purchase, locale), locale).not.toMatch(deploymentStatusTerms[locale]);
+    expect(withoutPurchaseApproval(`${purchase}. ${status}`, locale), locale).toMatch(deploymentStatusTerms[locale]);
+  }
+});
+
 test('every release note has complete copy in all nine languages', () => {
   expect(releaseNotes.length).toBeGreaterThan(0);
 
@@ -88,7 +120,7 @@ test('every release note has complete copy in all nine languages', () => {
 
       const combinedCopy = [copy.summary, ...copy.changes].join('\n');
       expect(
-        combinedCopy,
+        withoutPurchaseApproval(combinedCopy, locale),
         `${note.appSlug}/${note.version}/${locale} must not describe store review or availability`
       ).not.toMatch(deploymentStatusTerms[locale]);
     }
@@ -137,7 +169,7 @@ for (const locale of allSiteLocales) {
 
       const renderedCopy = await page.locator('.release-note').innerText();
       expect(
-        renderedCopy,
+        withoutPurchaseApproval(renderedCopy, locale),
         `${context} page must not describe store review or availability`
       ).not.toMatch(deploymentStatusTerms[locale]);
 
