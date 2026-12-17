@@ -28,6 +28,8 @@ export function GET() {
   const entries: SitemapEntry[] = [
     ...corePages.flatMap((page) => allLocalizedEntries(page)),
     { path: '/ondo-paper/' },
+    { path: '/kdp-calculator/' },
+    { path: '/tax-calculator/' },
     ...productPrivacyEntries(),
     ...allSiteLocales.map((locale) => ({ path: sonaryTermsRouteFor(locale), alternates: allAlternates(sonaryTermsRouteFor) })),
     ...blogEntries(),

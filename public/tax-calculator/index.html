@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freelancer Quarterly Tax &amp; Net Margin Calculator — Set-Aside and Take-Home</title>
+<meta name="description" content="Free calculator for freelancers: quarterly revenue and expenses into net profit, margin, tax set-aside and take-home, with the US estimated-tax due date for the quarter. No account.">
+<link rel="canonical" href="https://onnellab.com/tax-calculator/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="ONNELLAB">
+<meta name="theme-color" content="#f7f5ee">
+<meta property="og:site_name" content="ONNELLAB">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://onnellab.com/tax-calculator/">
+<meta property="og:title" content="Freelancer Quarterly Tax &amp; Net Margin Calculator">
+<meta property="og:description" content="What you invoiced, what you spent, and what to set aside: net profit, margin, tax reserve and take-home for the quarter, plus the US estimated-tax due date.">
+<meta property="og:image" content="https://onnellab.com/tax-calculator/og-tax-calculator.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="The quarterly tax calculator showing twelve thousand dollars invoiced, nine thousand five hundred net profit and two thousand three hundred seventy-five set aside.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Freelancer Quarterly Tax &amp; Net Margin Calculator">
+<meta name="twitter:description" content="Net profit, margin, tax set-aside and take-home for the quarter, with the estimated-tax due date. Free, in the browser.">
+<meta name="twitter:image" content="https://onnellab.com/tax-calculator/og-tax-calculator.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20fill='%23f7f5ee'/%3E%3Cpath%20d='M8%2024h16M8%2020h16M8%2012h16M8%2016h16'%20stroke='%231f5a45'%20stroke-width='1.6'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://onnellab.com/tax-calculator/#app",
+      "name": "Freelancer Quarterly Tax and Net Margin Calculator",
+      "url": "https://onnellab.com/tax-calculator/",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "Freelance bookkeeping calculator",
+      "operatingSystem": "Any browser",
+      "browserRequirements": "Requires JavaScript. All arithmetic runs in the page.",
+      "isAccessibleForFree": true,
+      "description": "Turn a freelancer's quarterly revenue and business expenses into net profit, net margin, a tax set-aside at a chosen rate, take-home pay and the US federal estimated-tax due date for that quarter.",
+      "featureList": [
+        "Net profit and net margin for the quarter",
+        "Tax set-aside at a rate you choose",
+        "Take-home pay after the set-aside",
+        "Weekly set-aside for the rest of the quarter",
+        "US federal estimated-tax due date for the quarter"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@type": "Organization", "name": "ONNELLAB", "url": "https://onnellab.com/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "ONNELLAB", "item": "https://onnellab.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Freelancer Quarterly Tax and Net Margin Calculator", "item": "https://onnellab.com/tax-calculator/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Should I set aside a percentage of revenue or of profit?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Of profit. Business expenses are deducted before tax, so invoicing $12,000 with $2,500 of expenses leaves $9,500 of taxable profit. Setting aside a share of revenue overstates the bill and makes the second half of the year feel tighter than it is." }
+        },
+        {
+          "@type": "Question",
+          "name": "What set-aside rate should a freelancer use?",
+          "acceptedAnswer": { "@type": "Answer", "text": "There is no single rate. In the United States, self-employment tax is 15.3% of about 92% of net profit, and federal and state income tax are added on top, which is why many freelancers start at 25–30% and adjust once a few quarters of real figures are in. Set your own number in the rate field: it changes the reserve, never the profit." }
+        },
+        {
+          "@type": "Question",
+          "name": "When are the quarterly estimated tax payments due?",
+          "acceptedAnswer": { "@type": "Answer", "text": "For US federal estimated tax, Q1 (January–March) is due April 15, Q2 (April–May) June 15, Q3 (June–August) September 15, and Q4 (September–December) January 15 of the following year. A date that falls on a weekend moves to the next weekday, and a federal holiday can move it again, so check the IRS page for the year you are paying." }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the quarter made a loss?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Then there is no profit to set aside, and this calculator shows a reserve of zero. A loss can often be carried against another quarter or the year, and the annualised method can lower a payment after a weak quarter. Whether either applies to you is a question for an accountant, not for a calculator." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this include sales tax or VAT?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Sales tax, VAT and GST that you collect from clients are not your income and are not part of this reserve. Keep them in a separate pot and pass them on; if you have mixed them into the figures above, subtract them from revenue first so the margin is honest." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    color-scheme: light;
+    --paper: #f7f5ee;
+    --sheet: #fffdf8;
+    --ink: #1b1a17;
+    --muted: #6b6657;
+    --rule: #d8d2c0;
+    --rule-soft: #e6e1d2;
+    --green: #1f5a45;
+    --green-soft: #eaf0e7;
+    --clay: #9c4a2f;
+    --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+  .shell { width: min(68rem, calc(100% - 2.5rem)); margin-inline: auto; }
+  h1, h2, h3 { margin: 0; font-weight: 600; letter-spacing: -.025em; line-height: 1.12; }
+  p, ul, ol, dl, dd, table { margin: 0; }
+  a { color: var(--green); text-underline-offset: .18em; }
+  a:hover { color: #143c2e; }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+  .skip { position: absolute; left: 1rem; top: 0; z-index: 5; padding: .6rem .9rem; background: var(--green); color: #fff; font-weight: 600; transform: translateY(-140%); }
+  .skip:focus { transform: translateY(.6rem); }
+
+  .top { border-bottom: 1px solid var(--rule); font-size: .85rem; }
+  .top-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .4rem 1.5rem; padding-block: .55rem; }
+  .mark { font: 600 .95rem/1 var(--mono); letter-spacing: .16em; color: var(--ink); text-decoration: none; }
+  .mark span { color: var(--green); }
+  .top nav { display: flex; flex-wrap: wrap; gap: .2rem 1.15rem; }
+  .top nav a { color: var(--muted); text-decoration: none; }
+  .top nav a:hover, .top nav a[aria-current="page"] { color: var(--ink); text-decoration: underline; }
+  .local { display: inline-flex; align-items: center; gap: .45rem; color: var(--muted); }
+  .dot { width: .42rem; height: .42rem; border-radius: 50%; background: var(--green); }
+
+  .hero { padding-block: clamp(1.9rem, 5vw, 3.4rem) clamp(1.2rem, 3vw, 2rem); }
+  .eyebrow { color: var(--green); font: 500 .74rem/1 var(--mono); letter-spacing: .18em; text-transform: uppercase; }
+  .hero h1 { margin-top: .6rem; font-size: clamp(2.15rem, 5.6vw, 3.7rem); letter-spacing: -.035em; max-width: 22ch; }
+  .hero p.lede { margin-top: .85rem; max-width: 62ch; color: var(--muted); font-size: clamp(1rem, 1.5vw, 1.12rem); }
+  .hero dl { display: flex; flex-wrap: wrap; gap: .35rem 1.6rem; margin-top: 1.15rem; font-size: .85rem; color: var(--muted); }
+  .hero dt { display: inline; color: var(--ink); font-weight: 600; }
+  .hero dd { display: inline; }
+
+  .tool { display: grid; grid-template-columns: minmax(0, 20.5rem) minmax(0, 1fr); gap: 1.15rem; align-items: start; padding-bottom: clamp(2rem, 5vw, 3.4rem); }
+  .panel { border: 1px solid var(--rule); background: var(--sheet); }
+  .panel-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding: .8rem 1rem; border-bottom: 1px solid var(--rule); }
+  .panel-head h2 { font-size: .82rem; font-family: var(--mono); font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  .panel-body { padding: 1rem; }
+
+  .fields { display: grid; gap: 1rem; }
+  .field label { display: block; margin-bottom: .35rem; font-size: .86rem; font-weight: 600; }
+  .field .hint { display: block; margin-top: .3rem; color: var(--muted); font-size: .78rem; line-height: 1.5; }
+  input[type="number"], select {
+    width: 100%; min-height: 2.9rem; padding: .55rem .65rem;
+    border: 1px solid var(--rule); border-radius: 2px;
+    background: #fff; color: var(--ink);
+    font: 500 .98rem/1.4 var(--mono); font-variant-numeric: tabular-nums;
+  }
+  select { font-family: var(--sans); font-weight: 500; }
+  .money { position: relative; }
+  .money input { padding-left: 1.55rem; }
+  .money::before { content: "$"; position: absolute; left: .62rem; top: 50%; transform: translateY(-50%); color: var(--muted); font: 500 .95rem/1 var(--mono); }
+  .percent input { padding-right: 1.7rem; }
+  .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; }
+  .reset { min-height: 2.6rem; width: 100%; margin-top: .2rem; border: 1px solid var(--rule); border-radius: 2px; background: transparent; color: var(--muted); font: 500 .84rem/1 var(--sans); cursor: pointer; }
+  .reset:hover { color: var(--ink); border-color: #c3bba4; }
+
+  .ledger { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  .ledger caption { text-align: left; color: var(--muted); font-size: .78rem; padding-bottom: .5rem; }
+  .ledger th, .ledger td { padding: .62rem .1rem; border-bottom: 1px solid var(--rule-soft); vertical-align: baseline; }
+  .ledger th { text-align: left; font-weight: 500; font-size: .93rem; }
+  .ledger th small { display: block; margin-top: .15rem; color: var(--muted); font-size: .76rem; font-weight: 400; }
+  .ledger td { text-align: right; font: 500 1rem/1.3 var(--mono); white-space: nowrap; }
+  .ledger tr.sum th, .ledger tr.sum td { border-top: 1px solid var(--ink); border-bottom: 0; padding-top: .7rem; }
+  .ledger tr.total th, .ledger tr.total td { border-bottom: 3px double var(--ink); }
+  .ledger tr.net td { font-size: 1.18rem; }
+  .ledger tr.reserve td { color: var(--clay); }
+  .ledger tr.take td { font-size: 1.3rem; color: var(--green); }
+  .ledger tr.take th { font-weight: 600; }
+
+  .bar-wrap { margin-top: 1.1rem; }
+  .bar { display: flex; height: 1.15rem; overflow: hidden; border: 1px solid var(--rule); background: #fff; }
+  .bar span { display: block; height: 100%; }
+  #barSpend { background: repeating-linear-gradient(135deg, #cfc7b2, #cfc7b2 4px, #ded8c7 4px, #ded8c7 8px); }
+  #barReserve { background: var(--clay); }
+  #barTake { background: var(--green); }
+  .bar-legend { display: flex; flex-wrap: wrap; gap: .3rem 1.3rem; margin-top: .5rem; font-size: .8rem; color: var(--muted); }
+  .bar-legend span { display: inline-flex; align-items: center; gap: .4rem; }
+  .sw { width: .7rem; height: .7rem; display: inline-block; }
+  .sw.exp { background: repeating-linear-gradient(135deg, #cfc7b2, #cfc7b2 3px, #ded8c7 3px, #ded8c7 6px); border: 1px solid #cfc7b2; }
+  .sw.res { background: var(--clay); }
+  .sw.tak { background: var(--green); }
+  .bar-legend b { font-family: var(--mono); font-weight: 500; color: var(--ink); }
+
+  .due { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: .9rem 1.4rem; margin-top: 1.2rem; padding-top: 1rem; border-top: 1px solid var(--rule-soft); }
+  .due div { display: grid; }
+  .due dt { color: var(--muted); font-size: .78rem; }
+  .due dd { font: 500 1.02rem/1.35 var(--mono); margin-top: .15rem; }
+  .due dd small { display: block; color: var(--muted); font: 400 .74rem/1.4 var(--sans); }
+
+  .warnings { padding: 0; list-style: none; display: grid; gap: .5rem; margin-top: 1rem; }
+  .warnings li { padding: .6rem .7rem; border-left: 2px solid var(--muted); background: var(--paper); font-size: .85rem; line-height: 1.55; }
+  .warnings li.w-warn { border-left-color: var(--clay); color: #6b3324; background: #f8ece6; }
+  .warnings li.w-info { border-left-color: var(--green); color: #23493b; background: var(--green-soft); }
+
+  .schedule { width: 100%; border-collapse: collapse; margin-top: .4rem; font-size: .88rem; }
+  .schedule th, .schedule td { padding: .45rem .1rem; border-bottom: 1px solid var(--rule-soft); text-align: left; }
+  .schedule th { font-weight: 600; }
+  .schedule th span { display: block; color: var(--muted); font-weight: 400; font-size: .76rem; }
+  .schedule td { font-family: var(--mono); font-size: .84rem; }
+  .schedule tr.is-current th, .schedule tr.is-current td { background: var(--green-soft); }
+  .schedule tr.is-current td:last-child { color: var(--green); font-family: var(--sans); font-size: .76rem; font-weight: 600; }
+
+  section.block { border-top: 1px solid var(--rule); padding-block: clamp(1.8rem, 4vw, 3rem); }
+  .block h2 { font-size: clamp(1.35rem, 2.6vw, 1.85rem); }
+  .block > p { margin-top: .7rem; max-width: 68ch; color: var(--muted); }
+  .block > p + p { margin-top: .55rem; }
+  .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1.1rem 2rem; margin-top: 1.4rem; }
+  .cols h3 { font-size: 1rem; margin-bottom: .3rem; }
+  .cols p, .cols li { color: var(--muted); font-size: .9rem; line-height: 1.6; }
+  .cols ul { padding-left: 1.05rem; display: grid; gap: .3rem; }
+  .formula { margin-top: .45rem; padding: .5rem .6rem; border: 1px solid var(--rule); background: var(--sheet); font: .8rem/1.6 var(--mono); color: #3d3a30; overflow-x: auto; }
+
+  .faq { margin-top: 1.3rem; border-top: 1px solid var(--rule-soft); }
+  .faq details { border-bottom: 1px solid var(--rule-soft); }
+  .faq summary { cursor: pointer; padding: .85rem 0; font-weight: 600; font-size: .96rem; }
+  .faq summary::marker { color: var(--green); }
+  .faq p { padding: 0 0 .95rem; max-width: 70ch; color: var(--muted); font-size: .92rem; }
+
+  .offer { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1.2rem 2rem; align-items: center; padding: clamp(1.2rem, 3vw, 1.8rem); border: 1px solid var(--rule); background: var(--green-soft); }
+  .offer .eyebrow { color: var(--green); }
+  .offer h2 { margin-top: .45rem; font-size: clamp(1.25rem, 2.4vw, 1.6rem); }
+  .offer p { margin-top: .5rem; max-width: 58ch; color: #33463d; font-size: .92rem; }
+  .offer .price { margin-top: .6rem; font: 500 .9rem/1.4 var(--mono); color: var(--muted); }
+  .offer .price b { color: var(--ink); font-size: 1.05rem; }
+  .cta { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 3rem; padding: .7rem 1.1rem; border-radius: 2px; background: var(--green); color: #fff; font-weight: 700; text-decoration: none; white-space: nowrap; }
+  .cta:hover { background: #173f31; color: #fff; }
+  .cta.secondary { background: transparent; border: 1px solid #b7c6ba; color: var(--ink); font-weight: 600; }
+  .cta.secondary:hover { border-color: var(--green); color: var(--ink); }
+  .notes { margin-top: .6rem; color: var(--muted); font-size: .8rem; }
+
+  .disclaimer { margin-top: 1rem; padding: .8rem .9rem; border: 1px solid var(--rule); background: var(--sheet); color: var(--muted); font-size: .84rem; line-height: 1.6; max-width: 74ch; }
+
+  footer { border-top: 1px solid var(--rule); padding-block: 1.4rem 2.2rem; font-size: .82rem; color: var(--muted); }
+  .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; }
+  .foot nav { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; }
+  .foot a { color: var(--muted); }
+  .foot a:hover { color: var(--ink); }
+
+  @media (max-width: 54rem) {
+    .tool { grid-template-columns: minmax(0, 1fr); }
+    .offer { grid-template-columns: minmax(0, 1fr); }
+    .cta { width: 100%; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the calculator</a>
+
+<div class="top">
+  <div class="shell top-inner">
+    <a class="mark" href="https://onnellab.com/">ONNE<span>LAB</span></a>
+    <nav aria-label="Free calculators">
+      <a href="/kdp-calculator/">KDP royalty &amp; spine</a>
+      <a href="/tax-calculator/" aria-current="page">Freelance tax &amp; margin</a>
+      <a href="/trimguard/">TrimGuard PDF check</a>
+    </nav>
+    <p class="local"><span class="dot" aria-hidden="true"></span>Runs in this tab · nothing uploaded</p>
+  </div>
+</div>
+
+<main id="main">
+  <div class="shell">
+    <div class="hero">
+      <p class="eyebrow">Freelance finance · quarter by quarter</p>
+      <h1>What is left after the quarter?</h1>
+      <p class="lede">Enter what you invoiced, what you spent and the share you keep back for tax. Net profit, margin, the reserve and what is left to pay yourself follow as you type, with the estimated-tax date for the quarter.</p>
+      <dl>
+        <div><dt>Currency</dt> <dd>USD, display only</dd></div>
+        <div><dt>Rate</dt> <dd>yours to set</dd></div>
+        <div><dt>Account</dt> <dd>none</dd></div>
+      </dl>
+    </div>
+
+    <div class="tool">
+      <form class="panel" aria-labelledby="form-title">
+        <div class="panel-head">
+          <h2 id="form-title">This quarter</h2>
+        </div>
+        <div class="panel-body">
+          <div class="fields">
+            <div class="field-row">
+              <div class="field">
+                <label for="year">Tax year</label>
+                <select id="year" name="year"></select>
+              </div>
+              <div class="field">
+                <label for="quarter">Quarter</label>
+                <select id="quarter" name="quarter">
+                  <option value="q1">Q1 · Jan–Mar</option>
+                  <option value="q2">Q2 · Apr–May</option>
+                  <option value="q3">Q3 · Jun–Aug</option>
+                  <option value="q4">Q4 · Sep–Dec</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="revenue">Invoiced revenue</label>
+              <span class="money"><input id="revenue" name="revenue" type="number" inputmode="decimal" min="0" step="0.01" value="12000" aria-describedby="revenueHint"></span>
+              <span class="hint" id="revenueHint">What clients were billed and paid this quarter, before expenses.</span>
+            </div>
+
+            <div class="field">
+              <label for="expenses">Business expenses</label>
+              <span class="money"><input id="expenses" name="expenses" type="number" inputmode="decimal" min="0" step="0.01" value="2500" aria-describedby="expenseHint"></span>
+              <span class="hint" id="expenseHint">Software, equipment, subcontractors, fees. Not your own draw.</span>
+            </div>
+
+            <div class="field">
+              <label for="rate">Set aside for tax</label>
+              <input id="rate" name="rate" type="number" inputmode="numeric" min="0" max="100" step="1" value="25" aria-describedby="rateHint">
+              <span class="hint" id="rateHint">Self-employment and income tax as one percentage of profit. Many US freelancers start at 25–30%.</span>
+            </div>
+
+            <button type="button" class="reset" id="reset">Clear the amounts</button>
+          </div>
+        </div>
+      </form>
+
+      <div>
+        <div class="panel">
+          <div class="panel-head">
+            <h2>Quarter ledger</h2>
+            <p style="font-size:.75rem;color:var(--muted);margin:0">USD</p>
+          </div>
+          <div class="panel-body">
+            <table class="ledger">
+              <caption>Net profit is what the reserve is calculated on, not revenue.</caption>
+              <tbody>
+                <tr>
+                  <th scope="row">Invoiced revenue</th>
+                  <td id="gross">$12,000.00</td>
+                </tr>
+                <tr>
+                  <th scope="row">Business expenses</th>
+                  <td id="spend">− $2,500.00</td>
+                </tr>
+                <tr class="sum net">
+                  <th scope="row">Net profit</th>
+                  <td><span id="net">$9,500.00</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Net margin</th>
+                  <td id="margin">79.2%</td>
+                </tr>
+                <tr class="reserve">
+                  <th scope="row">Tax set-aside<small id="reserveLabel">at 25% of net profit</small></th>
+                  <td id="reserve">$2,375.00</td>
+                </tr>
+                <tr class="total take">
+                  <th scope="row">Take-home</th>
+                  <td id="takeHome">$7,125.00</td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="notes" id="keepThousand">$593.75 of every $1,000 invoiced</p>
+
+            <div class="bar-wrap" id="bar">
+              <div class="bar" role="img" aria-labelledby="barTitle">
+                <span id="barSpend"></span><span id="barReserve"></span><span id="barTake"></span>
+              </div>
+              <p id="barTitle" class="bar-legend">
+                <span><i class="sw exp" aria-hidden="true"></i>Expenses <b id="barSpendLabel">$2,500.00</b></span>
+                <span><i class="sw res" aria-hidden="true"></i>Set aside <b id="barReserveLabel">$2,375.00</b></span>
+                <span><i class="sw tak" aria-hidden="true"></i>Yours <b id="barTakeLabel">$7,125.00</b></span>
+              </p>
+            </div>
+
+            <dl class="due">
+              <div>
+                <dt>Estimated tax due</dt>
+                <dd id="dueDate">April 15, 2026</dd>
+                <dd><small id="dueNote">Q1 January – March, 2026</small></dd>
+              </div>
+              <div>
+                <dt>Days left</dt>
+                <dd id="daysLeft">—</dd>
+                <dd><small>to the due date</small></dd>
+              </div>
+              <div>
+                <dt>Set aside per week</dt>
+                <dd id="weekly">$182.69</dd>
+                <dd><small>over the 13 weeks of a quarter</small></dd>
+              </div>
+            </dl>
+
+            <ul class="warnings" id="warnings" hidden></ul>
+          </div>
+        </div>
+
+        <div class="panel" style="margin-top:1.15rem">
+          <div class="panel-head">
+            <h2>Quarterly dates</h2>
+            <p style="font-size:.75rem;color:var(--muted);margin:0">US federal estimated tax</p>
+          </div>
+          <div class="panel-body">
+            <table class="schedule">
+              <thead>
+                <tr><th scope="col">Quarter</th><th scope="col">Due</th><th scope="col"></th></tr>
+              </thead>
+              <tbody id="schedule"></tbody>
+            </table>
+            <p class="notes">A date that falls on a weekend moves to the next weekday. A federal holiday can move it again; the IRS page for the year is the authority.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="block" aria-labelledby="how">
+      <h2 id="how">What the figures mean</h2>
+      <p>A freelance quarter has three numbers that matter and one that people get wrong: the reserve comes out of profit, not revenue. Everything below is arithmetic on the three values you enter.</p>
+      <div class="cols">
+        <div>
+          <h3>Net profit</h3>
+          <p class="formula">revenue − expenses</p>
+          <p>Expenses are deducted before tax, so the reserve is smaller than a share of revenue would suggest. Your own draw is not an expense; the take-home figure is where it comes from.</p>
+        </div>
+        <div>
+          <h3>Net margin</h3>
+          <p class="formula">net profit ÷ revenue</p>
+          <p>Margin is the number that tells you whether the next project is worth its hours. A 79% margin absorbs a slow month; a 20% margin does not.</p>
+        </div>
+        <div>
+          <h3>Reserve and take-home</h3>
+          <p class="formula">reserve = profit × rate<br>take-home = profit − reserve</p>
+          <p>Move the rate and watch the reserve change; the profit stays put. That is the only part of this page a tax rule touches, and you own the number.</p>
+        </div>
+      </div>
+      <p class="disclaimer">This is a calculator, not tax advice. It applies the rate you type and the published US federal estimated-tax dates, nothing else. Tax rates, thresholds, deadlines and what counts as a deductible expense differ by country and by your situation, so check your own figures with a licensed accountant before you pay or plan around them.</p>
+    </section>
+
+    <section class="block" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Questions this calculator answers</h2>
+      <div class="faq">
+        <details>
+          <summary>Should I set aside a percentage of revenue or of profit?</summary>
+          <p>Of profit. Business expenses are deducted before tax, so invoicing $12,000 with $2,500 of expenses leaves $9,500 of taxable profit. Setting aside a share of revenue overstates the bill and makes the second half of the year feel tighter than it is.</p>
+        </details>
+        <details>
+          <summary>What set-aside rate should a freelancer use?</summary>
+          <p>There is no single rate. In the United States, self-employment tax is 15.3% of about 92% of net profit, and federal and state income tax are added on top, which is why many freelancers start at 25–30% and adjust once a few quarters of real figures are in. Set your own number in the rate field: it changes the reserve, never the profit.</p>
+        </details>
+        <details>
+          <summary>When are the quarterly estimated tax payments due?</summary>
+          <p>For US federal estimated tax, Q1 (January–March) is due April 15, Q2 (April–May) June 15, Q3 (June–August) September 15, and Q4 (September–December) January 15 of the following year. A date that falls on a weekend moves to the next weekday, and a federal holiday can move it again, so check the IRS page for the year you are paying.</p>
+        </details>
+        <details>
+          <summary>What if the quarter made a loss?</summary>
+          <p>Then there is no profit to set aside, and this calculator shows a reserve of zero. A loss can often be carried against another quarter or the year, and the annualised method can lower a payment after a weak quarter. Whether either applies to you is a question for an accountant, not for a calculator.</p>
+        </details>
+        <details>
+          <summary>Does this include sales tax or VAT?</summary>
+          <p>No. Sales tax, VAT and GST that you collect from clients are not your income and are not part of this reserve. Keep them in a separate pot and pass them on; if you have mixed them into the figures above, subtract them from revenue first so the margin is honest.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="offer-title">
+      <div class="offer">
+        <div>
+          <p class="eyebrow">The rest of the year</p>
+          <h2 id="offer-title">One quarter is easy. Four, plus invoices, is a system.</h2>
+          <p>Business Finance &amp; Tax Prep OS is a Notion workspace that keeps clients, invoices, income, expenses and quarters in one place, rolls each quarter into net profit, tax set-aside and margin, and flags invoices that are overdue and expenses with no receipt. It opens with sample data you replace.</p>
+          <p class="price"><b>Business Finance &amp; Tax Prep OS</b> · $39 one payment · Notion template</p>
+        </div>
+        <div style="display:grid;gap:.6rem">
+          <a class="cta" href="https://akinstun.gumroad.com/l/business-finance-tax-os">Get the OS — $39</a>
+          <a class="cta secondary" href="https://akinstun.gumroad.com/l/year-end-tax-checklist">Free year-end checklist</a>
+          <a class="cta secondary" href="/kdp-calculator/">KDP royalty calculator →</a>
+        </div>
+      </div>
+      <p class="notes">The checklist is a two-page PDF: what to collect, what to reconcile and what to file before the year closes.</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="shell foot">
+    <p>ONNELLAB · <a href="https://onnellab.com/">onnellab.com</a> · Figures stay in this tab. Not tax advice.</p>
+    <nav aria-label="Footer">
+      <a href="/tax-calculator/">Tax calculator</a>
+      <a href="/kdp-calculator/">KDP calculator</a>
+      <a href="/trimguard/">TrimGuard</a>
+      <a href="/ondo-paper/">ONDO PAPER</a>
+    </nav>
+  </div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

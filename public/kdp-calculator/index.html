@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KDP Royalty &amp; Spine Width Calculator — Print Cost and Cover Size</title>
+<meta name="description" content="Free KDP calculator for Amazon.com: printing cost, 50% or 60% royalty per copy, minimum list price, spine width and full cover size with bleed. No upload, no account.">
+<link rel="canonical" href="https://onnellab.com/kdp-calculator/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="ONNELLAB">
+<meta name="theme-color" content="#0e1112">
+<meta property="og:site_name" content="ONNELLAB">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://onnellab.com/kdp-calculator/">
+<meta property="og:title" content="KDP Royalty &amp; Spine Width Calculator — Print Cost and Cover Size">
+<meta property="og:description" content="Set the trim, page count, ink and list price: printing cost, royalty per copy, minimum price, spine width and full cover size with bleed, calculated as you type.">
+<meta property="og:image" content="https://onnellab.com/kdp-calculator/og-kdp-calculator.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="The KDP royalty and spine width calculator showing a printing cost of 4.60 dollars and a royalty of 3.19 dollars for a 300-page 6 by 9 inch paperback.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="KDP Royalty &amp; Spine Width Calculator">
+<meta name="twitter:description" content="Printing cost, royalty, minimum list price, spine width and full cover size for Amazon.com. Free, in the browser, nothing uploaded.">
+<meta name="twitter:image" content="https://onnellab.com/kdp-calculator/og-kdp-calculator.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20fill='%230e1112'/%3E%3Crect%20x='5'%20y='7'%20width='9'%20height='18'%20fill='none'%20stroke='%23ff6b35'%20stroke-width='1.6'/%3E%3Crect%20x='14'%20y='7'%20width='13'%20height='18'%20fill='none'%20stroke='%23e6e9e7'%20stroke-width='1.6'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://onnellab.com/kdp-calculator/#app",
+      "name": "KDP Royalty and Spine Width Calculator",
+      "url": "https://onnellab.com/kdp-calculator/",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Print pricing calculator",
+      "operatingSystem": "Any browser",
+      "browserRequirements": "Requires JavaScript. All arithmetic runs in the page.",
+      "isAccessibleForFree": true,
+      "description": "Calculate a KDP paperback's Amazon.com printing cost, 50% or 60% royalty per copy, minimum list price, spine width and full cover size with bleed from the trim size, page count, ink and paper, and list price.",
+      "featureList": [
+        "Printing cost for Amazon.com by trim, page count and ink",
+        "50% or 60% royalty from the list price",
+        "Minimum list price KDP will accept",
+        "Spine width from paper caliper",
+        "Full cover size with 0.125 in bleed and 300 DPI pixels",
+        "Minimum inside margin for the page count"
+      ],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "publisher": { "@type": "Organization", "name": "ONNELLAB", "url": "https://onnellab.com/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "ONNELLAB", "item": "https://onnellab.com/" },
+        { "@type": "ListItem", "position": 2, "name": "KDP Royalty and Spine Width Calculator", "item": "https://onnellab.com/kdp-calculator/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How is the KDP spine width calculated?",
+          "acceptedAnswer": { "@type": "Answer", "text": "KDP multiplies the page count by the thickness of the paper: 0.002252 in per page for black ink on white or standard color paper, 0.0025 in for black ink on cream paper, and 0.002347 in for premium color. A 300-page black-ink book on white paper has a spine of 0.676 in (17.2 mm)." }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does an $8.99 paperback pay less royalty than a $9.99 one?",
+          "acceptedAnswer": { "@type": "Answer", "text": "On Amazon.com the paperback royalty rate depends on the list price: 50% at $9.98 or less and 60% at $9.99 or more, with printing cost subtracted either way. A 300-page 6 × 9 in book costs $4.60 to print, so $8.99 comes out below zero and the price is refused, while $9.99 pays $1.39. The step up at $9.99 is why many publishers price there." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the full cover size for KDP?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Cover width is two trim widths plus the spine plus 0.25 in of bleed, and cover height is the trim height plus 0.25 in. A 6 × 9 in book with a 0.676 in spine therefore needs a 12.926 × 9.25 in cover, which is 3,878 × 2,775 px at 300 DPI." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the page count include front matter?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. KDP counts every page in the interior file, including the title page and copyright page, and rounds up to an even number. Printing cost, spine width and margin minimums are all based on that count, so the figure to enter here is the page count of the final PDF, not the numbered pages only." }
+        },
+        {
+          "@type": "Question",
+          "name": "Why will KDP not accept my list price?",
+          "acceptedAnswer": { "@type": "Answer", "text": "KDP requires the royalty to cover printing cost, so the minimum list price is the printing cost divided by the royalty rate, with the higher $9.99 threshold applied when that is the binding constraint. Below it the royalty would be negative and the pricing page refuses the price. Expanded Distribution adds nothing here: it pays 40% and has its own, higher floor." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    color-scheme: dark;
+    --ink: #0e1112;
+    --panel: #15191b;
+    --panel-2: #1a1f22;
+    --rule: #2a3134;
+    --rule-soft: #222829;
+    --text: #e6e9e7;
+    --muted: #96a19f;
+    --accent: #ff6b35;
+    --accent-soft: #2a1a12;
+    --ok: #7ecb9b;
+    --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--ink);
+    color: var(--text);
+    font: 1rem/1.6 var(--sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  .shell { width: min(68rem, calc(100% - 2.5rem)); margin-inline: auto; }
+  h1, h2, h3 { margin: 0; font-weight: 600; letter-spacing: -.02em; line-height: 1.12; }
+  p, ul, ol, dl, dd, figure { margin: 0; }
+  a { color: var(--accent); text-underline-offset: .18em; }
+  a:hover { color: #ff8a5f; }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  .skip {
+    position: absolute; left: 1rem; top: 0; z-index: 5;
+    padding: .6rem .9rem; background: var(--accent); color: #180a04;
+    font-weight: 600; transform: translateY(-140%);
+  }
+  .skip:focus { transform: translateY(.6rem); }
+
+  .top {
+    border-bottom: 1px solid var(--rule);
+    font-size: .85rem;
+  }
+  .top-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .4rem 1.5rem; padding-block: .55rem; }
+  .mark { font: 600 .95rem/1 var(--mono); letter-spacing: .16em; color: var(--text); text-decoration: none; }
+  .mark span { color: var(--accent); }
+  .top nav { display: flex; flex-wrap: wrap; gap: .2rem 1.15rem; }
+  .top nav a { color: var(--muted); text-decoration: none; }
+  .top nav a:hover, .top nav a[aria-current="page"] { color: var(--text); text-decoration: underline; }
+  .local { display: inline-flex; align-items: center; gap: .45rem; color: var(--muted); }
+  .dot { width: .42rem; height: .42rem; border-radius: 50%; background: var(--ok); }
+
+  .hero { padding-block: clamp(1.9rem, 5vw, 3.4rem) clamp(1.2rem, 3vw, 2rem); }
+  .eyebrow { color: var(--accent); font: 500 .74rem/1 var(--mono); letter-spacing: .18em; text-transform: uppercase; }
+  .hero h1 {
+    margin-top: .6rem;
+    font-size: clamp(2.15rem, 5.6vw, 3.7rem);
+    letter-spacing: -.035em;
+    max-width: 24ch;
+  }
+  .hero p.lede { margin-top: .85rem; max-width: 62ch; color: var(--muted); font-size: clamp(1rem, 1.5vw, 1.12rem); }
+  .hero dl { display: flex; flex-wrap: wrap; gap: .35rem 1.6rem; margin-top: 1.15rem; font-size: .85rem; color: var(--muted); }
+  .hero dt { display: inline; color: var(--text); font-weight: 600; }
+  .hero dd { display: inline; }
+
+  .tool { display: grid; grid-template-columns: minmax(0, 20.5rem) minmax(0, 1fr); gap: 1.15rem; align-items: start; padding-bottom: clamp(2rem, 5vw, 3.4rem); }
+  .panel { border: 1px solid var(--rule); background: var(--panel); }
+  .panel-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding: .8rem 1rem; border-bottom: 1px solid var(--rule); }
+  .panel-head h2 { font-size: .82rem; font-family: var(--mono); font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  .panel-body { padding: 1rem; }
+
+  .fields { display: grid; gap: 1rem; }
+  .field label { display: block; margin-bottom: .35rem; font-size: .86rem; font-weight: 600; }
+  .field .hint { display: block; margin-top: .3rem; color: var(--muted); font-size: .78rem; }
+  input[type="number"], select {
+    width: 100%;
+    min-height: 2.9rem;
+    padding: .55rem .65rem;
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    background: var(--panel-2);
+    color: var(--text);
+    font: 500 .98rem/1.4 var(--mono);
+    font-variant-numeric: tabular-nums;
+  }
+  select { font-family: var(--sans); font-weight: 500; }
+  .money { position: relative; }
+  .money input { padding-left: 1.55rem; }
+  .money::before { content: "$"; position: absolute; left: .62rem; top: 50%; transform: translateY(-50%); color: var(--muted); font: 500 .95rem/1 var(--mono); }
+  .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; }
+  .reset {
+    min-height: 2.6rem; width: 100%; margin-top: .2rem;
+    border: 1px solid var(--rule); border-radius: 2px;
+    background: transparent; color: var(--muted);
+    font: 500 .84rem/1 var(--sans); cursor: pointer;
+  }
+  .reset:hover { color: var(--text); border-color: #3b4548; }
+
+  .figures { display: grid; }
+  .figure-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: .2rem 1rem;
+    align-items: baseline;
+    padding-block: .72rem;
+    border-bottom: 1px solid var(--rule-soft);
+  }
+  .figure-row:last-child { border-bottom: 0; }
+  .figure-row .k { font-size: .92rem; }
+  .figure-row .k small { display: block; margin-top: .16rem; color: var(--muted); font-size: .76rem; line-height: 1.45; }
+  .figure-row .v { font: 500 1.02rem/1.2 var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .figure-row.lead .v { font-size: 1.32rem; color: var(--accent); }
+  .figure-row .v small { display: block; text-align: right; color: var(--muted); font-size: .72rem; font-weight: 400; }
+
+  .warnings { margin-top: .2rem; padding: 0; list-style: none; display: grid; gap: .5rem; }
+  .warnings li { padding: .6rem .7rem; border-left: 2px solid var(--muted); background: var(--panel-2); font-size: .85rem; line-height: 1.5; }
+  .warnings li.w-error { border-left-color: var(--accent); color: #ffd8c9; }
+  .warnings li.w-warn { border-left-color: #e5b567; color: #f0e0c4; }
+  .warnings li.w-info { border-left-color: var(--ok); color: #cfe9d9; }
+
+  .tip { margin-top: .8rem; padding: .7rem .8rem; border: 1px solid #3b2a1f; background: var(--accent-soft); font-size: .86rem; line-height: 1.55; }
+  .tip strong { color: #ffb391; }
+
+  .cover-plan { margin-top: 1.15rem; }
+  .cover-plan svg { display: block; width: 100%; height: auto; max-width: 26rem; }
+  .cv-bleed { fill: #20272a; }
+  .cv-panel { fill: #2c3538; }
+  .cv-spine { fill: var(--accent); }
+  .cv-trim { fill: none; stroke: #55625f; stroke-width: 1; stroke-dasharray: 3 3; }
+  .cv-dim { stroke: #55625f; stroke-width: 1; }
+  .cv-label, .cv-spine-label { fill: var(--muted); font: 10px var(--mono); }
+  .cv-spine-label { fill: var(--accent); }
+  .cv-panel-label { fill: #8b9794; font: 9px var(--mono); letter-spacing: .18em; }
+  .legend { display: flex; flex-wrap: wrap; gap: .25rem 1.1rem; margin-top: .3rem; color: var(--muted); font-size: .78rem; }
+  .legend span { display: inline-flex; align-items: center; gap: .4rem; }
+  .swatch { width: .7rem; height: .7rem; border: 1px solid #55625f; }
+  .swatch.spine { background: var(--accent); border-color: var(--accent); }
+
+  section.block { border-top: 1px solid var(--rule); padding-block: clamp(1.8rem, 4vw, 3rem); }
+  .block h2 { font-size: clamp(1.35rem, 2.6vw, 1.85rem); }
+  .block > p { margin-top: .7rem; max-width: 68ch; color: var(--muted); }
+  .block > p + p { margin-top: .55rem; }
+  .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1.1rem 2rem; margin-top: 1.4rem; }
+  .cols h3 { font-size: 1rem; margin-bottom: .3rem; }
+  .cols p, .cols li { color: var(--muted); font-size: .9rem; line-height: 1.6; }
+  .cols ul { padding-left: 1.05rem; display: grid; gap: .3rem; }
+  .formula { margin-top: .45rem; padding: .5rem .6rem; border: 1px solid var(--rule); background: var(--panel); font: .8rem/1.6 var(--mono); color: #c6cfcd; overflow-x: auto; }
+
+  .faq { margin-top: 1.3rem; border-top: 1px solid var(--rule-soft); }
+  .faq details { border-bottom: 1px solid var(--rule-soft); }
+  .faq summary { cursor: pointer; padding: .85rem 0; font-weight: 600; font-size: .96rem; }
+  .faq summary::marker { color: var(--accent); }
+  .faq p { padding: 0 0 .95rem; max-width: 70ch; color: var(--muted); font-size: .92rem; }
+  .faq p a { color: var(--accent); }
+
+  .sources { margin-top: 1.1rem; color: var(--muted); font-size: .82rem; line-height: 1.8; }
+  .sources a { color: #c8d1cf; }
+
+  .offer { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1.2rem 2rem; align-items: center; padding: clamp(1.2rem, 3vw, 1.8rem); border: 1px solid #3b2a1f; background: #191512; }
+  .offer .eyebrow { color: #ffb391; }
+  .offer h2 { margin-top: .45rem; font-size: clamp(1.25rem, 2.4vw, 1.6rem); }
+  .offer p { margin-top: .5rem; max-width: 58ch; color: #c9d0ce; font-size: .92rem; }
+  .offer .price { margin-top: .6rem; font: 500 .9rem/1.4 var(--mono); color: var(--muted); }
+  .offer .price b { color: var(--text); font-size: 1.05rem; }
+  .cta {
+    display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+    min-height: 3rem; padding: .7rem 1.1rem;
+    border-radius: 2px; background: var(--accent); color: #180a04;
+    font-weight: 700; text-decoration: none; white-space: nowrap;
+  }
+  .cta:hover { background: #ff8358; color: #180a04; }
+  .cta.secondary { background: transparent; border: 1px solid var(--rule); color: var(--text); font-weight: 600; }
+  .cta.secondary:hover { border-color: #48544f; color: var(--text); }
+  .notes { margin-top: .6rem; color: var(--muted); font-size: .8rem; }
+
+  .example { margin-top: 1rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
+  .example div { padding: .85rem .9rem; border: 1px solid var(--rule); background: var(--panel); }
+  .example h3 { font-size: .92rem; }
+  .example p { margin-top: .35rem; color: var(--muted); font-size: .86rem; }
+  .example .num { font: 500 1.15rem/1.3 var(--mono); color: var(--text); margin-top: .3rem; }
+
+  footer { border-top: 1px solid var(--rule); padding-block: 1.4rem 2.2rem; font-size: .82rem; color: var(--muted); }
+  .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; }
+  .foot nav { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; }
+  .foot a { color: var(--muted); }
+  .foot a:hover { color: var(--text); }
+
+  @media (max-width: 54rem) {
+    .tool { grid-template-columns: minmax(0, 1fr); }
+    .offer { grid-template-columns: minmax(0, 1fr); }
+    .cta { width: 100%; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the calculator</a>
+
+<div class="top">
+  <div class="shell top-inner">
+    <a class="mark" href="https://onnellab.com/">ONNE<span>LAB</span></a>
+    <nav aria-label="Free calculators">
+      <a href="/kdp-calculator/" aria-current="page">KDP royalty &amp; spine</a>
+      <a href="/tax-calculator/">Freelance tax &amp; margin</a>
+      <a href="/trimguard/">TrimGuard PDF check</a>
+    </nav>
+    <p class="local"><span class="dot" aria-hidden="true"></span>Runs in this tab · nothing uploaded</p>
+  </div>
+</div>
+
+<main id="main">
+  <div class="shell">
+    <div class="hero">
+      <p class="eyebrow">Amazon.com · paperback</p>
+      <h1>KDP royalty, print cost and spine width</h1>
+      <p class="lede">Set the trim, page count, ink and list price. Printing cost, royalty per copy, the minimum price KDP will accept, the spine and the full cover size follow as you type, using KDP's own rates for Amazon.com.</p>
+      <dl>
+        <div><dt>Currency</dt> <dd>USD, Amazon.com</dd></div>
+        <div><dt>Rates checked</dt> <dd>December 2026</dd></div>
+        <div><dt>Account</dt> <dd>none</dd></div>
+      </dl>
+    </div>
+
+    <div class="tool">
+      <form class="panel" id="form" aria-labelledby="form-title">
+        <div class="panel-head">
+          <h2 id="form-title">Book setup</h2>
+        </div>
+        <div class="panel-body">
+          <div class="fields">
+            <div class="field">
+              <label for="trim">Trim size</label>
+              <select id="trim" name="trim">
+                <option value="5x8">5 × 8 in</option>
+                <option value="5.06x7.81">5.06 × 7.81 in</option>
+                <option value="5.25x8">5.25 × 8 in</option>
+                <option value="5.25x8.25">5.25 × 8.25 in</option>
+                <option value="5.5x8.5">5.5 × 8.5 in</option>
+                <option value="6x9" selected>6 × 9 in</option>
+                <option value="6.14x9.21">6.14 × 9.21 in</option>
+                <option value="6.69x9.61">6.69 × 9.61 in</option>
+                <option value="7x10">7 × 10 in</option>
+                <option value="7.44x9.69">7.44 × 9.69 in</option>
+                <option value="7.5x9.25">7.5 × 9.25 in</option>
+                <option value="8x10">8 × 10 in</option>
+                <option value="8.25x6">8.25 × 6 in (landscape)</option>
+                <option value="8.25x8.25">8.25 × 8.25 in</option>
+                <option value="8.25x11">8.25 × 11 in</option>
+                <option value="8.27x11.69">8.27 × 11.69 in (A4)</option>
+                <option value="8.5x8.5">8.5 × 8.5 in</option>
+                <option value="8.5x11">8.5 × 11 in</option>
+              </select>
+              <span class="hint" id="trimClass">Regular trim: printing cost is the lower rate.</span>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="pages">Pages</label>
+                <input id="pages" name="pages" type="number" inputmode="numeric" min="24" max="828" step="1" value="300" aria-describedby="pagesHint">
+                <span class="hint" id="pagesHint">Final PDF count, including front matter. KDP rounds up to an even number.</span>
+              </div>
+              <div class="field">
+                <label for="price">List price</label>
+                <span class="money"><input id="price" name="price" type="number" inputmode="decimal" min="0" max="250" step="0.01" value="12.99" aria-describedby="priceHint"></span>
+                <span class="hint" id="priceHint">$0.01 – $250</span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="paper">Ink and paper</label>
+              <select id="paper" name="paper">
+                <option value="bw-white" selected>Black ink, white paper</option>
+                <option value="bw-cream">Black ink, cream paper</option>
+                <option value="standard-color">Standard color, white paper</option>
+                <option value="premium-color">Premium color, white paper</option>
+              </select>
+              <span class="hint" id="paperClass">24 – 828 pages.</span>
+            </div>
+
+            <button type="button" class="reset" id="reset">Reset to 6 × 9, 300 pages, $12.99</button>
+          </div>
+        </div>
+      </form>
+
+      <div>
+        <div class="panel">
+          <div class="panel-head">
+            <h2>Figures</h2>
+            <p style="font-size:.75rem;color:var(--muted);margin:0">Amazon.com</p>
+          </div>
+          <div class="panel-body">
+            <div class="figures">
+              <div class="figure-row lead">
+                <span class="k">Royalty per copy<small id="royaltyRateNote">List price is $9.99 or more</small></span>
+                <span class="v"><span id="royalty">$3.19</span><small id="margin">24.6% of list price</small></span>
+              </div>
+              <div class="figure-row">
+                <span class="k">Printing cost<small id="printFormula">$1.00 + 300 × $0.012 per page</small></span>
+                <span class="v" id="printCost">$4.60</span>
+              </div>
+              <div class="figure-row">
+                <span class="k">Royalty rate<small>rate for this list price</small></span>
+                <span class="v" id="royaltyRate">60%</span>
+              </div>
+              <div class="figure-row">
+                <span class="k">Minimum list price<small>the lowest price KDP accepts</small></span>
+                <span class="v" id="minList">$9.20</span>
+              </div>
+              <div class="figure-row">
+                <span class="k">Expanded Distribution<small>40% rate, same printing cost</small></span>
+                <span class="v" id="expanded">$0.60</span>
+              </div>
+              <div class="figure-row">
+                <span class="k">Spine width<small id="spineMm">0.676 in · 17.2 mm</small></span>
+                <span class="v" id="spine">0.676 in</span>
+              </div>
+              <div class="figure-row">
+                <span class="k">Full cover size<small id="coverPx">3,878 × 2,775 px at 300 DPI</small></span>
+                <span class="v" id="cover">12.926 × 9.25 in</span>
+              </div>
+              <div class="figure-row">
+                <span class="k">Inside margin<small id="gutterNote">minimum inside margin for this page count</small></span>
+                <span class="v" id="gutter">0.500 in</span>
+              </div>
+              <div class="figure-row">
+                <span class="k">Spine text<small id="spineTextNote">keep 0.0625 in clear either side of the fold</small></span>
+                <span class="v" id="spineText">Allowed</span>
+              </div>
+            </div>
+            <ul class="warnings" id="warnings" hidden></ul>
+            <p class="tip" id="thresholdTip" hidden></p>
+            <p class="notes" id="liveSummary" role="status" aria-live="polite" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"></p>
+          </div>
+        </div>
+
+        <figure class="cover-plan">
+          <div class="panel">
+            <div class="panel-head">
+              <h2>Cover plan</h2>
+              <p style="font-size:.75rem;color:var(--muted);margin:0">to scale, with bleed</p>
+            </div>
+            <div class="panel-body">
+              <div id="coverPlan"></div>
+              <div class="legend">
+                <span><span class="swatch" aria-hidden="true"></span>back and front cover</span>
+                <span><span class="swatch spine" aria-hidden="true"></span>spine</span>
+                <span><span class="swatch" style="background:transparent" aria-hidden="true"></span>trim line</span>
+              </div>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </div>
+
+    <section class="block" aria-labelledby="how">
+      <h2 id="how">How each figure is made</h2>
+      <p>KDP subtracts printing cost from the royalty, so the two numbers that matter are fixed by the trim, the page count, the ink and the list price. Nothing here is an estimate: every rate below is KDP's published figure for Amazon.com.</p>
+      <div class="cols">
+        <div>
+          <h3>Printing cost</h3>
+          <p>Fixed fee plus a per-page cost, with a flat fee for short black-ink books.</p>
+          <p class="formula">24–110 pp<br>regular $2.30 · large $2.84</p>
+          <p class="formula">111–828 pp<br>$1.00 + pp × $0.012 regular<br>$1.00 + pp × $0.017 large</p>
+          <p>“Large” means wider than 6.12 in or taller than 9 in, so 8.5 × 11 in books pay the higher rate.</p>
+        </div>
+        <div>
+          <h3>Royalty</h3>
+          <p>Rate × list price − printing cost. The rate depends only on the list price.</p>
+          <p class="formula">$9.99 and up → 60%<br>$9.98 and below → 50%</p>
+          <p>A $12.99, 300-page 6 × 9 in book returns $3.19. The same book at $9.99 returns $1.39, and at $8.99 it comes out negative, which is why KDP refuses the price.</p>
+        </div>
+        <div>
+          <h3>Spine and cover</h3>
+          <p>Page count × paper thickness gives the spine.</p>
+          <p class="formula">white, standard color → 0.002252 in<br>cream → 0.0025 in<br>premium color → 0.002347 in</p>
+          <p class="formula">width = 2 × trim + spine + 0.25<br>height = trim + 0.25</p>
+          <p>The 0.25 in is the 0.125 in bleed on each outer edge. Covers need 300 DPI, so multiply inches by 300.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="mistakes">
+      <h2 id="mistakes">Three things that stop an upload</h2>
+      <div class="cols">
+        <div>
+          <h3>A price under the minimum</h3>
+          <p>KDP will not accept a list price whose royalty cannot cover printing. For a 300-page 6 × 9 in book that floor is $7.67; a $6.99 price is refused at the pricing step, not at review.</p>
+        </div>
+        <div>
+          <h3>Spine text under 79 pages</h3>
+          <p>Text on the spine is printed from 79 pages up. Include it below that and the cover comes back for adjustment before the book can go live.</p>
+        </div>
+        <div>
+          <h3>A cover built to the wrong size</h3>
+          <p>The cover file is checked against the spine the page count produces. Add or remove four pages after you designed it and the wrap shifts by 0.009 in, enough to put the spine text off centre.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Questions this calculator answers</h2>
+      <div class="faq">
+        <details>
+          <summary>How is the KDP spine width calculated?</summary>
+          <p>KDP multiplies the page count by the thickness of the paper: 0.002252 in per page for black ink on white or standard color paper, 0.0025 in for black ink on cream paper, and 0.002347 in for premium color. A 300-page black-ink book on white paper has a spine of 0.676 in (17.2 mm).</p>
+        </details>
+        <details>
+          <summary>Why does an $8.99 paperback pay less royalty than a $9.99 one?</summary>
+          <p>On Amazon.com the paperback royalty rate depends on the list price: 50% at $9.98 or less and 60% at $9.99 or more, with printing cost subtracted either way. A 300-page 6 × 9 in book costs $4.60 to print, so $8.99 comes out below zero and the price is refused, while $9.99 pays $1.39. The step up at $9.99 is why many publishers price there.</p>
+        </details>
+        <details>
+          <summary>What is the full cover size for KDP?</summary>
+          <p>Cover width is two trim widths plus the spine plus 0.25 in of bleed, and cover height is the trim height plus 0.25 in. A 6 × 9 in book with a 0.676 in spine therefore needs a 12.926 × 9.25 in cover, which is 3,878 × 2,775 px at 300 DPI.</p>
+        </details>
+        <details>
+          <summary>Does the page count include front matter?</summary>
+          <p>Yes. KDP counts every page in the interior file, including the title page and copyright page, and rounds up to an even number. Printing cost, spine width and margin minimums are all based on that count, so the figure to enter here is the page count of the final PDF, not the numbered pages only.</p>
+        </details>
+        <details>
+          <summary>Why will KDP not accept my list price?</summary>
+          <p>KDP requires the royalty to cover printing cost, so the minimum list price is the printing cost divided by the royalty rate, with the higher $9.99 threshold applied when that is the binding constraint. Below it the royalty would be negative and the pricing page refuses the price. Expanded Distribution adds nothing here: it pays 40% and has its own, higher floor.</p>
+        </details>
+      </div>
+      <p class="sources">Checked against KDP Help in December 2026: <a href="https://kdp.amazon.com/en_US/help/topic/G201834340" rel="nofollow noopener">Paperback printing cost</a> · <a href="https://kdp.amazon.com/en_US/help/topic/G201834330" rel="nofollow noopener">Paperback royalty</a> · <a href="https://kdp.amazon.com/en_US/help/topic/G201953020" rel="nofollow noopener">Create a paperback cover</a> · <a href="https://kdp.amazon.com/en_US/help/topic/G201857950" rel="nofollow noopener">Paperback submission guidelines</a>. KDP changes rates and limits; the pricing page in your account is the figure that binds.</p>
+    </section>
+
+    <section class="block" aria-labelledby="practice">
+      <h2 id="practice">Where these numbers come from</h2>
+      <p>We publish our own KDP coloring books, so the arithmetic here is the arithmetic we use before every upload. Cozy Bakery &amp; Tea Room is 8.5 × 11 in, 52 pages, black ink on white paper: $2.84 to print, $3.15 back on a $9.99 list price, a 0.117 in spine and no room for spine text.</p>
+      <div class="example">
+        <div>
+          <h3>52 pages, 8.5 × 11 in</h3>
+          <p>Large trim, flat fee band.</p>
+          <p class="num">$2.84</p>
+          <p>printing cost</p>
+        </div>
+        <div>
+          <h3>$9.99 list price</h3>
+          <p>60% band, the first price that clears it.</p>
+          <p class="num">$3.15</p>
+          <p>royalty per copy</p>
+        </div>
+        <div>
+          <h3>0.117 in spine</h3>
+          <p>52 × 0.002252 in. Spine text needs 79 pages.</p>
+          <p class="num">5,210 × 3,375</p>
+          <p>cover pixels at 300 DPI</p>
+        </div>
+      </div>
+      <p style="margin-top:1rem;color:var(--muted);font-size:.9rem">See the finished book on Amazon: <a href="https://www.amazon.com/dp/B0HRZ2VLN7" rel="nofollow noopener">Cozy Bakery &amp; Tea Room</a>.</p>
+    </section>
+
+    <section class="block" aria-labelledby="offer-title">
+      <div class="offer">
+        <div>
+          <p class="eyebrow">Next step</p>
+          <h2 id="offer-title">The figures are free. The rejected PDF is not.</h2>
+          <p>TrimGuard opens your interior or cover PDF in the browser, compares the page size with this trim, draws trim, bleed and safe guides, and flags a gutter margin that is too narrow for the page count. Nothing is uploaded. Pro fixes every page to the safe area and writes a 300 DPI cover template for this exact spine.</p>
+          <p class="price"><b>TrimGuard Pro</b> · $9 one payment · or check a file for free</p>
+        </div>
+        <div style="display:grid;gap:.6rem">
+          <a class="cta" href="https://akinstun.gumroad.com/l/trimguard-pro">Get TrimGuard Pro — $9</a>
+          <a class="cta secondary" href="/trimguard/">Check a PDF free</a>
+          <a class="cta secondary" href="/tax-calculator/">Freelance tax &amp; margin →</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="shell foot">
+    <p>ONNELLAB · <a href="https://onnellab.com/">onnellab.com</a> · Not affiliated with Amazon. KDP figures are Amazon.com in USD and exclude tax.</p>
+    <nav aria-label="Footer">
+      <a href="/kdp-calculator/">KDP calculator</a>
+      <a href="/tax-calculator/">Tax calculator</a>
+      <a href="/trimguard/">TrimGuard</a>
+      <a href="/ondo-paper/">ONDO PAPER</a>
+    </nav>
+  </div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
