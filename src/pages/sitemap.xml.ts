@@ -30,6 +30,9 @@ export function GET() {
     { path: '/ondo-paper/' },
     { path: '/kdp-calculator/' },
     { path: '/tax-calculator/' },
+    // TrimGuard is its own Pages site mapped under this host, so it has no built
+    // document in this repository; the sitemap still has to list it for discovery.
+    { path: '/trimguard/' },
     ...productPrivacyEntries(),
     ...allSiteLocales.map((locale) => ({ path: sonaryTermsRouteFor(locale), alternates: allAlternates(sonaryTermsRouteFor) })),
     ...blogEntries(),
