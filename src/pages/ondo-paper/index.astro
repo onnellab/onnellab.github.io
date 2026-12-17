@@ -148,6 +148,96 @@ const stickers = [
     productUrl: 'https://akinstun.gumroad.com/l/vuavxht',
   },
 ];
+
+// Structured data for the shop page. Product entries are built from the same arrays the
+// page renders, so the markup describes exactly what a visitor sees.
+const siteUrl = 'https://onnellab.com';
+const previewUrl = (file: string) => new URL(`${previewPath}/${file}.webp`, siteUrl).toString();
+const brandId = `${homeUrl}#brand`;
+const publisherId = `${siteUrl}/#publisher`;
+
+const shopSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'CollectionPage',
+      '@id': homeUrl,
+      url: homeUrl,
+      name: 'ONDO PAPER — digital planners, calendars and stickers',
+      description:
+        'Undated digital planners, 2027 calendars and sticker packs for GoodNotes on iPad, with Korean editions sold on Webudding.',
+      inLanguage: 'en',
+      isPartOf: { '@id': `${siteUrl}/#website` },
+      about: { '@id': brandId },
+      publisher: { '@id': publisherId },
+      primaryImageOfPage: {
+        '@type': 'ImageObject',
+        url: previewUrl('midweek-reset-filled'),
+        width: 720,
+        height: 960,
+      },
+    },
+    {
+      '@type': 'Brand',
+      '@id': brandId,
+      name: 'ONDO PAPER',
+      alternateName: '온도문구',
+      description:
+        'A digital stationery line from ONNELLAB: undated planners, calendars and sticker packs for note-taking apps on iPad.',
+      url: homeUrl,
+    },
+    {
+      '@type': 'Organization',
+      '@id': publisherId,
+      name: 'ONNELLAB',
+      url: `${siteUrl}/`,
+    },
+    {
+      '@type': 'ItemList',
+      name: 'Digital planners and calendars',
+      numberOfItems: planners.length,
+      itemListOrder: 'https://schema.org/ItemListOrderAscending',
+      itemListElement: planners.map((planner, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        item: {
+          '@type': 'Product',
+          name: planner.title,
+          description: planner.description,
+          image: previewUrl(planner.image),
+          url: planner.productUrl ?? pins.find((pin) => pin.slug === planner.slug)?.productUrl,
+          category: 'Digital planning files',
+          brand: { '@id': brandId },
+          manufacturer: { '@id': publisherId },
+        },
+      })),
+    },
+    {
+      '@type': 'ItemList',
+      name: 'Digital sticker packs',
+      numberOfItems: stickers.length,
+      itemListElement: stickers.map((sticker, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        item: {
+          '@type': 'CreativeWork',
+          name: sticker.title,
+          description: sticker.alt,
+          image: previewUrl(sticker.slug),
+          url: sticker.productUrl ?? `https://akinstun.gumroad.com/l/${sticker.slug}`,
+          creator: { '@id': publisherId },
+        },
+      })),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'ONNELLAB', item: `${siteUrl}/` },
+        { '@type': 'ListItem', position: 2, name: 'ONDO PAPER', item: homeUrl },
+      ],
+    },
+  ],
+};
 ---
 <!doctype html>
 <html lang="en">
@@ -155,15 +245,28 @@ const stickers = [
     <meta charset="UTF-8" />
     <meta name="p:domain_verify" content="92a3758bc73810d2cacbdbcd9ae0bd0c" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>ONDO PAPER | Digital planners, calendars & stickers</title>
-    <meta name="description" content="Shop ONDO PAPER's digital planners, calendars, and stickers. Try The Midweek Reset, a free two-page weekly planner with a filled example." />
+    <title>ONDO PAPER — Digital planners, calendars &amp; stickers for GoodNotes</title>
+    <meta name="description" content="Undated digital planners, 2027 calendars and sticker packs for GoodNotes on iPad. Start with The Midweek Reset, a free two-page weekly planner." />
+    <meta property="og:site_name" content="ONDO PAPER" />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="ONDO PAPER | Digital planners, calendars & stickers" />
-    <meta property="og:description" content="Try The Midweek Reset, a free two-page weekly planner with a filled example." />
+    <meta property="og:url" content={homeUrl} />
+    <meta property="og:title" content="ONDO PAPER — Digital planners, calendars &amp; stickers for GoodNotes" />
+    <meta property="og:description" content="Undated digital planners, 2027 calendars and sticker packs for GoodNotes on iPad. Start with The Midweek Reset, a free two-page weekly planner." />
     <meta property="og:image" content={`${homeUrl}previews/midweek-reset-filled.webp`} />
+    <meta property="og:image:type" content="image/webp" />
+    <meta property="og:image:width" content="720" />
+    <meta property="og:image:height" content="960" />
     <meta property="og:image:alt" content="The Midweek Reset weekly planner with a filled Thursday example." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ONDO PAPER — Digital planners, calendars &amp; stickers" />
+    <meta name="twitter:description" content="Undated digital planners, 2027 calendars and sticker packs for GoodNotes on iPad. Try The Midweek Reset, a free two-page weekly planner." />
+    <meta name="twitter:image" content={`${homeUrl}previews/midweek-reset-filled.webp`} />
+    <meta name="twitter:image:alt" content="The Midweek Reset weekly planner with a filled Thursday example." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href={homeUrl} />
     <link rel="alternate" type="application/rss+xml" href="/ondo-paper/pinterest.xml" title="ONDO PAPER RSS" />
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(shopSchema)}></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
