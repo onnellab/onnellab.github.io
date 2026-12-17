@@ -33,7 +33,7 @@ function drawCover(trim, cover) {
   const frontX = padX + trimW + spine;
   const top = padY;
   const bottom = padY + h;
-  const viewW = Math.ceil(w + padX * 2);
+  const viewW = Math.ceil(w + padX + 42);
   const viewH = Math.ceil(h + padY + 34);
 
   return `<svg viewBox="0 0 ${viewW} ${viewH}" role="img" aria-label="Cover plan: full cover ${fixed(cover.w, 2)} by ${fixed(cover.h, 2)} inches with a ${fixed(cover.spine, 3)} inch spine.">
@@ -46,8 +46,10 @@ function drawCover(trim, cover) {
   <line x1="${padX}" y1="${top - 14}" x2="${padX}" y2="${top - 6}" class="cv-dim"/>
   <line x1="${padX + w}" y1="${top - 14}" x2="${padX + w}" y2="${top - 6}" class="cv-dim"/>
   <text x="${padX + w / 2}" y="${top - 16}" class="cv-label" text-anchor="middle">${fixed(cover.w, 3)} in</text>
-  <line x1="${padX + w + 8}" y1="${top}" x2="${padX + w + 8}" y2="${bottom}" class="cv-dim"/>
-  <text x="${padX + w + 12}" y="${top + h / 2}" class="cv-label" text-anchor="middle" transform="rotate(90 ${padX + w + 12} ${top + h / 2})">${fixed(cover.h, 3)} in</text>
+  <line x1="${padX + w + 10}" y1="${top}" x2="${padX + w + 10}" y2="${bottom}" class="cv-dim"/>
+  <line x1="${padX + w + 6}" y1="${top}" x2="${padX + w + 14}" y2="${top}" class="cv-dim"/>
+  <line x1="${padX + w + 6}" y1="${bottom}" x2="${padX + w + 14}" y2="${bottom}" class="cv-dim"/>
+  <text x="${padX + w + 26}" y="${top + h / 2}" class="cv-label" text-anchor="middle" transform="rotate(90 ${padX + w + 26} ${top + h / 2})">${fixed(cover.h, 3)} in</text>
   <text x="${padX + trimW / 2}" y="${top + h / 2}" class="cv-panel-label" text-anchor="middle">BACK</text>
   <text x="${frontX + trimW / 2}" y="${top + h / 2}" class="cv-panel-label" text-anchor="middle">FRONT</text>
   <text x="${padX + w / 2}" y="${bottom + 18}" class="cv-spine-label" text-anchor="middle">spine ${fixed(cover.spine, 3)} in</text>
