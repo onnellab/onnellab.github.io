@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { test } from 'node:test';
@@ -32,16 +34,71 @@ test('historical translated image rendering and browser checks precede Pages upl
   assert.ok(workflow.indexOf('Verify localized blog diagrams') < workflow.indexOf('- name: Upload Pages artifact'));
 });
 
-test('font installation can fail over between independent HTTPS mirrors without weakening apt verification', () => {
-  const install = workflow.split('      - name: Install existing blog raster renderer and locale fonts\n')[1]?.split('\n      - name:')[0];
-  assert.ok(install, 'The renderer and locale fonts must still be installed');
-  const mirrors = [...install.matchAll(/https:\/\/([^/'\s]+)\/ubuntu\//g)].map(match => match[1]);
+const fontInstall = workflow.split('      - name: Install existing blog raster renderer and locale fonts\n')[1]?.split('\n      - name:')[0];
+
+test('font installation isolates independent HTTPS mirrors and keeps apt verification', () => {
+  assert.ok(fontInstall, 'The renderer and locale fonts must still be installed');
+  const mirrors = [...fontInstall.matchAll(/https:\/\/([^/'\s]+)\/ubuntu\//g)].map(match => match[1]);
   assert.ok(new Set(mirrors).size >= 2, 'One unavailable mirror must not block every package download');
   assert.ok(mirrors.every(host => !host.endsWith('ubuntu.com')), 'Both mirrors must be independent of the failing Canonical endpoint');
-  assert.match(install, /APT::Update::Error-Mode=any/, 'Missing package indexes must fail the step');
-  assert.doesNotMatch(install, /--allow-unauthenticated|trusted=yes|AllowInsecureRepositories|continue-on-error|\|\| true/);
+  assert.match(fontInstall, /APT::Update::Error-Mode=any/);
+  assert.match(fontInstall, /signed-by=\/usr\/share\/keyrings\/ubuntu-archive-keyring\.gpg/);
+  assert.match(fontInstall, /Dir::Etc::sourceparts=-/);
+  assert.doesNotMatch(fontInstall, /--allow-unauthenticated|trusted=yes|AllowInsecureRepositories|Check-Valid-Until=false|continue-on-error|\|\| true/);
 });
 
+test('font acquisition fails over before dpkg and fails closed if no archive works', () => {
+  const command = fontInstall.split('        run: |\n')[1].replace(/^ {10}/gm, '');
+  const fixture = fs.mkdtempSync(path.join(os.tmpdir(), 'pages-fonts-contract-'));
+  try {
+    function stub(name, text) {
+      fs.writeFileSync(path.join(fixture, name), '#!/usr/bin/env bash\nset -eu\n' + text, { mode: 0o700 });
+    }
+    stub('sudo', 'exec "$@"\n');
+    stub('rsvg-convert', 'printf "renderer\\n" >> "$TRACE"\n');
+    stub('apt-get', `
+      src= phase=update
+      for arg in "$@"; do
+        case "$arg" in
+          Dir::Etc::sourcelist=*) src="\${arg#*=}" ;;
+          --download-only) phase=download ;;
+          --no-download) phase=install ;;
+        esac
+      done
+      grep -q '^deb \\[signed-by=/usr/share/keyrings/ubuntu-archive-keyring.gpg\\] https://' "$src"
+      test "$(wc -l < "$src")" -eq 3
+      host=$(sed -n '1s@.*https://\\([^/]*\\)/.*@\\1@p' "$src")
+      printf '%s %s\\n' "$host" "$phase" >> "$TRACE"
+      case "$SCENARIO:$host:$phase" in
+        network-metadata:mirrors.edge.kernel.org:update|network-package:mirrors.edge.kernel.org:download|no-mirrors:*:update) exit 124 ;;
+        local-install:*:install) exit 7 ;;
+      esac
+    `);
+    function run(scenario) {
+      const trace = path.join(fixture, 'trace');
+      fs.writeFileSync(trace, '');
+      const execution = spawnSync('bash', ['-c', command], {
+        timeout: 5000,
+        encoding: 'utf8',
+        env: { ...process.env, PATH: fixture + path.delimiter + process.env.PATH, RUNNER_TEMP: fixture, TRACE: trace, SCENARIO: scenario },
+      });
+      assert.ifError(execution.error);
+      assert.equal(fs.readdirSync(fixture).filter(name => name.startsWith('blog-apt.')).length, 0);
+      return [execution.status, fs.readFileSync(trace, 'utf8').trim().split('\n')];
+    }
+    assert.deepEqual(run('network-metadata'), [0, [
+      'mirrors.edge.kernel.org update', 'mirrors.mit.edu update', 'mirrors.mit.edu download', 'mirrors.mit.edu install', 'renderer',
+    ]]);
+    assert.deepEqual(run('network-package'), [0, [
+      'mirrors.edge.kernel.org update', 'mirrors.edge.kernel.org download',
+      'mirrors.mit.edu update', 'mirrors.mit.edu download', 'mirrors.mit.edu install', 'renderer',
+    ]]);
+    assert.deepEqual(run('no-mirrors'), [1, ['mirrors.edge.kernel.org update', 'mirrors.mit.edu update']]);
+    assert.deepEqual(run('local-install'), [7, ['mirrors.edge.kernel.org update', 'mirrors.edge.kernel.org download', 'mirrors.edge.kernel.org install']]);
+  } finally {
+    fs.rmSync(fixture, { recursive: true, force: true });
+  }
+});
 
 test('reviewed artwork and visual regression gates run on the existing runner before Pages upload', () => {
   assert.match(workflow, /run: npm run test:artwork/);
