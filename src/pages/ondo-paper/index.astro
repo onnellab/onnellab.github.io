@@ -166,8 +166,7 @@ const stickers = [
   },
 ];
 
-// Structured data for the shop page. Product entries are built from the same arrays the
-// page renders, so the markup describes exactly what a visitor sees.
+// Catalog entries describe the digital works listed here; this is not a single-product offer page.
 const siteUrl = 'https://onnellab.com';
 const previewUrl = (file: string) => new URL(`${previewPath}/${file}.webp`, siteUrl).toString();
 const brandId = `${homeUrl}#brand`;
@@ -218,14 +217,13 @@ const shopSchema = {
         '@type': 'ListItem',
         position: index + 1,
         item: {
-          '@type': 'Product',
+          '@type': 'CreativeWork',
           name: planner.title,
           description: planner.description,
           image: previewUrl(planner.image),
           url: planner.productUrl ?? pins.find((pin) => pin.slug === planner.slug)?.productUrl,
-          category: 'Digital planning files',
-          brand: { '@id': brandId },
-          manufacturer: { '@id': publisherId },
+          genre: 'Digital planning files',
+          creator: { '@id': publisherId },
         },
       })),
     },
