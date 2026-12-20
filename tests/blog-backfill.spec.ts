@@ -6,8 +6,8 @@ async function jsonLd(page: Page) {
   return page.locator('script[type="application/ld+json"]').evaluateAll(scripts => scripts.map(script => JSON.parse(script.textContent ?? 'null')));
 }
 
-const approvedSvg = fs.readFileSync(path.join(process.cwd(), 'public/brand/mark-charcoal.svg'), 'utf8');
-const approvedMark = approvedSvg.match(/<path\b[^>]*\sd="([^"]+)"/)?.[1];
+const approvedSvg = fs.readFileSync(path.join(process.cwd(), 'public/brand/mark-transparent.svg'), 'utf8');
+const approvedMark = approvedSvg.match(/<path\b[^>]*\/>/g) ?? [];
 
 // Backfilled article routes retain their historical identity in every locale.
 for (const article of [
@@ -45,9 +45,9 @@ for (const article of [
       const workflowResponse = await page.request.get(`/blog-assets/${locale.hreflang}/${article.slug}/workflow-diagram.svg`);
       expect(workflowResponse.status()).toBe(200);
       const workflowSvg = await workflowResponse.text();
-      expect(approvedMark).toBeTruthy();
-      expect(workflowSvg).toContain('ONNELLAB approved monogram');
-      expect(workflowSvg).toContain(`d="${approvedMark}"`);
+      expect(approvedMark).toHaveLength(3);
+      expect(workflowSvg).toContain('ONNELLAB approved curved ring');
+      for (const path of approvedMark) expect(workflowSvg).toContain(path);
       const socialResponse = await page.request.get(`/blog-assets/${locale.hreflang}/${article.slug}/social-card.png`);
       expect(socialResponse.status()).toBe(200);
       const socialBytes = await socialResponse.body();

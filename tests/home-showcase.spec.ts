@@ -64,13 +64,13 @@ test('compact home keeps product discovery, trust, and all nine localized routes
   }
 });
 
-test('the logo is cropped from the existing favicon without replacing it', async ({ page, request }) => {
+test('the header and favicon use the approved curved ring', async ({ page, request }) => {
   const symbol = await request.get('/brand/onnellab-symbol.svg');
   const favicon = await request.get('/favicon.svg');
   expect(symbol.ok()).toBe(true);
   expect(favicon.ok()).toBe(true);
-  expect(await symbol.text()).toContain('viewBox="196 273 900 673"');
-  expect(await favicon.text()).toContain('viewBox="0 0 1254 1254"');
+  expect(await symbol.text()).toContain('viewBox="0 0 160 160"');
+  expect(await favicon.text()).toContain('viewBox="0 0 160 160"');
 
   await page.goto('/');
   const logo = page.locator('.brand-symbol');

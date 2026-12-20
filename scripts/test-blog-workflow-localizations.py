@@ -15,7 +15,7 @@ class LocalizationBoundaryTests(unittest.TestCase):
         self.temp = tempfile.TemporaryDirectory()
         self.root = Path(self.temp.name)
         self.manifest = json.loads((renderer.ROOT / renderer.MANIFEST).read_text())
-        paths = [renderer.MANIFEST, "public/brand/mark-charcoal.svg"]
+        paths = [renderer.MANIFEST, "public/brand/mark-transparent.svg"]
         for item in self.manifest["items"]:
             paths.extend(item[key] for key in ("article","workflow_svg","social_svg"))
         for name in paths:
@@ -52,7 +52,7 @@ class LocalizationBoundaryTests(unittest.TestCase):
             renderer.validate(self.root)
 
     def test_unexpected_path_rejected(self):
-        self.manifest["items"][0]["social_png"] = "public/brand/mark-charcoal.svg"
+        self.manifest["items"][0]["social_png"] = "public/brand/mark-transparent.svg"
         self.save()
         with self.assertRaisesRegex(ValueError, "Unexpected"):
             renderer.validate(self.root)

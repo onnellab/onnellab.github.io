@@ -59,7 +59,10 @@ def validate(root=ROOT):
     expected = {(locale, slug) for locale in LOCALES for slug in SLUGS}
     if len(items) != 63 or len(set(identities)) != 63 or set(identities) != expected:
         raise ValueError("Exactly 63 unique historical translation identities required")
-    approved_mark = re.search(r'<path\b[^>]*\sd="([^"]+)"', (root / "public/brand/mark-charcoal.svg").read_text()).group(1)
+    master = ET.fromstring(safe_path(root, "public/brand/mark-transparent.svg").read_text())
+    approved_mark = [el.attrib for el in master.iter(SVG_NS + "path")]
+    if master.attrib.get("viewBox") != "0 0 160 160" or len(approved_mark) != 3:
+        raise ValueError("Invalid approved curved-ring master")
     for item in items:
         locale, slug = item["locale"], item["slug"]
         base = f"public/blog-assets/{locale}/{slug}"
@@ -97,8 +100,10 @@ def validate(root=ROOT):
                 raise ValueError("SVG title mismatch")
             if svg.findtext(SVG_NS + "desc") != " → ".join(item["steps"]):
                 raise ValueError("SVG description mismatch")
-            if not any(el.tag == SVG_NS + "path" and el.attrib.get("d") == approved_mark for el in svg.iter()):
-                raise ValueError("Approved brand mark missing")
+            if not any(el.attrib.get("viewBox") == "0 0 160 160" and
+                       [child.attrib for child in el if child.tag == SVG_NS + "path"] == approved_mark
+                       for el in svg.iter(SVG_NS + "svg")):
+                raise ValueError("Approved curved-ring brand mark missing")
             allowed = {SVG_NS + tag for tag in ("svg","title","desc","rect","text","tspan","g","path")}
             for el in svg.iter():
                 if el.tag not in allowed:

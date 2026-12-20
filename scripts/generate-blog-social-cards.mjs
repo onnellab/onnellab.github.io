@@ -108,7 +108,8 @@ if (checkOnly) {
   process.exit(0);
 }
 
-const browser = await chromium.launch();
+const browser = await chromium.launch(process.env.ONNELLAB_CHROMIUM_EXECUTABLE
+  ? { executablePath: process.env.ONNELLAB_CHROMIUM_EXECUTABLE } : {});
 try {
   const page = await browser.newPage({ viewport: { width: expectedWidth, height: expectedHeight }, deviceScaleFactor: 1 });
   for (const { locale, slug, svgPath } of diagrams) {

@@ -161,7 +161,7 @@ test.describe('nine-language site core regression', () => {
       );
       await expect.soft(page.locator('link[rel="icon"][type="image/svg+xml"]')).toHaveAttribute(
         'href',
-        'https://onnellab.com/favicon.svg?v=20261008-open-monogram-v1'
+        'https://onnellab.com/favicon.svg?v=20261221-curved-ring-v1'
       );
     }
   });
@@ -175,7 +175,7 @@ test.describe('nine-language site core regression', () => {
     // Keep the approved SVG/PNG assets unchanged and verify their shared contract.
     const svg = fs.readFileSync(path.join(process.cwd(), 'public/social-card.svg'), 'utf8');
     expect(svg).toMatch(/<svg\b[^>]*\bwidth="1200"[^>]*\bheight="630"[^>]*\bviewBox="0 0 1200 630"/);
-    expect(svg).toContain('ONNELLAB approved monogram');
+    expect(svg).toContain('ONNELLAB approved curved ring');
     const png = await response.body();
     expect(png).toEqual(fs.readFileSync(path.join(process.cwd(), 'public/social-card.png')));
     expect(png.subarray(0, 8)).toEqual(Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]));

@@ -38,7 +38,7 @@ const {
 const canonicalUrl = new URL(canonicalPath, Astro.site);
 const imageUrl = socialImage || image ? new URL(socialImage || image || '', Astro.site) : undefined;
 const twitterCard = imageUrl ? 'summary_large_image' : 'summary';
-const faviconVersion = '20261008-open-monogram-v1';
+const faviconVersion = '20261221-curved-ring-v1';
 const customFaviconPath = favicon || image;
 const customFaviconUrl = customFaviconPath ? new URL(customFaviconPath, Astro.site) : undefined;
 const jsonLdItems = Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : [];
