@@ -27,20 +27,23 @@ test('Pages deploy always binds live ops verification to the deployed commit', (
 
 test('historical translated image rendering and browser checks precede Pages upload', () => {
   assert.match(workflow, /python3 scripts\/test-blog-workflow-localizations\.py/);
-  assert.match(workflow, /librsvg2-bin fonts-noto-core fonts-noto-cjk/);
+  assert.match(fontInstall, /librsvg2-bin fonts-noto-core fonts-noto-cjk/);
   assert.match(workflow, /python3 scripts\/render-blog-workflow-localizations\.py/);
   assert.match(workflow, /tests\/blog-workflow-localizations\.spec\.ts/);
   assert.ok(workflow.indexOf('Render the 63 audited') < workflow.indexOf('- name: Build'));
   assert.ok(workflow.indexOf('Verify localized blog diagrams') < workflow.indexOf('- name: Upload Pages artifact'));
 });
 
-const fontInstall = workflow.split('      - name: Install existing blog raster renderer and locale fonts\n')[1]?.split('\n      - name:')[0];
+const fontInstall = fs.readFileSync(path.join(root, 'scripts/install-blog-renderer.sh'), 'utf8');
+const localizationWorkflow = fs.readFileSync(path.join(root, '.github/workflows/i18n-smoke.yml'), 'utf8');
 
 test('font installation isolates independent HTTPS mirrors and keeps apt verification', () => {
   assert.ok(fontInstall, 'The renderer and locale fonts must still be installed');
-  const mirrors = [...fontInstall.matchAll(/https:\/\/([^/'\s]+)\/ubuntu\//g)].map(match => match[1]);
-  assert.ok(new Set(mirrors).size >= 2, 'One unavailable mirror must not block every package download');
-  assert.ok(mirrors.every(host => !host.endsWith('ubuntu.com')), 'Both mirrors must be independent of the failing Canonical endpoint');
+  assert.match(workflow, /run: bash scripts\/install-blog-renderer.sh/);
+  assert.match(localizationWorkflow, /run: bash scripts\/install-blog-renderer.sh/);
+  const mirrors = [...fontInstall.matchAll(/https:\/\/([^/'\s]+)(?:\/pub)?\/ubuntu\//g)].map(match => match[1]);
+  assert.ok(new Set(mirrors).size >= 4, 'One unavailable mirror must not block every package download');
+  assert.ok(mirrors.every(host => !host.endsWith('ubuntu.com')), 'All mirrors must be independent of the failing Canonical endpoint');
   assert.match(fontInstall, /APT::Update::Error-Mode=any/);
   assert.match(fontInstall, /signed-by=\/usr\/share\/keyrings\/ubuntu-archive-keyring\.gpg/);
   assert.match(fontInstall, /Dir::Etc::sourceparts=-/);
@@ -48,7 +51,7 @@ test('font installation isolates independent HTTPS mirrors and keeps apt verific
 });
 
 test('font acquisition fails over before dpkg and fails closed if no archive works', () => {
-  const command = fontInstall.split('        run: |\n')[1].replace(/^ {10}/gm, '');
+  const command = fontInstall;
   const fixture = fs.mkdtempSync(path.join(os.tmpdir(), 'pages-fonts-contract-'));
   try {
     function stub(name, text) {
@@ -70,7 +73,7 @@ test('font acquisition fails over before dpkg and fails closed if no archive wor
       host=$(sed -n '1s@.*https://\\([^/]*\\)/.*@\\1@p' "$src")
       printf '%s %s\\n' "$host" "$phase" >> "$TRACE"
       case "$SCENARIO:$host:$phase" in
-        network-metadata:mirrors.edge.kernel.org:update|network-package:mirrors.edge.kernel.org:download|no-mirrors:*:update) exit 124 ;;
+        network-metadata:mirrors.edge.kernel.org:update|network-package:mirrors.edge.kernel.org:download|two-unavailable:mirrors.edge.kernel.org:update|two-unavailable:mirrors.mit.edu:update|no-mirrors:*:update) exit 124 ;;
         local-install:*:install) exit 7 ;;
       esac
     `);
@@ -93,7 +96,8 @@ test('font acquisition fails over before dpkg and fails closed if no archive wor
       'mirrors.edge.kernel.org update', 'mirrors.edge.kernel.org download',
       'mirrors.mit.edu update', 'mirrors.mit.edu download', 'mirrors.mit.edu install', 'renderer',
     ]]);
-    assert.deepEqual(run('no-mirrors'), [1, ['mirrors.edge.kernel.org update', 'mirrors.mit.edu update']]);
+    assert.deepEqual(run('two-unavailable'), [0, ['mirrors.edge.kernel.org update', 'mirrors.mit.edu update', 'mirrors.ocf.berkeley.edu update', 'mirrors.ocf.berkeley.edu download', 'mirrors.ocf.berkeley.edu install', 'renderer']]);
+    assert.deepEqual(run('no-mirrors'), [1, ['mirrors.edge.kernel.org update', 'mirrors.mit.edu update', 'mirrors.ocf.berkeley.edu update', 'mirror.math.princeton.edu update']]);
     assert.deepEqual(run('local-install'), [7, ['mirrors.edge.kernel.org update', 'mirrors.edge.kernel.org download', 'mirrors.edge.kernel.org install']]);
   } finally {
     fs.rmSync(fixture, { recursive: true, force: true });
@@ -120,8 +124,8 @@ test('locked Vite remains pinned to a reviewed version', () => {
   const version = /^8\.(\d+)\.(\d+)$/.exec(pinned);
   assert.ok(version, 'Vite 8 version must be reviewed before changing the security pin');
   const minor = Number(version[1]), patch = Number(version[2]);
-  assert.ok(minor > 3 || (minor === 3 && patch >= 3) ||
-            (minor === 2 && patch >= 4) || (minor === 1 && patch >= 6),
+  assert.ok(minor > 3 || (minor === 3 && patch >= 7) ||
+            (minor === 2 && patch >= 5) || (minor === 1 && patch >= 7),
             'known vulnerable Vite 8 patch levels are forbidden');
   assert.equal(installed.resolved, `https://registry.npmjs.org/vite/-/vite-${pinned}.tgz`);
   assert.match(installed.integrity, /^sha512-[A-Za-z0-9+/]+={0,2}$/);
