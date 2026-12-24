@@ -4,7 +4,7 @@
   "description": "Estas condiciones complementan las condiciones comunes de ONNELLAB. Consulte también la política de privacidad.",
   "intro": "Estas condiciones complementan las condiciones comunes de ONNELLAB. Consulte también la política de privacidad.",
   "updatedLabel": "Última actualización",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-25",
   "heading": "Aplicación de las condiciones",
   "opening": "Estas condiciones complementan las condiciones comunes de ONNELLAB. Consulte también la política de privacidad.",
   "sections": [
@@ -22,7 +22,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Solo las muestras locales de voz son gratuitas; no hay llamadas gratuitas ni prueba. Los planes mensuales incluyen 60 o 120 minutos y un paquete de compra única de 30 minutos. Precios de referencia en Corea: ₩9.900, ₩14.900 y ₩5.900 respectivamente. Moneda, precio, producto y período reales se muestran antes de comprar; los productos disponibles son los mostrados al comprar."
+          "value": "Solo las muestras locales de voz son gratuitas; no hay llamadas gratuitas ni prueba. Los planes mensuales son Básico, con 60 minutos, y Superior, con 120 minutos; además hay un paquete de compra única de 30 minutos. Los precios varían según el país; se aplican la moneda y el importe que la tienda muestra antes del pago. Precios de referencia, en el mismo orden: ₩10.900, ₩15.900 y ₩6.900 en Corea; US$9,99, US$14,99 y US$5,99 en Estados Unidos. El producto y el período reales también se muestran antes de comprar; los productos disponibles son los mostrados al comprar."
         }
       ]
     },
@@ -40,7 +40,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Los minutos mensuales se usan antes que los créditos comprados y vencen al terminar el período verificado, sin acumulación. Los créditos comprados no caducan y siguen utilizables tras terminar la suscripción. No se limita el número de llamadas dentro del tiempo restante, pero el tiempo total sí es limitado. No hay recarga automática."
+          "value": "Los minutos mensuales se usan antes que los créditos comprados y vencen al terminar el período verificado; el tiempo restante no se acumula al renovar. El cambio de Básico a Superior sigue la regla de «Restauración y cambios de plan». Los créditos comprados no caducan y siguen utilizables tras terminar la suscripción. No se limita el número de llamadas dentro del tiempo restante, pero el tiempo total sí es limitado. No hay recarga automática."
         }
       ]
     },
@@ -58,7 +58,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "La restauración verifica derechos de la tienda y el registro contable correspondiente, no conversaciones, ajustes ni progreso. Cambios, prorrateo y transición del tiempo incluido restante se explicarán por separado antes de ofrecer esas opciones."
+          "value": "La restauración verifica derechos de la tienda y el registro contable correspondiente, no conversaciones, ajustes ni progreso. Si pasa de Básico a Superior, el tiempo incluido restante se suma a los nuevos 120 minutos. El tiempo sumado también vence al terminar el nuevo período de suscripción. Las reglas de otros cambios de plan y del prorrateo se explicarán por separado antes de ofrecer esas opciones."
         }
       ]
     },

@@ -4,7 +4,7 @@
   "description": "Cielrin 是不需應用程式帳號的 AI 語音練習工具。本政策說明本機資料、外部 AI 處理及付款所需資訊。",
   "intro": "Cielrin 是不需應用程式帳號的 AI 語音練習工具。本政策說明本機資料、外部 AI 處理及付款所需資訊。",
   "updatedLabel": "最後更新",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-25",
   "heading": "隱私說明",
   "opening": "Cielrin 是不需應用程式帳號的 AI 語音練習工具。本政策說明本機資料、外部 AI 處理及付款所需資訊。",
   "sections": [
@@ -23,6 +23,10 @@
         {
           "kind": "paragraph",
           "value": "語音活動偵測於裝置端執行，靜音片段不會傳送。說話語音片段、辨識文字、AI 回覆及對話脈絡僅於目前通話期間在記憶體中使用。Cielrin 不會永久儲存錄音、發言原文、通話紀錄或 Residue，通話結束或發生錯誤時即釋放參照。"
+        },
+        {
+          "kind": "paragraph",
+          "value": "首次通話前，應用程式會從 Hugging Face 下載用於語音活動偵測的公開檔案。下載時，Hugging Face 的伺服器可能會看到 IP 位址等連線資訊。不會傳送語音或使用者識別碼。"
         }
       ]
     },

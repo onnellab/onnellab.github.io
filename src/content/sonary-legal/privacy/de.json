@@ -4,7 +4,7 @@
   "description": "Cielrin ist eine KI-App für Sprachübungen ohne App-Konto. Diese Erklärung beschreibt lokale Daten, externe KI-Verarbeitung und notwendige Zahlungsinformationen.",
   "intro": "Cielrin ist eine KI-App für Sprachübungen ohne App-Konto. Diese Erklärung beschreibt lokale Daten, externe KI-Verarbeitung und notwendige Zahlungsinformationen.",
   "updatedLabel": "Zuletzt aktualisiert",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-25",
   "heading": "Zu dieser Erklärung",
   "opening": "Cielrin ist eine KI-App für Sprachübungen ohne App-Konto. Diese Erklärung beschreibt lokale Daten, externe KI-Verarbeitung und notwendige Zahlungsinformationen.",
   "sections": [
@@ -23,6 +23,10 @@
         {
           "kind": "paragraph",
           "value": "Die Stille-Erkennung läuft lokal auf dem Gerät, sodass Pausen nicht übertragen werden. Gesprochene Audioabschnitte, erkannter Text, KI-Antworten und Kontext werden nur im Arbeitsspeicher des aktuellen Gesprächs verwendet. Cielrin speichert keine Aufnahmen, Transkripte, Gesprächsverläufe oder Residue dauerhaft; Referenzen werden beim Ende oder bei Fehlern freigegeben."
+        },
+        {
+          "kind": "paragraph",
+          "value": "Vor dem ersten Gespräch lädt die App die öffentliche Datei, die für die Stille-Erkennung verwendet wird, von Hugging Face herunter. Dabei können Verbindungsdaten wie die IP-Adresse für die Server von Hugging Face sichtbar sein. Audio oder eine Nutzerkennung werden nicht gesendet."
         }
       ]
     },

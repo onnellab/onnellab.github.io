@@ -11,7 +11,7 @@ export function sonaryTermsRouteFor(locale: AllSiteLocale): string {
 export function getSonaryLegalDocument(kind: SonaryLegalKind, locale: AllSiteLocale): PolicyDocument {
   const source = path.resolve(process.cwd(), 'src/content/sonary-legal', kind, locale + '.json');
   const document = JSON.parse(fs.readFileSync(source, 'utf8')) as PolicyDocument;
-  if (document.appName !== 'Cielrin' || document.sections.length !== 8 || document.updatedAt !== '2026-12-04') {
+  if (document.appName !== 'Cielrin' || document.sections.length !== 8 || document.updatedAt !== '2026-12-25') {
     throw new Error('Invalid Cielrin legal document');
   }
   return document;

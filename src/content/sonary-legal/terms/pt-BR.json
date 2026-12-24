@@ -4,7 +4,7 @@
   "description": "Estes termos complementam os termos comuns da ONNELLAB. Leia também a política de privacidade.",
   "intro": "Estes termos complementam os termos comuns da ONNELLAB. Leia também a política de privacidade.",
   "updatedLabel": "Última atualização",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-25",
   "heading": "Aplicação dos termos",
   "opening": "Estes termos complementam os termos comuns da ONNELLAB. Leia também a política de privacidade.",
   "sections": [
@@ -22,7 +22,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Somente prévias locais de voz são gratuitas; não há chamadas gratuitas ou período de teste. Os planos mensais incluem 60 ou 120 minutos, com pacote avulso de 30 minutos. Preços de referência na Coreia: ₩9.900, ₩14.900 e ₩5.900, respectivamente. Moeda, preço, produto e período reais serão exibidos antes da compra; os produtos disponíveis são os exibidos na compra."
+          "value": "Somente prévias locais de voz são gratuitas; não há chamadas gratuitas ou período de teste. Os planos mensais são o Básico, com 60 minutos, e o Superior, com 120 minutos, além de um pacote avulso de 30 minutos. Os preços variam conforme o país; valem a moeda e o valor exibidos pela loja antes do pagamento. Preços de referência, na mesma ordem: ₩10.900, ₩15.900 e ₩6.900 na Coreia; US$ 9,99, US$ 14,99 e US$ 5,99 nos Estados Unidos. O produto e o período reais também serão exibidos antes da compra; os produtos disponíveis são os exibidos na compra."
         }
       ]
     },
@@ -40,7 +40,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Minutos mensais são usados antes dos créditos comprados e vencem ao fim do período verificado, sem acumular. Créditos comprados não vencem e continuam utilizáveis após o fim da assinatura. Não há limite de chamadas dentro do tempo restante, mas os minutos totais são limitados. Não há recarga automática."
+          "value": "Minutos mensais são usados antes dos créditos comprados e vencem ao fim do período verificado; o tempo restante não se acumula na renovação. A mudança do Básico para o Superior segue a regra de “Restauração e troca de plano”. Créditos comprados não vencem e continuam utilizáveis após o fim da assinatura. Não há limite de chamadas dentro do tempo restante, mas os minutos totais são limitados. Não há recarga automática."
         }
       ]
     },
@@ -58,7 +58,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "A restauração verifica direitos da loja e o registro contábil correspondente; não restaura conversas, configurações ou progresso. Trocas, cobrança proporcional e transição de minutos restantes serão informadas separadamente antes de serem oferecidas."
+          "value": "A restauração verifica direitos da loja e o registro contábil correspondente; não restaura conversas, configurações ou progresso. Ao mudar do Básico para o Superior, o tempo incluído restante é somado aos novos 120 minutos. O tempo somado também vence ao fim do novo período da assinatura. As regras de outras trocas de plano e de cobrança proporcional serão informadas separadamente antes de essas opções serem oferecidas."
         }
       ]
     },

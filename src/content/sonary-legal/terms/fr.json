@@ -4,7 +4,7 @@
   "description": "Ces conditions complètent les conditions communes ONNELLAB pour Cielrin. Consultez aussi la politique de confidentialité.",
   "intro": "Ces conditions complètent les conditions communes ONNELLAB pour Cielrin. Consultez aussi la politique de confidentialité.",
   "updatedLabel": "Dernière mise à jour",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-25",
   "heading": "Application des conditions",
   "opening": "Ces conditions complètent les conditions communes ONNELLAB pour Cielrin. Consultez aussi la politique de confidentialité.",
   "sections": [
@@ -22,7 +22,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Seuls les aperçus vocaux locaux sont gratuits ; il n’y a ni appels gratuits ni essai. Les forfaits mensuels comprennent 60 ou 120 minutes, avec un achat ponctuel de 30 minutes de crédits. Prix indicatifs en Corée : ₩9 900, ₩14 900 et ₩5 900 respectivement. Devise, prix, produit et période réels sont affichés avant achat ; les produits disponibles sont ceux affichés lors de l’achat."
+          "value": "Seuls les aperçus vocaux locaux sont gratuits ; il n’y a ni appels gratuits ni essai. Les forfaits mensuels sont Essentiel, avec 60 minutes, et Supérieur, avec 120 minutes ; un achat ponctuel de 30 minutes de crédits est aussi proposé. Les prix varient selon le pays ; la devise et le montant affichés par le magasin avant le paiement s’appliquent. Prix indicatifs, dans le même ordre : ₩10 900, ₩15 900 et ₩6 900 en Corée ; 9,99 $, 14,99 $ et 5,99 $ aux États-Unis. Le produit et la période réels sont aussi affichés avant achat ; les produits disponibles sont ceux affichés lors de l’achat."
         }
       ]
     },
@@ -40,7 +40,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Le temps mensuel inclus est utilisé avant les crédits achetés et expire à la fin de la période vérifiée, sans report. Les crédits achetés n’expirent pas et restent utilisables après l’abonnement. Le nombre d’appels n’est pas limité dans le temps restant, mais la durée totale est limitée. Aucun rechargement automatique."
+          "value": "Le temps mensuel inclus est utilisé avant les crédits achetés et expire à la fin de la période vérifiée ; le temps restant n’est pas reporté lors du renouvellement. Le passage d’Essentiel à Supérieur suit la règle indiquée sous « Restauration et changement d’offre ». Les crédits achetés n’expirent pas et restent utilisables après l’abonnement. Le nombre d’appels n’est pas limité dans le temps restant, mais la durée totale est limitée. Aucun rechargement automatique."
         }
       ]
     },
@@ -58,7 +58,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "La restauration vérifie les droits du magasin et le registre comptable associé, pas les conversations, réglages ou progrès. Changement d’offre, prorata et transfert du temps inclus restant seront expliqués séparément avant de proposer ces options."
+          "value": "La restauration vérifie les droits du magasin et le registre comptable associé, pas les conversations, réglages ou progrès. Si vous passez d’Essentiel à Supérieur, votre temps inclus restant s’ajoute aux 120 nouvelles minutes. Ce temps ajouté expire aussi à la fin de la nouvelle période d’abonnement. Les règles des autres changements d’offre et du prorata seront expliquées séparément avant de proposer ces options."
         }
       ]
     },

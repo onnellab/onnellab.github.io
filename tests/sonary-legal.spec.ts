@@ -18,7 +18,7 @@ for (const [locale, segment] of locales) {
       await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', `https://onnellab.com${route}`);
       await expect(page.locator('link[rel="alternate"][hreflang]')).toHaveCount(10);
       await expect(main.locator('section h3')).toHaveCount(8);
-      await expect(main.locator('header time')).toHaveAttribute('datetime', '2026-12-04');
+      await expect(main.locator('header time')).toHaveAttribute('datetime', '2026-12-25');
       await expect(page.locator(`a[href="/${kind === 'privacy' ? 'terms' : 'privacy'}/sonary/${segment}"]`)).toBeVisible();
       await expect(page.locator('.external-policy-links').locator(`a[href="/terms/${segment}"]`)).toBeVisible();
       const text = await main.innerText();

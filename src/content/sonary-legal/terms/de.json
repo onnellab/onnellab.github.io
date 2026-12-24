@@ -4,7 +4,7 @@
   "description": "Diese Bedingungen ergänzen die gemeinsamen ONNELLAB-Bedingungen. Bitte lesen Sie auch die Datenschutzerklärung.",
   "intro": "Diese Bedingungen ergänzen die gemeinsamen ONNELLAB-Bedingungen. Bitte lesen Sie auch die Datenschutzerklärung.",
   "updatedLabel": "Zuletzt aktualisiert",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-25",
   "heading": "Geltung dieser Bedingungen",
   "opening": "Diese Bedingungen ergänzen die gemeinsamen ONNELLAB-Bedingungen. Bitte lesen Sie auch die Datenschutzerklärung.",
   "sections": [
@@ -22,7 +22,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Nur lokale Stimmproben sind kostenlos; es gibt keine kostenlosen Gespräche oder Testphase. Die monatlichen Tarife enthalten 60 oder 120 Minuten und ein einzeln kaufbares Paket mit 30 Minuten. Koreanische Richtpreise sind ₩9.900, ₩14.900 bzw. ₩5.900. Tatsächliche Währung, Preis, Produkt und Zeitraum erscheinen vor dem Kauf; maßgeblich sind die beim Kauf angezeigten Produkte."
+          "value": "Nur lokale Stimmproben sind kostenlos; es gibt keine kostenlosen Gespräche oder Testphase. Die monatlichen Tarife sind „Basis“ mit 60 Minuten und „Erweitert“ mit 120 Minuten; zusätzlich gibt es ein einzeln kaufbares Paket mit 30 Minuten. Die Preise unterscheiden sich je nach Land; es gelten Währung und Betrag, die der Store vor der Zahlung anzeigt. Richtpreise in derselben Reihenfolge: ₩10.900, ₩15.900 und ₩6.900 in Korea sowie 9,99 $, 14,99 $ und 5,99 $ in den USA. Auch das tatsächliche Produkt und der Zeitraum erscheinen vor dem Kauf; maßgeblich sind die beim Kauf angezeigten Produkte."
         }
       ]
     },
@@ -40,7 +40,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Monatliche Inklusivzeit wird zuerst genutzt und verfällt am Ende des geprüften Abrechnungszeitraums ohne Übertrag. Gekaufte Credits verfallen nicht und bleiben nach dem Abo nutzbar. Innerhalb der verbleibenden Zeit ist die Gesprächszahl unbegrenzt, die Gesamtzeit jedoch begrenzt. Es gibt keine automatische Aufladung."
+          "value": "Monatliche Inklusivzeit wird zuerst genutzt und verfällt am Ende des geprüften Abrechnungszeitraums; bei der Verlängerung wird verbleibende Zeit nicht übertragen. Für den Wechsel von „Basis“ zu „Erweitert“ gilt die Regel unter „Wiederherstellung und Tarifwechsel“. Gekaufte Credits verfallen nicht und bleiben nach dem Abo nutzbar. Innerhalb der verbleibenden Zeit ist die Gesprächszahl unbegrenzt, die Gesamtzeit jedoch begrenzt. Es gibt keine automatische Aufladung."
         }
       ]
     },
@@ -58,7 +58,7 @@
       "blocks": [
         {
           "kind": "paragraph",
-          "value": "Wiederherstellung prüft Store-Rechte und zugehörige Abrechnungsdaten, nicht Gespräche, Einstellungen oder Fortschritt. Tarifwechsel, anteilige Abrechnung und Übergang verbleibender Inklusivzeit werden vor Bereitstellung dieser Optionen gesondert erläutert."
+          "value": "Wiederherstellung prüft Store-Rechte und zugehörige Abrechnungsdaten, nicht Gespräche, Einstellungen oder Fortschritt. Beim Wechsel von „Basis“ zu „Erweitert“ wird die verbleibende Inklusivzeit zu den neuen 120 Minuten addiert. Auch diese Zeit verfällt am Ende des neuen Abozeitraums. Die Regeln für andere Tarifwechsel und die anteilige Abrechnung werden vor Bereitstellung dieser Optionen gesondert erläutert."
         }
       ]
     },

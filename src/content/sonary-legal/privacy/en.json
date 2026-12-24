@@ -4,7 +4,7 @@
   "description": "Cielrin is an AI voice practice app without an app account. This policy explains local data, external AI processing and the information needed for payments.",
   "intro": "Cielrin is an AI voice practice app without an app account. This policy explains local data, external AI processing and the information needed for payments.",
   "updatedLabel": "Last updated",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-25",
   "heading": "About this policy",
   "opening": "Cielrin is an AI voice practice app without an app account. This policy explains local data, external AI processing and the information needed for payments.",
   "sections": [
@@ -23,6 +23,10 @@
         {
           "kind": "paragraph",
           "value": "Voice activity detection runs on the device so silence is not sent. Spoken audio segments, recognized text, AI replies and conversation context are used only for the current call in memory. Cielrin does not permanently save recordings, transcripts, call history or Residue; references are released when a call ends or fails."
+        },
+        {
+          "kind": "paragraph",
+          "value": "Before your first call, the app downloads the public file used for this voice detection from Hugging Face. During the download, connection information such as your IP address may be visible to Hugging Face’s servers. No audio or user identifier is sent."
         }
       ]
     },

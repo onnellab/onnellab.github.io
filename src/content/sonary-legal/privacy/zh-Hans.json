@@ -4,7 +4,7 @@
   "description": "Cielrin 是无需应用账号的 AI 语音练习应用。本政策说明本地数据、外部 AI 处理及支付所需信息。",
   "intro": "Cielrin 是无需应用账号的 AI 语音练习应用。本政策说明本地数据、外部 AI 处理及支付所需信息。",
   "updatedLabel": "最后更新",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-25",
   "heading": "隐私说明",
   "opening": "Cielrin 是无需应用账号的 AI 语音练习应用。本政策说明本地数据、外部 AI 处理及支付所需信息。",
   "sections": [
@@ -23,6 +23,10 @@
         {
           "kind": "paragraph",
           "value": "语音活动检测在设备端运行，静音片段不会被发送。说话语音片段、识别文本、AI 回复及上下文仅在当前通话的内存中使用。Cielrin 不永久保存录音、发言原文、通话历史或 Residue，通话结束或出错时即释放引用。"
+        },
+        {
+          "kind": "paragraph",
+          "value": "首次通话前，应用会从 Hugging Face 下载用于语音活动检测的公开文件。下载时，Hugging Face 的服务器可能会看到 IP 地址等连接信息。不会发送语音或用户识别号。"
         }
       ]
     },

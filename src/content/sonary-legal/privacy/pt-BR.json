@@ -4,7 +4,7 @@
   "description": "Cielrin é um app de prática de voz com IA, sem conta no app. Esta política explica dados locais, processamento externo por IA e informações necessárias para pagamentos.",
   "intro": "Cielrin é um app de prática de voz com IA, sem conta no app. Esta política explica dados locais, processamento externo por IA e informações necessárias para pagamentos.",
   "updatedLabel": "Última atualização",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-25",
   "heading": "Sobre a política",
   "opening": "Cielrin é um app de prática de voz com IA, sem conta no app. Esta política explica dados locais, processamento externo por IA e informações necessárias para pagamentos.",
   "sections": [
@@ -23,6 +23,10 @@
         {
           "kind": "paragraph",
           "value": "A detecção de atividade de voz roda no dispositivo para que o silêncio não seja enviado. Trechos de áudio falados, texto reconhecido, respostas de IA e contexto são usados apenas na memória da chamada atual. O Cielrin não salva permanentemente gravações, transcrições, histórico de chamadas ou Residue; as referências são liberadas ao encerrar ou ocorrer um erro."
+        },
+        {
+          "kind": "paragraph",
+          "value": "Antes da primeira chamada, o app baixa da Hugging Face o arquivo público usado nessa detecção de voz. Durante o download, informações de conexão, como o endereço IP, podem ficar visíveis para os servidores da Hugging Face. Nenhum áudio ou identificador de usuário é enviado."
         }
       ]
     },
