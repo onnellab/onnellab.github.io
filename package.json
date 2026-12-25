@@ -19,7 +19,7 @@
     "test:image-boundary": "node --test --test-concurrency=1 scripts/image-boundary-contract.mjs scripts/image-boundary-build-contract.mjs"
   },
   "dependencies": {
-    "astro": "7.3.3",
+    "astro": "7.4.14",
     "http-cache-semantics": "file:vendor/disabled-http-cache"
   },
   "devDependencies": {
@@ -28,7 +28,7 @@
   },
   "overrides": {
     "http-cache-semantics": "$http-cache-semantics",
-    "vite": "8.1.7",
+    "vite": "8.4.2",
     "svgo": {
       "css-select": "7.0.0",
       "css-what": "8.1.0",

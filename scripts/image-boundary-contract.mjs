@@ -59,14 +59,18 @@ test('configuration boundary rejects SSR, adapters, service changes and restored
   assert.throws(() => check({ config: { ...config, output: 'server' } }), /static/);
   assert.throws(() => check({ config: { ...config, adapter: { name: 'test' } } }), /static/);
   assert.throws(() => check({ config: { ...config, image: { service: { entrypoint: 'astro/assets/services/sharp' } } } }), /boundary/);
+  // Astro 7.4 can configure separate build and runtime services.
+  assert.throws(() => check({ config: { ...config, image: { service: {
+    build: { entrypoint: 'astro/assets/services/sharp' }, runtime: { entrypoint: staticImageServiceEntrypoint },
+  } } } }), /boundary/);
   assert.throws(() => check({ config: { ...config, experimental: { incrementalBuild: true } } }), /Incremental/);
 });
 
 test('lockfile removes upstream cache code and scopes the independent sentinel to the reviewed consumer', () => {
   const manifest = readJSON('package.json');
   const lock = readJSON('package-lock.json');
-  assert.equal(manifest.dependencies.astro, '7.3.3');
-  assert.equal(lock.packages['node_modules/astro'].version, '7.3.3');
+  assert.equal(manifest.dependencies.astro, '7.4.14');
+  assert.equal(lock.packages['node_modules/astro'].version, '7.4.14');
   assert.equal(manifest.dependencies['http-cache-semantics'], 'file:vendor/disabled-http-cache');
   assert.equal(manifest.overrides['http-cache-semantics'], '$http-cache-semantics');
   assert.deepEqual(lock.packages['node_modules/http-cache-semantics'], {
@@ -87,8 +91,8 @@ test('lockfile removes upstream cache code and scopes the independent sentinel t
 test('installed Astro consumer contract is unchanged and resolves the independent sentinel', async () => {
   const astroDir = path.join(root, 'node_modules/astro');
   const expected = {
-    'dist/assets/build/remote.js': 'f373fa76e3112446db327c79b34e2bbb1ef1dcad41affb60788adf30edc9588e',
-    'dist/assets/build/generate.js': '564b12c0c9aa83d573c84bd2433ee1d6b35f2f521cd803fe31c2d214cf02b30e',
+    'dist/assets/build/remote.js': 'd535748aadd2c4b7a53106cdd25f81743171e4f6862b622ce55cf1163fd946d7',
+    'dist/assets/build/generate.js': '581c9d53622578f5996c1d89aa4d2c171030a8ffb49d86b271d76c486fb4e22b',
   };
   for (const [relative, sha] of Object.entries(expected)) {
     assert.equal(createHash('sha256').update(fs.readFileSync(path.join(astroDir, relative))).digest('hex'), sha,
@@ -101,28 +105,44 @@ test('installed Astro consumer contract is unchanged and resolves the independen
 });
 
 test('real Astro getImage cannot fetch or register image transforms', async () => {
-  const { getImage } = await import(pathToFileURL(path.join(root, 'node_modules/astro/dist/assets/internal.js')));
-  const previousAsset = globalThis.astroAsset;
+  const astroDir = path.join(root, 'node_modules/astro');
+  const { getImage, setConfiguredImageService } = await import(pathToFileURL(path.join(astroDir, 'dist/assets/internal.js')));
+  // Astro 7.4 records static transforms in a render scope instead of globalThis.astroAsset.
+  const { createRequire } = await import('node:module');
+  const requireFromAstro = createRequire(path.join(astroDir, 'package.json'));
+  const fromRuntime = (name) => import(pathToFileURL(requireFromAstro.resolve(`@astrojs/runtime/_internal/core/render-scope/${name}`)));
+  const { ensureAsyncRenderScope } = await fromRuntime('node-scope.js');
+  const { uninstallRenderScope } = await fromRuntime('scope.js');
+  const { collectPrerenderMetadata } = await fromRuntime('collect.js');
   const previousFetch = globalThis.fetch;
   let fetches = 0;
-  let transforms = 0;
   globalThis.fetch = () => { fetches++; throw new Error('Unexpected network fetch'); };
-  globalThis.astroAsset = {
-    imageService: service,
-    addStaticImage() { transforms++; throw new Error('Unexpected image transform registration'); },
+  const imageConfig = {
+    domains: ['example.test'], remotePatterns: [], layout: 'none',
+    service: { entrypoint: staticImageServiceEntrypoint },
+    staticImageConfig: { base: '/', assetsDir: '_astro' },
   };
-  const imageConfig = { domains: ['example.test'], remotePatterns: [], layout: 'none' };
+  const local = { src: '/app-assets/local.png', width: 10, height: 10 };
+  ensureAsyncRenderScope();
   try {
-    for (const inferSize of [false, true]) {
-      await assert.rejects(getImage({ src: 'https://example.test/private.png', width: 10, height: 10, inferSize }, imageConfig), boundaryError);
-    }
-    await assert.rejects(getImage({ src: '/app-assets/local.png', width: 10, height: 10 }, imageConfig), boundaryError);
+    // Control: a transforming service is recorded, so an empty list below is evidence.
+    setConfiguredImageService({ transform() {}, getURL: () => '/_image', validateOptions: (options) => options });
+    const control = await collectPrerenderMetadata(async () => (await getImage({ ...local, format: 'webp' }, imageConfig)).src);
+    assert.equal(control.metadata.staticImages.length, 1);
+
+    setConfiguredImageService(service);
+    const { metadata } = await collectPrerenderMetadata(async () => {
+      for (const inferSize of [false, true]) {
+        await assert.rejects(getImage({ src: 'https://example.test/private.png', width: 10, height: 10, inferSize }, imageConfig), boundaryError);
+      }
+      await assert.rejects(getImage(local, imageConfig), boundaryError);
+    });
     assert.equal(fetches, 0);
-    assert.equal(transforms, 0);
+    assert.deepEqual(metadata.staticImages, []);
   } finally {
     globalThis.fetch = previousFetch;
-    if (previousAsset === undefined) delete globalThis.astroAsset;
-    else globalThis.astroAsset = previousAsset;
+    setConfiguredImageService(undefined);
+    uninstallRenderScope();
   }
 });
 
