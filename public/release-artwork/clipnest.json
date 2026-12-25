@@ -1,9 +1,9 @@
 {
   "status": "staged_not_published",
-  "candidate_sha256": "cbca611173c8c5ba5c58021800a3f9cd035fbe27ba9fff9b7695081602a98de5",
+  "candidate_sha256": "b8b3c159c3ef58fc272995c124ddbdd2069b543a13316ca3e51e79261b13d452",
   "app_slug": "clipnest",
-  "version": "1.0.8+104",
-  "source_commit": "6d25dc384d0ae1450cb7ad317cc54e3a50b210a9",
+  "version": "1.1.1+108",
+  "source_commit": "20d9c86f322ed2849cd30d74e383142ab9e7ac6e",
   "source_selection": {
     "policy": "android-edited-then-iphone-edited",
     "kind": "iphone_medium",
@@ -15,7 +15,7 @@
       "kind": "iphone_medium",
       "index": 1,
       "site_path": "de/pastenel-20261114-01.png",
-      "sha256": "ebcf163dda9097c8b7c7b4bb9ce4bdde0e7e9800328610d6dc940f1f2dfa49ba",
+      "sha256": "8de4e03c1e82924a593ebf56694ad8116bf0b14733bcba0bdac4aa8159a6f7d8",
       "size": [
         1206,
         2622
@@ -26,7 +26,7 @@
       "kind": "iphone_medium",
       "index": 2,
       "site_path": "de/pastenel-20261114-02.png",
-      "sha256": "7768fe28cd4566927f204e20a1f85a53275eb6ffb997b719180755b1111289d8",
+      "sha256": "3bfad0f5d664c28e42069a074b9d29d17512d59e7ee2221a96fd2a313c9c8b06",
       "size": [
         1206,
         2622
@@ -37,7 +37,7 @@
       "kind": "iphone_medium",
       "index": 3,
       "site_path": "de/pastenel-20261114-03.png",
-      "sha256": "86e17a370d08ab087d9f56189e47f399d609d8723e76f53a4aa971833f91bdee",
+      "sha256": "b8d71d99bd23f82468047d4a8bbb1c556dfc96ac9406caaa57d95453bcddd388",
       "size": [
         1206,
         2622
@@ -48,7 +48,7 @@
       "kind": "iphone_medium",
       "index": 4,
       "site_path": "de/pastenel-20261114-04.png",
-      "sha256": "64308943f5a89e09d55d62a6652184c63673d9906d27334981f47bd39609aa62",
+      "sha256": "9db8a58b0ccc7e26d2fddfdf530263ff5ed0069718f5f2ed02700251ddf271f3",
       "size": [
         1206,
         2622
@@ -59,7 +59,7 @@
       "kind": "iphone_medium",
       "index": 1,
       "site_path": "en/pastenel-20261114-01.png",
-      "sha256": "6bb3abe02fad2db27cbd4d1032a35fb6bdd74db38c1acee3b9d29f611e21ee22",
+      "sha256": "c8ac30c0a0e1ad1068bdfc0ccb47f217c5c43a629828599ceab5277e1543d5c8",
       "size": [
         1206,
         2622
@@ -70,7 +70,7 @@
       "kind": "iphone_medium",
       "index": 2,
       "site_path": "en/pastenel-20261114-02.png",
-      "sha256": "ec6d4d14b5b12315a1ad6a96fb66d9852eccf3a1461c03474362002660898e46",
+      "sha256": "3318ae74afa1ed57a8f42cb45cc6f941fd39b5dc3be59947491fbbb258d34486",
       "size": [
         1206,
         2622
@@ -81,7 +81,7 @@
       "kind": "iphone_medium",
       "index": 3,
       "site_path": "en/pastenel-20261114-03.png",
-      "sha256": "816b8553b9bbf108687722dc27d2091e374001b3451ab74df37ecc37b11e864c",
+      "sha256": "7e77f919761e79e675dba198e382829ce96f0a98a4707e80f1154949b8acd2d0",
       "size": [
         1206,
         2622
@@ -92,7 +92,7 @@
       "kind": "iphone_medium",
       "index": 4,
       "site_path": "en/pastenel-20261114-04.png",
-      "sha256": "b0997b0f53462f559eb07d768c1ad63c9551825e18672ffab9b492c18f1d27b7",
+      "sha256": "1e1d790b20f8a77bf59ca114a961f83f0a056b08a198238c51dcb39379a215d4",
       "size": [
         1206,
         2622
@@ -103,7 +103,7 @@
       "kind": "iphone_medium",
       "index": 1,
       "site_path": "es/pastenel-20261114-01.png",
-      "sha256": "46d9452a610130037d1cdf831c4c7dcdc4489839b4f0f196cf20b1622e53356d",
+      "sha256": "df38ffbd53bc70955fdd5e2bf0e98f3205a7558043322cace2018ba2f135c9dd",
       "size": [
         1206,
         2622
@@ -114,7 +114,7 @@
       "kind": "iphone_medium",
       "index": 2,
       "site_path": "es/pastenel-20261114-02.png",
-      "sha256": "ef8f908c58cca5eaebf2f74ff1bcb8952640a52e1e1eb8adc86ceee522b685ca",
+      "sha256": "541f17cf0175979fb5a0c3e1ed5d3a6c5c3b2d41f045b1a1ad92784c77baad50",
       "size": [
         1206,
         2622
@@ -125,7 +125,7 @@
       "kind": "iphone_medium",
       "index": 3,
       "site_path": "es/pastenel-20261114-03.png",
-      "sha256": "363d7eee1e9a879b23fec59b912cbffbeecd53ed55b29bf6ff9da9349ff72fb1",
+      "sha256": "ec4e6f507f9abcdb55d40c7886ddbc6072fffcb219b010e7ea54b1ad195cc256",
       "size": [
         1206,
         2622
@@ -136,7 +136,7 @@
       "kind": "iphone_medium",
       "index": 4,
       "site_path": "es/pastenel-20261114-04.png",
-      "sha256": "402f8131d3a6ea0beb55f291b76af3aa706a65172ee6bd645e5a5dc898496168",
+      "sha256": "202c76acd0d4c866d65a782bd57dd097dc946527aecd168a0c359e16bea13c7f",
       "size": [
         1206,
         2622
@@ -147,7 +147,7 @@
       "kind": "iphone_medium",
       "index": 1,
       "site_path": "fr/pastenel-20261114-01.png",
-      "sha256": "f4ac2d9bb4cc239402c5dfcc3f3bc87a7faf2c89f2a7b1d5deccad614fdc728b",
+      "sha256": "b981c2534a4a8c67ce1af95a7cdac94e9a936c2549ae1242ff0255da1c4f4ad0",
       "size": [
         1206,
         2622
@@ -158,7 +158,7 @@
       "kind": "iphone_medium",
       "index": 2,
       "site_path": "fr/pastenel-20261114-02.png",
-      "sha256": "64094b0d580127d5ffc31aca0bf96da06460d1138c010e6b5dc0d234336435a3",
+      "sha256": "fdb0321dbd89d522bd04fbe64ef448d723565c90fa7864784cfcbc921a3cffc6",
       "size": [
         1206,
         2622
@@ -169,7 +169,7 @@
       "kind": "iphone_medium",
       "index": 3,
       "site_path": "fr/pastenel-20261114-03.png",
-      "sha256": "5f29a4b69ff0e1feb289b8cc6a0d32b1a4978709dfd7a14be4c72843b2a69c4e",
+      "sha256": "916912ed6910bd22ab0285329a818d1044e34144b85927e4c8b0b0dd4e89d855",
       "size": [
         1206,
         2622
@@ -180,7 +180,7 @@
       "kind": "iphone_medium",
       "index": 4,
       "site_path": "fr/pastenel-20261114-04.png",
-      "sha256": "a556101676ff6dcb8a388727235301f92c3e14098d7b87c728d20471af046b7b",
+      "sha256": "69895ef23a293b61f5372fc38112d28672e7ad8264d0598b2b91c107fc9d8a36",
       "size": [
         1206,
         2622
@@ -191,7 +191,7 @@
       "kind": "iphone_medium",
       "index": 1,
       "site_path": "ja/pastenel-20261114-01.png",
-      "sha256": "7a0b90c409139d3c99b4030e3e6ecde0e15d4773bb12bbcc1f5980b2e396bddd",
+      "sha256": "69379a2a9e3063a009c8a71cb6baa5efddecd3ba5e5967b18e33bfbb1a5fe959",
       "size": [
         1206,
         2622
@@ -202,7 +202,7 @@
       "kind": "iphone_medium",
       "index": 2,
       "site_path": "ja/pastenel-20261114-02.png",
-      "sha256": "27da06f60351289b1f7a9bb80b0b3886ea0a4c21fc54373fe52ae92f4df5c910",
+      "sha256": "31a301760cc8161ae70df2687e65103fe9f11d770aaeb9b4eef1b4c6c4e4d620",
       "size": [
         1206,
         2622
@@ -213,7 +213,7 @@
       "kind": "iphone_medium",
       "index": 3,
       "site_path": "ja/pastenel-20261114-03.png",
-      "sha256": "85742684935d80b869e38aec9b8d298bdf9908747ebb3bbbd8e7d3e9cc525318",
+      "sha256": "d4056f698b4fbd6f80e7e78c63b19c9c791da9b84ce10380065baf72d1c6b50f",
       "size": [
         1206,
         2622
@@ -224,7 +224,7 @@
       "kind": "iphone_medium",
       "index": 4,
       "site_path": "ja/pastenel-20261114-04.png",
-      "sha256": "7bdc3ef31ecfe34c8b942f68ecf88f95178b1d6c89774a09595efa55662f2d3c",
+      "sha256": "ca35cc17d7ec70fbe750a11670d567829151c402b4f19afce932d27389fb4a9f",
       "size": [
         1206,
         2622
@@ -235,7 +235,7 @@
       "kind": "iphone_medium",
       "index": 1,
       "site_path": "ko/pastenel-20261114-01.png",
-      "sha256": "2d1bf9dc1453422974460cabfd48fa4bf1a10ed2bb2619182ff2ce2db88d6223",
+      "sha256": "6ed6ccc1eca32c0574cf631899f13bcb131c4bc967396f883c203675273691ab",
       "size": [
         1206,
         2622
@@ -246,7 +246,7 @@
       "kind": "iphone_medium",
       "index": 2,
       "site_path": "ko/pastenel-20261114-02.png",
-      "sha256": "45ee8df5b208ed7f958cb07f52c2a40c2f319f80f962c854082b388cda228581",
+      "sha256": "3c752fba1b51163a68dbd5c7f328b720b0653796904ed9c40ef8c575f48e1609",
       "size": [
         1206,
         2622
@@ -257,7 +257,7 @@
       "kind": "iphone_medium",
       "index": 3,
       "site_path": "ko/pastenel-20261114-03.png",
-      "sha256": "8a5c50af1bafa4d35ab16e354eeb2a9b32fef53e22c6601d614f9aa111e7206c",
+      "sha256": "7413266d6e83f4c99e5dcf2aadaaf30e72baf8e296215e5e0dbe4d0c6a918944",
       "size": [
         1206,
         2622
@@ -268,7 +268,7 @@
       "kind": "iphone_medium",
       "index": 4,
       "site_path": "ko/pastenel-20261114-04.png",
-      "sha256": "0fca8fb6e24f8fe44853ee650ea6010452c2bf384f6b92734b976735fc926c05",
+      "sha256": "7f6cb0a74eb7600d58d2a51e9f89c5cca4f725d7b5c92cadc326a2a5073ac8f8",
       "size": [
         1206,
         2622
@@ -279,7 +279,7 @@
       "kind": "iphone_medium",
       "index": 1,
       "site_path": "pt-BR/pastenel-20261114-01.png",
-      "sha256": "14e32c61cbd5b39463a664130bf65817fb3f5e22f53cb8d5f24f001936d3ea96",
+      "sha256": "6ad2f93f310be70f9fb499024368d29c960b4d3a282b473bdc0c7c8b5dd91ec1",
       "size": [
         1206,
         2622
@@ -290,7 +290,7 @@
       "kind": "iphone_medium",
       "index": 2,
       "site_path": "pt-BR/pastenel-20261114-02.png",
-      "sha256": "65f65d2a511695c36b5fa85f41bc1a84dc59398fa822af7f4ac64ce9e6564f72",
+      "sha256": "c70edbb797c7939b000d68fcfe3248fee5cbcc441880c2324042de59750bb59d",
       "size": [
         1206,
         2622
@@ -301,7 +301,7 @@
       "kind": "iphone_medium",
       "index": 3,
       "site_path": "pt-BR/pastenel-20261114-03.png",
-      "sha256": "ee98099c2ed0e1007e388904ec1ff1c2fad09c4f69969066a1f5345f9b242e54",
+      "sha256": "3d1a6d43f93027d5a7ac48210c94ab97f6ba33ae030c5b13b1f46398ef6b8bd4",
       "size": [
         1206,
         2622
@@ -312,7 +312,7 @@
       "kind": "iphone_medium",
       "index": 4,
       "site_path": "pt-BR/pastenel-20261114-04.png",
-      "sha256": "20c6f065d4da012d162c0799d94be8956e1c61126d7abfac1ecdc801df3cc60c",
+      "sha256": "3fd3785ef174fb88bad95e56913b3bf71f11911765d576e72d1bbd50c6e42b02",
       "size": [
         1206,
         2622
@@ -323,7 +323,7 @@
       "kind": "iphone_medium",
       "index": 1,
       "site_path": "zh-Hans/pastenel-20261114-01.png",
-      "sha256": "180fa9b14d671a497e16fe23b50505e3b99f420d4cad4900ced333b5b8253c40",
+      "sha256": "3915bd040a13bd0b2aa8557087ec59dc9eff30c39f578a49ff853f123fcc8949",
       "size": [
         1206,
         2622
@@ -334,7 +334,7 @@
       "kind": "iphone_medium",
       "index": 2,
       "site_path": "zh-Hans/pastenel-20261114-02.png",
-      "sha256": "e9deb44b980e8639dabb25d0f8d5ce476a022f742a35efb658fe17e16fbc385e",
+      "sha256": "4cd4b9b9bf306add10a74eeb78b5312a78caef65b411acc8d2f9cc3f4c9d7877",
       "size": [
         1206,
         2622
@@ -345,7 +345,7 @@
       "kind": "iphone_medium",
       "index": 3,
       "site_path": "zh-Hans/pastenel-20261114-03.png",
-      "sha256": "a03156fef4fd8205f369e670603ccd09a2b8493651e6c8c1f94bd6654bca7165",
+      "sha256": "62b692aa64221dd26872b6938ab992a2503cf70fae22b7a6a475903347bca4ad",
       "size": [
         1206,
         2622
@@ -356,7 +356,7 @@
       "kind": "iphone_medium",
       "index": 4,
       "site_path": "zh-Hans/pastenel-20261114-04.png",
-      "sha256": "a81b11b2c8d78c0d4e75b6e477cf008055e4cfd8ec79f1671c063fd2473d2b70",
+      "sha256": "1e13246b4703fe4670d8c0bd7d6403b234d482f62a3fb05962bca0850122630d",
       "size": [
         1206,
         2622
@@ -367,7 +367,7 @@
       "kind": "iphone_medium",
       "index": 1,
       "site_path": "zh-Hant/pastenel-20261114-01.png",
-      "sha256": "e8ecb3dacc3bdcaf459c852c6eed6649b6f7ecd13d3e615a174f530ef22230a5",
+      "sha256": "5583fd950b595b83ca33a83b607950ff9ec3e28f68f95c6dceadd27baf56edd7",
       "size": [
         1206,
         2622
@@ -378,7 +378,7 @@
       "kind": "iphone_medium",
       "index": 2,
       "site_path": "zh-Hant/pastenel-20261114-02.png",
-      "sha256": "dae880c433751ad1151ffbbf78ed6534d57316fa0e6bf545792511cf51a1234c",
+      "sha256": "2a9f193562d6e54e890cc3559d6fb0d5b0a0a4483b40c2435f5b552bcf85c92d",
       "size": [
         1206,
         2622
@@ -389,7 +389,7 @@
       "kind": "iphone_medium",
       "index": 3,
       "site_path": "zh-Hant/pastenel-20261114-03.png",
-      "sha256": "24d88dbe4d63d34d8e9dee3492f069153265945ed9349a0b971cf94d5d6ea6f2",
+      "sha256": "01d4bbb7cad99d4faaac61c77f3220789e15028d640d3be586b6ac0c6380731f",
       "size": [
         1206,
         2622
@@ -400,7 +400,7 @@
       "kind": "iphone_medium",
       "index": 4,
       "site_path": "zh-Hant/pastenel-20261114-04.png",
-      "sha256": "a07df6c5e45ae0be670085f7e06e7138462891a5eb814768d9a944291010947f",
+      "sha256": "67e70f33f4234547dcc33ecb5044010900dc7ccac31a07d66fe8b05348d1efe4",
       "size": [
         1206,
         2622

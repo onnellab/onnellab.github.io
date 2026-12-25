@@ -1,4 +1,5 @@
 import pastenelRelease110 from '../data/pastenel-release-1.1.0.json' with { type: 'json' };
+import pastenelRelease111 from '../data/pastenel-release-1.1.1.json' with { type: 'json' };
 import generatedStoreReleaseNotes from '../data/store-release-notes.json' with { type: 'json' };
 
 export type ReleaseNote = {
@@ -18,6 +19,7 @@ export type ReleaseNote = {
 };
 
 const authoredReleaseNotes: ReleaseNote[] = [
+  pastenelRelease111,
   pastenelRelease110,
   {
     appSlug: 'vaultxt',

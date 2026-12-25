@@ -1,0 +1,96 @@
+{
+  "appSlug": "pastenel",
+  "appName": "Pastenel",
+  "version": "1.1.1",
+  "tag": "v1.1.1",
+  "platform": "iOS",
+  "releasedDate": "2026-12-24",
+  "title": "Pastenel v1.1.1",
+  "summary": "Refreshed the colors of the app and keyboard.",
+  "summaryKo": "앱과 키보드의 색을 새롭게 다듬었어요.",
+  "changes": [
+    "Refreshed the colors of the app and keyboard.",
+    "Settings are easier to scan, with purchases, general options and app information grouped into cards.",
+    "You can now view the open source licenses used by the app in Settings."
+  ],
+  "changesKo": [
+    "앱과 키보드의 색을 새롭게 다듬었어요.",
+    "구매, 일반 설정, 앱 정보를 카드로 묶어 설정 화면을 찾아보기 쉽게 정리했어요.",
+    "설정에서 앱에 쓰인 오픈소스 라이선스를 볼 수 있어요."
+  ],
+  "localizations": {
+    "ko": {
+      "summary": "앱과 키보드의 색을 새롭게 다듬었어요.",
+      "changes": [
+        "앱과 키보드의 색을 새롭게 다듬었어요.",
+        "구매, 일반 설정, 앱 정보를 카드로 묶어 설정 화면을 찾아보기 쉽게 정리했어요.",
+        "설정에서 앱에 쓰인 오픈소스 라이선스를 볼 수 있어요."
+      ]
+    },
+    "en": {
+      "summary": "Refreshed the colors of the app and keyboard.",
+      "changes": [
+        "Refreshed the colors of the app and keyboard.",
+        "Settings are easier to scan, with purchases, general options and app information grouped into cards.",
+        "You can now view the open source licenses used by the app in Settings."
+      ]
+    },
+    "ja": {
+      "summary": "アプリとキーボードの配色を新しくしました。",
+      "changes": [
+        "アプリとキーボードの配色を新しくしました。",
+        "購入、一般設定、アプリ情報をカードにまとめ、設定画面を見やすく整理しました。",
+        "アプリで使用しているオープンソースライセンスを設定で確認できます。"
+      ]
+    },
+    "zh-Hans": {
+      "summary": "更新了 App 和键盘的配色。",
+      "changes": [
+        "更新了 App 和键盘的配色。",
+        "将购买、通用设置和 App 信息归入卡片，设置页面更清晰，查找更方便。",
+        "现在可以在设置中查看 App 使用的开源许可。"
+      ]
+    },
+    "zh-Hant": {
+      "summary": "更新了 App 和鍵盤的配色。",
+      "changes": [
+        "更新了 App 和鍵盤的配色。",
+        "將購買、一般設定和 App 資訊整理成卡片，設定畫面更清楚好找。",
+        "現在可以在設定中查看 App 使用的開放原始碼授權。"
+      ]
+    },
+    "pt-BR": {
+      "summary": "Renovamos as cores do app e do teclado.",
+      "changes": [
+        "Renovamos as cores do app e do teclado.",
+        "As configurações ficaram mais fáceis de percorrer, com compras, opções gerais e informações do app agrupadas em blocos.",
+        "Agora você pode ver nas configurações as licenças de código aberto usadas pelo app."
+      ]
+    },
+    "de": {
+      "summary": "Die Farben von App und Tastatur wurden aufgefrischt.",
+      "changes": [
+        "Die Farben von App und Tastatur wurden aufgefrischt.",
+        "Die Einstellungen sind übersichtlicher: Käufe, allgemeine Optionen und App-Infos sind in Karten gruppiert.",
+        "In den Einstellungen findest du jetzt die Open-Source-Lizenzen der App."
+      ]
+    },
+    "fr": {
+      "summary": "Les couleurs de l’app et du clavier ont été rafraîchies.",
+      "changes": [
+        "Les couleurs de l’app et du clavier ont été rafraîchies.",
+        "Les paramètres sont plus faciles à parcourir : achats, options générales et informations sur l’app sont regroupés en cartes.",
+        "Vous pouvez désormais consulter dans les paramètres les licences open source utilisées par l’app."
+      ]
+    },
+    "es": {
+      "summary": "Hemos renovado los colores de la app y del teclado.",
+      "changes": [
+        "Hemos renovado los colores de la app y del teclado.",
+        "La configuración es más fácil de recorrer: compras, opciones generales e información de la app están agrupadas en bloques.",
+        "Ahora puedes consultar en la configuración las licencias de código abierto que usa la app."
+      ]
+    }
+  },
+  "internalGitHubUrl": "https://github.com/onnellab/pastenel/commit/334bf3b1bff19f79bc7b7bb0bc2724859438d50c"
+}
