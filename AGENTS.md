@@ -1,5 +1,9 @@
 # ONNELLAB website
 
+## Visual and interaction changes
+
+Before changing page layout, styling, components, or interactions, read the [website design guidelines](docs/site-design-guidelines.md).
+
 ## Content and search discovery
 
 Read the relevant original instructions in [onnellab/onnel-content-engine](https://github.com/onnellab/onnel-content-engine) before planning changes to a public brand homepage, product landing page, or search discovery. Use the existing local checkout on its default branch when available. Otherwise, open the linked files on GitHub.
