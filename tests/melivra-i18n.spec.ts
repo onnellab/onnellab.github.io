@@ -47,7 +47,7 @@ for (const locale of locales) {
 
     await expect(page.locator('.copy-column h2')).toHaveCount(1);
     await expect(page.locator('.copy-column h2')).not.toContainText('Pro');
-    await expect(page.locator('.copy-column li')).toHaveCount(7);
+    await expect(page.locator('.copy-column li')).toHaveCount(8);
     await expect(page.locator('.faq-band details')).toHaveCount(4);
 
     const schemas = await page.locator('script[type="application/ld+json"]').evaluateAll((scripts) =>
@@ -59,7 +59,7 @@ for (const locale of locales) {
     const software = schemas.find((entry) => entry?.['@type'] === 'SoftwareApplication');
     expect(software?.description).toBe(metaDescription);
     expect(software?.applicationSubCategory).toBe('Offline Music Player');
-    expect(software?.featureList).toHaveLength(7);
+    expect(software?.featureList).toHaveLength(8);
     expect(software?.featureList.join(' ')).toContain('ReplayGain');
     expect(software?.featureList.join(' ')).toContain('M3U/M3U8');
   });
