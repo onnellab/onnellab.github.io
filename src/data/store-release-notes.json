@@ -291,6 +291,135 @@
     "internalGitHubUrl": ""
   },
   {
+    "appSlug": "aligna",
+    "appName": "Aligna",
+    "version": "1.1.5",
+    "tag": "v1.1.5",
+    "platform": "iOS · Android",
+    "releasedDate": "2026-12-30",
+    "title": "Aligna v1.1.5 (iOS · Android)",
+    "summary": "Changes in Aligna 1.1.5.",
+    "summaryKo": "Aligna 1.1.5 버전의 변경 사항이에요.",
+    "changes": [
+      "Fixed renaming that could fail for MP3 and MP4 files sent from Quivra.",
+      "Fixed received files being selected again after closing with Back and reopening from Recents.",
+      "Fixed previews that could fail when several presets were combined.",
+      "Photos with a blank or invalid date taken no longer get a wrong date.",
+      "File extensions keep their capital letters when you rename by date taken or MP3 info.",
+      "iPhone and iPad: Fixed wrong or missing artist and title in names made from some MP3 files."
+    ],
+    "changesKo": [
+      "Quivra에서 보낸 MP3·MP4의 이름을 바꾸지 못할 수 있던 문제를 고쳤어요.",
+      "뒤로 가기로 닫은 앱을 최근 앱에서 다시 열면 전에 받은 파일이 또 선택되던 문제를 고쳤어요.",
+      "프리셋을 여러 개 함께 고르면 미리보기를 만들지 못할 수 있던 문제를 고쳤어요.",
+      "촬영일이 비어 있거나 유효하지 않은 사진에 엉뚱한 날짜가 붙지 않아요.",
+      "촬영일이나 MP3 정보로 이름을 바꿔도 확장자의 대문자가 그대로 남아요.",
+      "iPhone·iPad: 일부 MP3 파일에서 아티스트와 제목이 이름에 잘못 들어가거나 빠지던 문제를 고쳤어요."
+    ],
+    "localizations": {
+      "ko": {
+        "summary": "Aligna 1.1.5 버전의 변경 사항이에요.",
+        "changes": [
+          "Quivra에서 보낸 MP3·MP4의 이름을 바꾸지 못할 수 있던 문제를 고쳤어요.",
+          "뒤로 가기로 닫은 앱을 최근 앱에서 다시 열면 전에 받은 파일이 또 선택되던 문제를 고쳤어요.",
+          "프리셋을 여러 개 함께 고르면 미리보기를 만들지 못할 수 있던 문제를 고쳤어요.",
+          "촬영일이 비어 있거나 유효하지 않은 사진에 엉뚱한 날짜가 붙지 않아요.",
+          "촬영일이나 MP3 정보로 이름을 바꿔도 확장자의 대문자가 그대로 남아요.",
+          "iPhone·iPad: 일부 MP3 파일에서 아티스트와 제목이 이름에 잘못 들어가거나 빠지던 문제를 고쳤어요."
+        ]
+      },
+      "en": {
+        "summary": "Changes in Aligna 1.1.5.",
+        "changes": [
+          "Fixed renaming that could fail for MP3 and MP4 files sent from Quivra.",
+          "Fixed received files being selected again after closing with Back and reopening from Recents.",
+          "Fixed previews that could fail when several presets were combined.",
+          "Photos with a blank or invalid date taken no longer get a wrong date.",
+          "File extensions keep their capital letters when you rename by date taken or MP3 info.",
+          "iPhone and iPad: Fixed wrong or missing artist and title in names made from some MP3 files."
+        ]
+      },
+      "ja": {
+        "summary": "Aligna 1.1.5の変更点です。",
+        "changes": [
+          "Quivraから送ったMP3・MP4の名前を変更できないことがある問題を修正しました。",
+          "戻る操作で閉じたアプリを最近使ったアプリから開くと、以前受け取ったファイルがまた選択される問題を修正しました。",
+          "複数のプリセットを組み合わせると、プレビューを作成できないことがある問題を修正しました。",
+          "撮影日が空、または無効な写真に、誤った日付が付かなくなりました。",
+          "撮影日やMP3の情報でファイル名を変更しても、拡張子の大文字がそのまま残ります。",
+          "iPhone・iPad：一部のMP3で、アーティストやタイトルがファイル名に正しく入らない問題を修正しました。"
+        ]
+      },
+      "zh-Hans": {
+        "summary": "Aligna 1.1.5 的更新内容。",
+        "changes": [
+          "修复了从 Quivra 发送的 MP3 和 MP4 可能无法重命名的问题。",
+          "修复了按返回键退出后，从最近使用的 App 重新打开时，之前接收的文件又被选中的问题。",
+          "修复了同时使用多个预设时，可能无法生成预览的问题。",
+          "拍摄日期为空或无效的照片，不会再被加上错误的日期。",
+          "按拍摄日期或 MP3 信息重命名时，扩展名的大写字母会保持不变。",
+          "iPhone 和 iPad：修复了部分 MP3 的艺人和标题在文件名中出错或缺失的问题。"
+        ]
+      },
+      "zh-Hant": {
+        "summary": "Aligna 1.1.5 的更新內容。",
+        "changes": [
+          "修正從 Quivra 傳送的 MP3 和 MP4 可能無法重新命名的問題。",
+          "修正按返回鍵離開後，從最近使用的 App 重新開啟時，先前接收的檔案又被選取的問題。",
+          "修正同時使用多個預設時，可能無法建立預覽的問題。",
+          "拍攝日期空白或無效的照片，不會再加上錯誤的日期。",
+          "依拍攝日期或 MP3 資訊重新命名時，副檔名的大寫字母會維持不變。",
+          "iPhone 和 iPad：修正部分 MP3 的藝人與標題在檔名中出錯或遺漏的問題。"
+        ]
+      },
+      "pt-BR": {
+        "summary": "Novidades do Aligna 1.1.5.",
+        "changes": [
+          "Corrigida falha ao renomear alguns MP3 e MP4 do Quivra.",
+          "Arquivos já recebidos não são mais selecionados de novo ao sair com Voltar e reabrir pelos apps recentes.",
+          "Corrigida a prévia que podia falhar ao combinar várias predefinições.",
+          "Fotos com data de captura vazia ou inválida não recebem mais uma data errada.",
+          "As extensões mantêm as maiúsculas ao renomear pela data de captura ou por dados do MP3.",
+          "iPhone e iPad: corrigidos artista e título errados ou ausentes nos nomes de alguns MP3."
+        ]
+      },
+      "de": {
+        "summary": "Neuerungen in Aligna 1.1.5.",
+        "changes": [
+          "Behoben: MP3s und MP4s aus Quivra ließen sich teils nicht umbenennen.",
+          "Zuvor empfangene Dateien sind nach „Zurück“ und Öffnen über die letzten Apps nicht mehr ausgewählt.",
+          "Die Vorschau schlägt bei mehreren Presets nicht mehr fehl.",
+          "Fotos ohne gültiges Aufnahmedatum erhalten kein falsches Datum mehr.",
+          "Großbuchstaben in Dateiendungen bleiben beim Umbenennen nach Aufnahmedatum oder MP3-Tags erhalten.",
+          "iPhone und iPad: Falsche oder fehlende Interpreten und Titel in Namen mancher MP3s behoben."
+        ]
+      },
+      "fr": {
+        "summary": "Nouveautés de Aligna 1.1.5.",
+        "changes": [
+          "Corrigé : le renommage des MP3 et MP4 de Quivra pouvait échouer.",
+          "Les fichiers reçus ne sont plus resélectionnés après Retour et réouverture via les apps récentes.",
+          "L’aperçu n’échoue plus lorsque vous combinez plusieurs préréglages.",
+          "Une photo sans date de prise de vue valide ne reçoit plus de date erronée.",
+          "L’extension garde ses majuscules lors du renommage par date de prise de vue ou infos MP3.",
+          "iPhone et iPad : artiste et titre erronés ou absents corrigés dans les noms de certains MP3."
+        ]
+      },
+      "es": {
+        "summary": "Novedades de Aligna 1.1.5.",
+        "changes": [
+          "Corregido: a veces no se podían renombrar MP3 y MP4 de Quivra.",
+          "Los archivos recibidos ya no se vuelven a seleccionar al salir con Atrás y reabrir desde Recientes.",
+          "La vista previa ya no falla al combinar varios preajustes.",
+          "Las fotos sin una fecha de captura válida ya no reciben una fecha errónea.",
+          "Las extensiones conservan las mayúsculas al renombrar por fecha de captura o datos del MP3.",
+          "iPhone y iPad: corregidos el artista y el título erróneos o ausentes en los nombres de algunos MP3."
+        ]
+      }
+    },
+    "internalGitHubUrl": ""
+  },
+  {
     "appSlug": "clipnest",
     "appName": "ClipNest",
     "version": "1.0.2",
@@ -715,6 +844,102 @@
     "internalGitHubUrl": ""
   },
   {
+    "appSlug": "clipnest",
+    "appName": "Pastenel",
+    "version": "1.1.1",
+    "tag": "v1.1.1",
+    "platform": "iOS",
+    "releasedDate": "2026-12-24",
+    "title": "Pastenel v1.1.1 (iOS)",
+    "summary": "Changes in Pastenel 1.1.1.",
+    "summaryKo": "Pastenel 1.1.1 버전의 변경 사항이에요.",
+    "changes": [
+      "Refreshed the colors of the app and keyboard.",
+      "Settings are easier to scan, with purchases, general options and app information grouped into cards.",
+      "You can now view the open source licenses used by the app in Settings."
+    ],
+    "changesKo": [
+      "앱과 키보드의 색을 새롭게 다듬었어요.",
+      "구매, 일반 설정, 앱 정보를 카드로 묶어 설정 화면을 찾아보기 쉽게 정리했어요.",
+      "설정에서 앱에 쓰인 오픈소스 라이선스를 볼 수 있어요."
+    ],
+    "localizations": {
+      "ko": {
+        "summary": "Pastenel 1.1.1 버전의 변경 사항이에요.",
+        "changes": [
+          "앱과 키보드의 색을 새롭게 다듬었어요.",
+          "구매, 일반 설정, 앱 정보를 카드로 묶어 설정 화면을 찾아보기 쉽게 정리했어요.",
+          "설정에서 앱에 쓰인 오픈소스 라이선스를 볼 수 있어요."
+        ]
+      },
+      "en": {
+        "summary": "Changes in Pastenel 1.1.1.",
+        "changes": [
+          "Refreshed the colors of the app and keyboard.",
+          "Settings are easier to scan, with purchases, general options and app information grouped into cards.",
+          "You can now view the open source licenses used by the app in Settings."
+        ]
+      },
+      "ja": {
+        "summary": "Pastenel 1.1.1の変更点です。",
+        "changes": [
+          "アプリとキーボードの配色を新しくしました。",
+          "購入、一般設定、アプリ情報をカードにまとめ、設定画面を見やすく整理しました。",
+          "アプリで使用しているオープンソースライセンスを設定で確認できます。"
+        ]
+      },
+      "zh-Hans": {
+        "summary": "Pastenel 1.1.1 的更新内容。",
+        "changes": [
+          "更新了 App 和键盘的配色。",
+          "将购买、通用设置和 App 信息归入卡片，设置页面更清晰，查找更方便。",
+          "现在可以在设置中查看 App 使用的开源许可。"
+        ]
+      },
+      "zh-Hant": {
+        "summary": "Pastenel 1.1.1 的更新內容。",
+        "changes": [
+          "更新了 App 和鍵盤的配色。",
+          "將購買、一般設定和 App 資訊整理成卡片，設定畫面更清楚好找。",
+          "現在可以在設定中查看 App 使用的開放原始碼授權。"
+        ]
+      },
+      "pt-BR": {
+        "summary": "Novidades do Pastenel 1.1.1.",
+        "changes": [
+          "Renovamos as cores do app e do teclado.",
+          "As configurações ficaram mais fáceis de percorrer, com compras, opções gerais e informações do app agrupadas em blocos.",
+          "Agora você pode ver nas configurações as licenças de código aberto usadas pelo app."
+        ]
+      },
+      "de": {
+        "summary": "Neuerungen in Pastenel 1.1.1.",
+        "changes": [
+          "Die Farben von App und Tastatur wurden aufgefrischt.",
+          "Die Einstellungen sind übersichtlicher: Käufe, allgemeine Optionen und App-Infos sind in Karten gruppiert.",
+          "In den Einstellungen findest du jetzt die Open-Source-Lizenzen der App."
+        ]
+      },
+      "fr": {
+        "summary": "Nouveautés de Pastenel 1.1.1.",
+        "changes": [
+          "Les couleurs de l’app et du clavier ont été rafraîchies.",
+          "Les paramètres sont plus faciles à parcourir : achats, options générales et informations sur l’app sont regroupés en cartes.",
+          "Vous pouvez désormais consulter dans les paramètres les licences open source utilisées par l’app."
+        ]
+      },
+      "es": {
+        "summary": "Novedades de Pastenel 1.1.1.",
+        "changes": [
+          "Hemos renovado los colores de la app y del teclado.",
+          "La configuración es más fácil de recorrer: compras, opciones generales e información de la app están agrupadas en bloques.",
+          "Ahora puedes consultar en la configuración las licencias de código abierto que usa la app."
+        ]
+      }
+    },
+    "internalGitHubUrl": ""
+  },
+  {
     "appSlug": "melivra",
     "appName": "Melivra",
     "version": "1.0.4",
@@ -1001,6 +1226,124 @@
     "internalGitHubUrl": ""
   },
   {
+    "appSlug": "melivra",
+    "appName": "Melivra",
+    "version": "1.1.4",
+    "tag": "v1.1.4",
+    "platform": "iOS · Android",
+    "releasedDate": "2026-12-31",
+    "title": "Melivra v1.1.4 (iOS · Android)",
+    "summary": "Changes in Melivra 1.1.4.",
+    "summaryKo": "Melivra 1.1.4 버전의 변경 사항이에요.",
+    "changes": [
+      "Rate several songs at once and save ratings to supported original files. M4A, WAV and AIFF ratings stay in Melivra only.",
+      "On iOS, songs picked in Files play from their original location. Ratings for Music library songs stay in Melivra only.",
+      "iOS: songs picked at first launch are now added. Simpler settings.",
+      "Play Next, adding to the queue and Shuffle no longer stop playback. Songs start faster.",
+      "We fixed an issue that left songs and playlists out of backups. Please make a new backup."
+    ],
+    "changesKo": [
+      "여러 곡에 한 번에 별점을 매기고 지원하는 원본 파일에도 저장할 수 있어요. M4A, WAV, AIFF의 별점은 앱에만 저장돼요.",
+      "iOS에서는 파일 앱에서 고른 곡을 원래 위치에서 재생해요. 음악 보관함 곡의 별점은 Melivra에만 저장돼요.",
+      "iOS에서 처음 켤 때 고른 곡이 추가되지 않던 문제를 고쳤어요. 설정 화면도 더 간단해졌어요.",
+      "다음 곡 지정, 대기열 추가, 셔플 버튼을 누를 때 재생이 멈추던 문제를 고쳤어요. 랜덤 재생도 바로 시작돼요.",
+      "일부 곡과 플레이리스트가 백업에서 빠지던 문제를 고쳤어요. 백업해 두었다면 새로 만들어 주세요."
+    ],
+    "localizations": {
+      "ko": {
+        "summary": "Melivra 1.1.4 버전의 변경 사항이에요.",
+        "changes": [
+          "여러 곡에 한 번에 별점을 매기고 지원하는 원본 파일에도 저장할 수 있어요. M4A, WAV, AIFF의 별점은 앱에만 저장돼요.",
+          "iOS에서는 파일 앱에서 고른 곡을 원래 위치에서 재생해요. 음악 보관함 곡의 별점은 Melivra에만 저장돼요.",
+          "iOS에서 처음 켤 때 고른 곡이 추가되지 않던 문제를 고쳤어요. 설정 화면도 더 간단해졌어요.",
+          "다음 곡 지정, 대기열 추가, 셔플 버튼을 누를 때 재생이 멈추던 문제를 고쳤어요. 랜덤 재생도 바로 시작돼요.",
+          "일부 곡과 플레이리스트가 백업에서 빠지던 문제를 고쳤어요. 백업해 두었다면 새로 만들어 주세요."
+        ]
+      },
+      "en": {
+        "summary": "Changes in Melivra 1.1.4.",
+        "changes": [
+          "Rate several songs at once and save ratings to supported original files. M4A, WAV and AIFF ratings stay in Melivra only.",
+          "On iOS, songs picked in Files play from their original location. Ratings for Music library songs stay in Melivra only.",
+          "iOS: songs picked at first launch are now added. Simpler settings.",
+          "Play Next, adding to the queue and Shuffle no longer stop playback. Songs start faster.",
+          "We fixed an issue that left songs and playlists out of backups. Please make a new backup."
+        ]
+      },
+      "ja": {
+        "summary": "Melivra 1.1.4の変更点です。",
+        "changes": [
+          "複数の曲をまとめて評価し、対応する元のファイルにも評価を書き込めます。M4A、WAV、AIFFの評価はアプリ内にのみ保存されます。",
+          "iOSでは「ファイル」で選んだ曲を元の場所から再生します。ミュージックライブラリの曲の評価はMelivra内にのみ保存されます。",
+          "iOSで初回起動時に選んだ曲が追加されない問題を修正しました。設定画面もすっきりしました。",
+          "次に再生する曲の指定、キューへの追加、シャッフルで再生が止まる問題を修正しました。シャッフル再生もすぐに始まります。",
+          "一部の曲やプレイリストがバックアップから抜ける問題を修正しました。バックアップを取り直してください。"
+        ]
+      },
+      "zh-Hans": {
+        "summary": "Melivra 1.1.4 的更新内容。",
+        "changes": [
+          "可一次为多首歌曲评分，也可将评分写入支持的原始文件。M4A、WAV 和 AIFF 歌曲的评分仅保存在应用内。",
+          "在 iOS 上，从“文件”中选取的歌曲可直接从原位置播放。音乐资料库中歌曲的评分仅保存在 Melivra 内。",
+          "修复了在 iOS 上首次启动时所选歌曲未被添加的问题。设置页面也更简洁。",
+          "修复了指定下一首歌曲、加入队列或点按随机播放时播放中断的问题。随机播放也能立即开始。",
+          "修复了备份时遗漏部分歌曲和播放列表的问题。请重新备份。"
+        ]
+      },
+      "zh-Hant": {
+        "summary": "Melivra 1.1.4 的更新內容。",
+        "changes": [
+          "可一次為多首歌曲評分，也可將評分寫入支援的原始檔案。M4A、WAV 和 AIFF 歌曲的評分只會儲存在 App 內。",
+          "在 iOS 上，從「檔案」選取的歌曲可直接從原本的位置播放。音樂資料庫中歌曲的評分只會儲存在 Melivra 內。",
+          "修正了在 iOS 上首次啟動時所選歌曲未被加入的問題。設定頁面也更簡潔。",
+          "修正了指定下一首歌曲、加入佇列或點按隨機播放時播放中斷的問題。隨機播放也能立即開始。",
+          "修正了備份時遺漏部分歌曲和播放清單的問題。請重新備份。"
+        ]
+      },
+      "pt-BR": {
+        "summary": "Novidades do Melivra 1.1.4.",
+        "changes": [
+          "Avalie várias músicas de uma vez e salve as notas nos arquivos originais compatíveis. Para M4A, WAV e AIFF, elas ficam só no app.",
+          "No iOS, as faixas do app Arquivos tocam no local de origem. As notas da biblioteca do app Música ficam só no Melivra.",
+          "iOS: corrigida a adição de músicas na primeira abertura. Ajustes mais simples.",
+          "Próxima faixa, fila e modo aleatório não param mais a música. Início mais rápido.",
+          "Corrigimos a falta de faixas e playlists nos backups. Faça um novo backup."
+        ]
+      },
+      "de": {
+        "summary": "Neuerungen in Melivra 1.1.4.",
+        "changes": [
+          "Bewerte mehrere Titel zugleich, auch in unterstützten Originaldateien. Bei M4A, WAV und AIFF bleiben Bewertungen nur in der App.",
+          "iOS spielt Titel aus „Dateien“ direkt vom Speicherort ab. Bewertungen für Titel der Musikmediathek bleiben nur in Melivra.",
+          "iOS: Beim ersten Start gewählte Titel fehlen nicht mehr. Klarere Einstellungen.",
+          "Nächster Titel, Warteschlange und Zufall stoppen die Musik nicht mehr. Schnellerer Start.",
+          "In Backups fehlten Titel und Playlists. Behoben. Bitte neu sichern."
+        ]
+      },
+      "fr": {
+        "summary": "Nouveautés de Melivra 1.1.4.",
+        "changes": [
+          "Notez plusieurs titres à la fois. Les notes vont aussi dans les originaux compatibles. Pour M4A, WAV et AIFF, elles restent dans l’app.",
+          "iOS : les titres choisis dans Fichiers sont lus à leur emplacement d’origine. Les notes de Musique restent dans l’app.",
+          "iOS : ajout de titres au 1er lancement corrigé. Réglages allégés.",
+          "« Lire ensuite », la file et l’aléatoire ne coupent plus la lecture. Départ plus rapide.",
+          "Titres et playlists manquants des sauvegardes : corrigé. Refaites-en une."
+        ]
+      },
+      "es": {
+        "summary": "Novedades de Melivra 1.1.4.",
+        "changes": [
+          "Puntúa varias canciones a la vez y guarda las notas en los originales compatibles. Para M4A, WAV y AIFF, quedan solo en la app.",
+          "iOS: la música de Archivos se reproduce desde su ubicación original. Las notas de la biblioteca de Música quedan solo en Melivra.",
+          "iOS: ya se añaden las canciones elegidas al inicio. Ajustes más simples.",
+          "La siguiente canción, la cola y el modo aleatorio ya no cortan la música. Inicio más rápido.",
+          "Faltaban canciones y listas en las copias. Corregido. Haz otra."
+        ]
+      }
+    },
+    "internalGitHubUrl": ""
+  },
+  {
     "appSlug": "papira",
     "appName": "Papira",
     "version": "1.0",
@@ -1160,6 +1503,91 @@
           "Mejoramos la navegación con VoiceOver y el teclado.",
           "Si el destino no es compatible, el EPUB terminado se conserva para exportarlo a otra ubicación.",
           "Los manuscritos con líneas muy largas se convierten más rápido."
+        ]
+      }
+    },
+    "internalGitHubUrl": ""
+  },
+  {
+    "appSlug": "papira",
+    "appName": "Papira",
+    "version": "2.0.4",
+    "tag": "v2.0.4",
+    "platform": "iOS · Android",
+    "releasedDate": "2026-12-24",
+    "title": "Papira v2.0.4 (iOS · Android)",
+    "summary": "Changes in Papira 2.0.4.",
+    "summaryKo": "Papira 2.0.4 버전의 변경 사항이에요.",
+    "changes": [
+      "The button for editing your manuscript in another app is now simpler and marked with an external-link icon.",
+      "Shorter guidance explains how to share a copy, edit it, and apply the revised manuscript."
+    ],
+    "changesKo": [
+      "원고를 다른 앱에서 수정하는 버튼을 더 간결하게 바꾸고, 외부 링크 아이콘을 넣었어요.",
+      "원고 사본을 공유해 수정한 뒤 다시 반영하는 방법을 더 짧게 안내해요."
+    ],
+    "localizations": {
+      "ko": {
+        "summary": "Papira 2.0.4 버전의 변경 사항이에요.",
+        "changes": [
+          "원고를 다른 앱에서 수정하는 버튼을 더 간결하게 바꾸고, 외부 링크 아이콘을 넣었어요.",
+          "원고 사본을 공유해 수정한 뒤 다시 반영하는 방법을 더 짧게 안내해요."
+        ]
+      },
+      "en": {
+        "summary": "Changes in Papira 2.0.4.",
+        "changes": [
+          "The button for editing your manuscript in another app is now simpler and marked with an external-link icon.",
+          "Shorter guidance explains how to share a copy, edit it, and apply the revised manuscript."
+        ]
+      },
+      "ja": {
+        "summary": "Papira 2.0.4の変更点です。",
+        "changes": [
+          "原稿を別のアプリで編集するボタンをシンプルにし、外部リンクのアイコンを追加しました。",
+          "原稿のコピーを共有して編集し、改訂版を反映するまでの案内を短くしました。"
+        ]
+      },
+      "zh-Hans": {
+        "summary": "Papira 2.0.4 的更新内容。",
+        "changes": [
+          "在其他应用中编辑原稿的按钮更简洁，并添加了外部链接图标。",
+          "精简了分享原稿副本、编辑并应用修订稿的说明。"
+        ]
+      },
+      "zh-Hant": {
+        "summary": "Papira 2.0.4 的更新內容。",
+        "changes": [
+          "在其他 App 中編輯原稿的按鈕更簡潔，並加上外部連結圖示。",
+          "精簡了分享原稿副本、編輯並套用修訂稿的說明。"
+        ]
+      },
+      "pt-BR": {
+        "summary": "Novidades do Papira 2.0.4.",
+        "changes": [
+          "O botão para editar o manuscrito em outro app está mais simples e ganhou um ícone de link externo.",
+          "Instruções mais curtas explicam como compartilhar uma cópia, editá-la e aplicar a revisão."
+        ]
+      },
+      "de": {
+        "summary": "Neuerungen in Papira 2.0.4.",
+        "changes": [
+          "Die Schaltfläche zum Bearbeiten des Manuskripts in einer anderen App ist jetzt schlichter und hat ein Symbol für externe Links.",
+          "Eine kürzere Anleitung erklärt, wie du eine Kopie teilst, bearbeitest und die Überarbeitung übernimmst."
+        ]
+      },
+      "fr": {
+        "summary": "Nouveautés de Papira 2.0.4.",
+        "changes": [
+          "Le bouton pour modifier le manuscrit dans une autre app est plus sobre et comporte désormais une icône de lien externe.",
+          "Des instructions plus courtes expliquent comment partager une copie, la modifier et appliquer la révision."
+        ]
+      },
+      "es": {
+        "summary": "Novedades de Papira 2.0.4.",
+        "changes": [
+          "El botón para editar el manuscrito en otra app ahora es más sencillo y tiene un icono de enlace externo.",
+          "Unas instrucciones más breves explican cómo compartir una copia, editarla y aplicar la revisión."
         ]
       }
     },
@@ -1348,6 +1776,102 @@
           "Selecciona varios archivos y cambia su orden o quítalos de la lista antes de convertirlos.",
           "Identifica más fácilmente los archivos que no se pudieron convertir o guardar.",
           "En iPhone y iPad, la importación de contenido desde Archivos es más fiable. También puedes elegir un archivo local mientras se carga uno de la nube."
+        ]
+      }
+    },
+    "internalGitHubUrl": ""
+  },
+  {
+    "appSlug": "quivra",
+    "appName": "Quivra",
+    "version": "1.1.2",
+    "tag": "v1.1.2",
+    "platform": "iOS · Android",
+    "releasedDate": "2026-12-29",
+    "title": "Quivra v1.1.2 (iOS · Android)",
+    "summary": "Changes in Quivra 1.1.2.",
+    "summaryKo": "Quivra 1.1.2 버전의 변경 사항이에요.",
+    "changes": [
+      "Updated the audio and video conversion component, and Quivra now opens only the formats it works with, for better security.",
+      "After each conversion, Quivra checks the result, so an incomplete file isn’t marked as done.",
+      "You can now view open source licenses in Settings."
+    ],
+    "changesKo": [
+      "영상과 소리를 변환하는 부품을 새 버전으로 바꾸고, 앱이 다루는 형식만 열도록 해서 안전성을 높였어요.",
+      "변환이 끝나면 결과 파일을 한 번 더 확인해서, 덜 된 파일이 완료로 표시되지 않게 했어요.",
+      "설정에서 오픈소스 라이선스를 볼 수 있어요."
+    ],
+    "localizations": {
+      "ko": {
+        "summary": "Quivra 1.1.2 버전의 변경 사항이에요.",
+        "changes": [
+          "영상과 소리를 변환하는 부품을 새 버전으로 바꾸고, 앱이 다루는 형식만 열도록 해서 안전성을 높였어요.",
+          "변환이 끝나면 결과 파일을 한 번 더 확인해서, 덜 된 파일이 완료로 표시되지 않게 했어요.",
+          "설정에서 오픈소스 라이선스를 볼 수 있어요."
+        ]
+      },
+      "en": {
+        "summary": "Changes in Quivra 1.1.2.",
+        "changes": [
+          "Updated the audio and video conversion component, and Quivra now opens only the formats it works with, for better security.",
+          "After each conversion, Quivra checks the result, so an incomplete file isn’t marked as done.",
+          "You can now view open source licenses in Settings."
+        ]
+      },
+      "ja": {
+        "summary": "Quivra 1.1.2の変更点です。",
+        "changes": [
+          "音声と動画の変換に使う部品を新しいバージョンに更新し、対応する形式だけを開くようにして、安全性を高めました。",
+          "変換後に結果のファイルを確認し、不完全なファイルが完了と表示されないようにしました。",
+          "設定でオープンソースライセンスを確認できるようになりました。"
+        ]
+      },
+      "zh-Hans": {
+        "summary": "Quivra 1.1.2 的更新内容。",
+        "changes": [
+          "更新了用于转换音频和视频的组件，并且只打开应用支持的格式，安全性更高。",
+          "转换后会检查生成的文件，避免将不完整的文件显示为已完成。",
+          "现在可以在设置中查看开源许可。"
+        ]
+      },
+      "zh-Hant": {
+        "summary": "Quivra 1.1.2 的更新內容。",
+        "changes": [
+          "更新了用於轉換音訊和影片的元件，並且只開啟支援的格式，安全性更高。",
+          "轉換後會檢查產生的檔案，避免將不完整的檔案顯示為已完成。",
+          "現在可以在設定中查看開放原始碼授權。"
+        ]
+      },
+      "pt-BR": {
+        "summary": "Novidades do Quivra 1.1.2.",
+        "changes": [
+          "Atualizamos o componente que converte áudio e vídeo, e o Quivra agora abre apenas os formatos com que trabalha, para maior segurança.",
+          "Depois de cada conversão, o Quivra verifica o arquivo gerado para que um resultado incompleto não apareça como concluído.",
+          "Agora você pode ver as licenças de código aberto em Configurações."
+        ]
+      },
+      "de": {
+        "summary": "Neuerungen in Quivra 1.1.2.",
+        "changes": [
+          "Die Komponente zum Konvertieren von Audio und Video wurde aktualisiert, und Quivra öffnet nur noch Formate, die es verarbeitet. Das erhöht die Sicherheit.",
+          "Nach jeder Konvertierung prüft Quivra das Ergebnis, damit unvollständige Dateien nicht als fertig angezeigt werden.",
+          "In den Einstellungen findest du jetzt die Open-Source-Lizenzen."
+        ]
+      },
+      "fr": {
+        "summary": "Nouveautés de Quivra 1.1.2.",
+        "changes": [
+          "Le composant qui convertit l’audio et la vidéo a été mis à jour, et Quivra n’ouvre plus que les formats qu’il prend en charge, pour plus de sécurité.",
+          "Après chaque conversion, Quivra vérifie le fichier obtenu afin qu’un résultat incomplet ne s’affiche pas comme terminé.",
+          "Les licences open source sont désormais consultables dans Paramètres."
+        ]
+      },
+      "es": {
+        "summary": "Novedades de Quivra 1.1.2.",
+        "changes": [
+          "Actualizamos el componente que convierte audio y vídeo, y Quivra ahora solo abre los formatos con los que trabaja, para mayor seguridad.",
+          "Después de cada conversión, Quivra comprueba el archivo obtenido para que un resultado incompleto no aparezca como terminado.",
+          "Ahora puedes ver las licencias de código abierto en Configuración."
         ]
       }
     },
@@ -1658,6 +2182,113 @@
           "Las licencias de código abierto se pueden consultar en Ajustes.",
           "Al volver a seleccionar el mismo archivo en Cortar audio, el editor se abre de nuevo.",
           "Si Cortar audio no puede leer un archivo, ahora muestra un mensaje de error en vez de quedarse cargando."
+        ]
+      }
+    },
+    "internalGitHubUrl": ""
+  },
+  {
+    "appSlug": "segra",
+    "appName": "Segra",
+    "version": "1.1.2",
+    "tag": "v1.1.2",
+    "platform": "iOS · Android",
+    "releasedDate": "2026-12-30",
+    "title": "Segra v1.1.2 (iOS · Android)",
+    "summary": "Changes in Segra 1.1.2.",
+    "summaryKo": "Segra 1.1.2 버전의 변경 사항이에요.",
+    "changes": [
+      "Fixed missing subtitles, cut-off long ones, and images vanishing early in some MP3 videos.",
+      "Fixed overlapping subtitles sometimes showing only one, and shifting subtitles sometimes dropping some or blocking video creation. A subtitle’s start and end now move separately.",
+      "iPhone and iPad: Fixed .srt files not being selectable, some hard-to-read subtitles, and errors making some MP3 videos.",
+      "Songs from other apps open without “Page not found” and don’t reopen from recent apps after Back."
+    ],
+    "changesKo": [
+      "자막을 넣어 만든 영상에 자막이 보이지 않거나 긴 중국어·일본어·태국어 자막의 양옆이 잘릴 때가 있던 문제와, MP3로 만든 영상에서 이미지가 먼저 사라질 때가 있던 문제를 고쳤어요.",
+      "시간이 겹치는 자막이 하나만 보이거나, 자막 시간을 옮기면 일부가 빠지거나 영상을 만들 수 없을 때가 있던 문제를 고쳤어요. 자막의 시작이나 끝만 옮겨도 반대쪽 시간이 바뀔 때가 있던 문제도 고쳤어요.",
+      "iPhone·iPad: 자막 파일(.srt)을 고를 수 없던 문제, 영상에 넣은 자막 글자가 읽기 어려울 때가 있던 문제, MP3로 영상을 만들 때 마지막에 실패할 때가 있던 문제를 고쳤어요.",
+      "다른 앱에서 보낸 곡을 열 때 “페이지를 찾을 수 없어요.” 화면이 함께 열리거나, 뒤로 나간 뒤 최근 앱에서 열면 앞서 받은 곡이 다시 열리던 문제를 고쳤어요."
+    ],
+    "localizations": {
+      "ko": {
+        "summary": "Segra 1.1.2 버전의 변경 사항이에요.",
+        "changes": [
+          "자막을 넣어 만든 영상에 자막이 보이지 않거나 긴 중국어·일본어·태국어 자막의 양옆이 잘릴 때가 있던 문제와, MP3로 만든 영상에서 이미지가 먼저 사라질 때가 있던 문제를 고쳤어요.",
+          "시간이 겹치는 자막이 하나만 보이거나, 자막 시간을 옮기면 일부가 빠지거나 영상을 만들 수 없을 때가 있던 문제를 고쳤어요. 자막의 시작이나 끝만 옮겨도 반대쪽 시간이 바뀔 때가 있던 문제도 고쳤어요.",
+          "iPhone·iPad: 자막 파일(.srt)을 고를 수 없던 문제, 영상에 넣은 자막 글자가 읽기 어려울 때가 있던 문제, MP3로 영상을 만들 때 마지막에 실패할 때가 있던 문제를 고쳤어요.",
+          "다른 앱에서 보낸 곡을 열 때 “페이지를 찾을 수 없어요.” 화면이 함께 열리거나, 뒤로 나간 뒤 최근 앱에서 열면 앞서 받은 곡이 다시 열리던 문제를 고쳤어요."
+        ]
+      },
+      "en": {
+        "summary": "Changes in Segra 1.1.2.",
+        "changes": [
+          "Fixed missing subtitles, cut-off long ones, and images vanishing early in some MP3 videos.",
+          "Fixed overlapping subtitles sometimes showing only one, and shifting subtitles sometimes dropping some or blocking video creation. A subtitle’s start and end now move separately.",
+          "iPhone and iPad: Fixed .srt files not being selectable, some hard-to-read subtitles, and errors making some MP3 videos.",
+          "Songs from other apps open without “Page not found” and don’t reopen from recent apps after Back."
+        ]
+      },
+      "ja": {
+        "summary": "Segra 1.1.2の変更点です。",
+        "changes": [
+          "字幕を付けた動画で、字幕が表示されなかったり、長い中国語・日本語・タイ語の字幕の左右が切れたりすることがある問題と、MP3から作成した動画で画像が先に消えることがある問題を修正しました。",
+          "時間が重なる字幕が1つしか表示されないことがある問題と、字幕の時間をずらすと一部が消えたり動画を作成できなかったりすることがある問題を修正しました。字幕の開始か終了の片方だけを動かしても、もう片方の時間が変わることがある問題も修正しました。",
+          "iPhone・iPad：字幕ファイル（.srt）を選択できない問題、動画に付けた字幕の文字が読みにくいことがある問題、MP3から動画を作成すると最後に失敗することがある問題を修正しました。",
+          "ほかのアプリから送った曲を開くと「ページが見つかりません」の画面も開く問題と、「戻る」で離れたあと最近使ったアプリから開くと前の曲がまた開く問題を修正しました。"
+        ]
+      },
+      "zh-Hans": {
+        "summary": "Segra 1.1.2 的更新内容。",
+        "changes": [
+          "修复了添加字幕后制作的视频有时不显示字幕，或较长的中文、日文和泰文字幕左右两侧被截断，以及用 MP3 制作的视频有时画面提前消失的问题。",
+          "修复了时间重叠的字幕有时只显示一条，以及调整字幕时间后有时部分字幕消失或无法制作视频的问题。还修复了只移动字幕的开始或结束时间时，另一端的时间有时也会改变的问题。",
+          "iPhone 和 iPad：修复了无法选择 .srt 字幕文件、视频中的字幕文字有时难以看清，以及用 MP3 制作视频有时在最后一步失败的问题。",
+          "修复了打开其他应用发来的歌曲时会同时打开“找不到页面”界面，以及按返回离开后从最近使用的应用中打开时，之前的歌曲再次打开的问题。"
+        ]
+      },
+      "zh-Hant": {
+        "summary": "Segra 1.1.2 的更新內容。",
+        "changes": [
+          "修正加入字幕後製作的影片有時不顯示字幕，或較長的中文、日文和泰文字幕左右兩側被截斷，以及用 MP3 製作的影片有時畫面提前消失的問題。",
+          "修正時間重疊的字幕有時只顯示一則，以及調整字幕時間後有時部分字幕消失或無法製作影片的問題。也修正只移動字幕的開始或結束時間時，另一端的時間有時也會改變的問題。",
+          "iPhone 和 iPad：修正無法選擇 .srt 字幕檔案、影片中的字幕文字有時難以看清，以及用 MP3 製作影片有時在最後一步失敗的問題。",
+          "修正開啟其他應用程式傳來的歌曲時會同時開啟「找不到頁面」畫面，以及按返回離開後從最近使用的應用程式中開啟時，先前的歌曲再次開啟的問題。"
+        ]
+      },
+      "pt-BR": {
+        "summary": "Novidades do Segra 1.1.2.",
+        "changes": [
+          "Corrigido: legendas ausentes ou cortadas e imagem que sumia cedo em alguns vídeos com MP3.",
+          "Corrigido: às vezes só uma das legendas simultâneas aparecia, e ajustar o tempo podia apagar algumas ou impedir criar o vídeo. Início e fim da legenda não se afetam mais.",
+          "iPhone e iPad: já dá para escolher arquivos .srt; legendas mais legíveis; criar alguns vídeos com MP3 não dá mais erro.",
+          "Músicas de outros apps abrem sem “Página não encontrada” e não reabrem pelos apps recentes após Voltar."
+        ]
+      },
+      "de": {
+        "summary": "Neuerungen in Segra 1.1.2.",
+        "changes": [
+          "Behoben: fehlende oder abgeschnittene Untertitel, zu früh endendes Bild bei manchen MP3s.",
+          "Behoben: Von gleichzeitigen Untertiteln erschien teils nur einer; Zeitversatz konnte einige entfernen oder das Video blockieren. Untertitelstart und -ende sind jetzt unabhängig.",
+          "iPhone und iPad: .srt-Dateien jetzt wählbar; Untertitel besser lesbar; Fehler beim Erstellen mancher MP3-Videos behoben.",
+          "Songs aus anderen Apps: ohne „Seite nicht gefunden“; nach „Zurück“ kein alter Song über „Letzte Apps“."
+        ]
+      },
+      "fr": {
+        "summary": "Nouveautés de Segra 1.1.2.",
+        "changes": [
+          "Corrigé : sous-titres absents ou coupés, image disparue trop tôt avec certains MP3.",
+          "Corrigé : un seul des sous-titres simultanés s’affichait parfois ; un décalage pouvait en supprimer ou bloquer la vidéo. Début et fin d’un sous-titre ne sont plus liés.",
+          "iPhone et iPad : fichiers .srt désormais acceptés ; sous-titres plus lisibles ; créer certaines vidéos MP3 n’échoue plus.",
+          "Morceaux d’autres apps : plus de « Page introuvable » ni de réouverture depuis les apps récentes après « Retour »."
+        ]
+      },
+      "es": {
+        "summary": "Novedades de Segra 1.1.2.",
+        "changes": [
+          "Corregido: subtítulos ausentes o cortados e imagen que desaparecía pronto en algunos MP3.",
+          "Corregido: a veces solo se veía uno de los subtítulos simultáneos; desplazar subtítulos podía eliminar algunos o impedir crear videos. Mover un extremo ya no cambia el otro.",
+          "iPhone y iPad: ya se pueden elegir archivos .srt; los subtítulos se leen mejor; crear algunos videos con MP3 ya no falla.",
+          "Canciones de otras apps: sin “Página no encontrada” y sin reabrirse desde las apps recientes tras Atrás."
         ]
       }
     },
