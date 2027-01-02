@@ -6,7 +6,7 @@
   "updatedLabel": "Last updated",
   "heading": "About this policy",
   "opening": "Combina merges, trims, and compresses videos on your device.",
-  "updatedAt": "2026-11-06",
+  "updatedAt": "2027-01-03",
   "sections": [
     {
       "title": "Account and processing",
@@ -32,6 +32,10 @@
         {
           "kind": "paragraph",
           "value": "The app may create temporary copies and working files on your device. It attempts to clean app-owned temporary files after completion, cancellation, or failure and to remove leftovers after an interruption. Settings, selected folder access, and a purchase-status cache are stored locally. The operating system normally removes app-owned data when you uninstall the app."
+        },
+        {
+          "kind": "paragraph",
+          "value": "To decide when to ask for a store review, the app also stores on your device how many times it has been opened, how many times results have been saved, and when it last asked."
         }
       ]
     },
@@ -41,6 +45,10 @@
         {
           "kind": "paragraph",
           "value": "Combina creates a new result and does not modify or delete source videos. On iOS, results are saved by default in the app’s Documents folder, shown as On My iPhone > Combina in Files. Deleting the app also deletes results in this folder; move files you want to keep elsewhere before deleting the app. On Android 10 or later, the default is Downloads/Combina; on Android 9 or earlier, the system save screen is used. A folder chosen in settings takes priority. Source videos and saved results outside the app’s own storage remain under your control after uninstallation."
+        },
+        {
+          "kind": "paragraph",
+          "value": "On iOS, you can also tap “Share” on a saved result and choose “Save Video” in the system share sheet to add a copy of the video to Photos. The first time, iOS asks for permission to add to your photos. This permission only lets Combina add videos, not view your photo library."
         }
       ]
     },
@@ -59,6 +67,10 @@
         {
           "kind": "paragraph",
           "value": "Combina does not upload videos or their metadata to ONNELLAB servers. The app does not show ads or use behavioral analytics or advertising SDKs. When you choose to share a result through the system share sheet, the selected app receives the file or access to it and handles it under its own privacy policy."
+        },
+        {
+          "kind": "paragraph",
+          "value": "“Save audio only” on a saved result does not use the system share sheet. When you tap it, Combina passes the video directly to Quivra, another ONNELLAB app on the same device, and the audio is extracted there. On iOS, Combina places a temporary copy in shared storage used only by these two apps. The apps attempt to delete it after Quivra receives the video or if Quivra cannot be opened. If a transfer is interrupted or fails, a copy can remain there and may be removed during a later transfer. On Android, Quivra receives temporary permission to read that video. Quivra makes its own temporary copy for processing, and its own privacy policy applies from there. If Quivra is not installed, the video is not passed on and Quivra’s store page opens instead."
         }
       ]
     },

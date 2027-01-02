@@ -6,7 +6,7 @@
   "updatedLabel": "Dernière mise à jour",
   "heading": "À propos de cette politique",
   "opening": "Combina assemble, découpe et compresse les vidéos sur votre appareil.",
-  "updatedAt": "2026-11-06",
+  "updatedAt": "2027-01-03",
   "sections": [
     {
       "title": "Compte et traitement",
@@ -32,6 +32,10 @@
         {
           "kind": "paragraph",
           "value": "L’application peut créer des copies temporaires et des fichiers de travail sur votre appareil. Elle tente de nettoyer ses fichiers temporaires après la fin, l’annulation ou l’échec d’une opération, ainsi que les fichiers restants après une interruption. Les réglages, l’accès au dossier choisi et un cache de l’état d’achat sont stockés localement. Lors de la désinstallation, le système d’exploitation supprime normalement les données propres à l’application."
+        },
+        {
+          "kind": "paragraph",
+          "value": "Pour décider quand demander un avis sur la boutique d’applications, l’application stocke aussi sur votre appareil le nombre de fois où elle a été ouverte, le nombre d’enregistrements de résultats et la date de sa dernière demande."
         }
       ]
     },
@@ -41,6 +45,10 @@
         {
           "kind": "paragraph",
           "value": "Combina crée un nouveau fichier de résultat et ne modifie ni ne supprime les vidéos source. Sur iOS, les résultats sont enregistrés par défaut dans le dossier Documents de l’application, affiché dans Fichiers sous « Sur mon iPhone > Combina ». La suppression de l’application supprime aussi les résultats de ce dossier. Déplacez les fichiers à conserver ailleurs avant de supprimer l’application. Sur Android 10 ou version ultérieure, l’emplacement par défaut est Downloads/Combina ; sur Android 9 ou version antérieure, l’écran d’enregistrement du système est utilisé. Un dossier choisi dans les réglages est prioritaire. Les vidéos source et les résultats enregistrés hors de l’espace de stockage propre à l’application restent sous votre contrôle après sa désinstallation."
+        },
+        {
+          "kind": "paragraph",
+          "value": "Sur iOS, vous pouvez aussi toucher « Partager » sur un résultat enregistré, puis choisir « Enregistrer la vidéo » dans l’interface de partage du système pour ajouter une copie de la vidéo à l’application Photos. La première fois, iOS demande l’autorisation d’ajouter des éléments à vos photos. Avec cette autorisation, Combina peut seulement ajouter des vidéos, et non consulter votre photothèque."
         }
       ]
     },
@@ -59,6 +67,10 @@
         {
           "kind": "paragraph",
           "value": "Combina n’envoie pas les vidéos ni leurs métadonnées aux serveurs d’ONNELLAB. L’application n’affiche pas de publicité et n’utilise pas de SDK d’analyse comportementale ou publicitaire. Lorsque vous partagez un résultat depuis l’interface de partage du système, l’application choisie reçoit le fichier ou l’accès à celui-ci et le traite selon sa propre politique de confidentialité."
+        },
+        {
+          "kind": "paragraph",
+          "value": "L’option « Enregistrer uniquement l’audio » d’un résultat enregistré n’utilise pas l’interface de partage du système. Lorsque vous la touchez, Combina transmet directement la vidéo à Quivra, une autre application d’ONNELLAB sur le même appareil, où l’audio est extrait. Sur iOS, Combina crée une copie temporaire dans un espace de stockage partagé utilisé uniquement par ces deux applications. Elles tentent de la supprimer une fois la vidéo reçue par Quivra ou si Quivra ne peut pas s’ouvrir. Si le transfert est interrompu ou échoue, une copie peut y rester et être supprimée lors d’un transfert ultérieur. Sur Android, Quivra reçoit une autorisation temporaire de lecture de cette vidéo. Quivra crée sa propre copie temporaire pour le traitement, et sa politique de confidentialité s’applique à partir de là. Si Quivra n’est pas installée, la vidéo n’est pas transmise et la page de Quivra dans la boutique d’applications s’ouvre à la place."
         }
       ]
     },

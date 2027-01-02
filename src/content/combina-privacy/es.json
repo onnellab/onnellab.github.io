@@ -6,7 +6,7 @@
   "updatedLabel": "Última actualización",
   "heading": "Acerca de esta política",
   "opening": "Combina une, recorta y comprime vídeos en tu dispositivo.",
-  "updatedAt": "2026-11-06",
+  "updatedAt": "2027-01-03",
   "sections": [
     {
       "title": "Cuenta y procesamiento",
@@ -32,6 +32,10 @@
         {
           "kind": "paragraph",
           "value": "La app puede crear copias temporales y archivos de trabajo en tu dispositivo. Intenta limpiar sus archivos temporales cuando una operación termina, se cancela o falla, así como los archivos que queden tras una interrupción. Los ajustes, el acceso a la carpeta seleccionada y una caché del estado de compra se guardan localmente. Al desinstalar la app, el sistema operativo normalmente elimina los datos propios de la app."
+        },
+        {
+          "kind": "paragraph",
+          "value": "Para decidir cuándo pedir una reseña en la tienda, la app también guarda en tu dispositivo cuántas veces se ha abierto, cuántas veces se han guardado resultados y cuándo la pidió por última vez."
         }
       ]
     },
@@ -41,6 +45,10 @@
         {
           "kind": "paragraph",
           "value": "Combina crea un archivo de resultado nuevo y no modifica ni elimina los vídeos originales. En iOS, los resultados se guardan de forma predeterminada en la carpeta Documents de la app, que aparece en Archivos como «En mi iPhone > Combina». Al eliminar la app, también se eliminan los resultados de esta carpeta. Mueve los archivos que quieras conservar a otra ubicación antes de eliminar la app. En Android 10 o posterior, la ubicación predeterminada es Downloads/Combina; en Android 9 o anterior se utiliza la pantalla de guardado del sistema. Una carpeta seleccionada en los ajustes tiene prioridad. Los vídeos originales y los resultados guardados fuera del almacenamiento propio de la app siguen bajo tu control después de desinstalarla."
+        },
+        {
+          "kind": "paragraph",
+          "value": "En iOS, también puedes tocar «Compartir» en un resultado guardado y elegir «Guardar vídeo» en la pantalla de uso compartido del sistema para añadir una copia del vídeo a la app Fotos. La primera vez, iOS solicita permiso para añadir contenido a tus fotos. Este permiso solo permite que Combina añada vídeos, no que vea tu fototeca."
         }
       ]
     },
@@ -59,6 +67,10 @@
         {
           "kind": "paragraph",
           "value": "Combina no sube vídeos ni sus metadatos a los servidores de ONNELLAB. La app no muestra anuncios ni utiliza SDK de análisis de comportamiento o publicidad. Cuando compartes un resultado mediante la pantalla de uso compartido del sistema, la app seleccionada recibe el archivo o acceso a él y lo trata conforme a su propia política de privacidad."
+        },
+        {
+          "kind": "paragraph",
+          "value": "La opción «Guardar solo el audio» de un resultado guardado no utiliza la pantalla de uso compartido del sistema. Al tocarla, Combina pasa el vídeo directamente a Quivra, otra app de ONNELLAB en el mismo dispositivo, y el audio se extrae allí. En iOS, Combina crea una copia temporal en un almacenamiento compartido que solo utilizan estas dos apps. Las apps intentan eliminarla después de que Quivra reciba el vídeo o si no se puede abrir Quivra. Si la transferencia se interrumpe o falla, puede quedar allí una copia, que podría eliminarse en una transferencia posterior. En Android, Quivra recibe permiso temporal para leer ese vídeo. Quivra crea su propia copia temporal para procesarlo y, a partir de ahí, se aplica su propia política de privacidad. Si Quivra no está instalada, el vídeo no se transfiere y se abre la página de Quivra en la tienda."
         }
       ]
     },

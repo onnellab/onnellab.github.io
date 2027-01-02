@@ -28,7 +28,7 @@ for (const { code, segment } of locales) {
       await expect(main.locator('section h3')).toHaveCount(8);
       const expectedTitle = app === 'sonary' ? 'cielrin' : publicSlug;
       await expect(main.locator('header h1')).toContainText(new RegExp(expectedTitle, 'i'));
-      await expect(main.locator('header time')).toHaveAttribute('datetime', /^2026-\d{2}-\d{2}$/);
+      await expect(main.locator('header time')).toHaveAttribute('datetime', /^20(?:2[6-9]|[3-9]\d)-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\d|3[01])$/);
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
       expect(overflow, `${route} horizontal overflow`).toBeLessThanOrEqual(1);
 
@@ -97,7 +97,7 @@ test('privacy directories display authoritative update dates and canonical app U
     await expect(lunary).toContainText('2026-12-03');
     const combina = policies.filter({ has: page.getByRole('heading', { name: 'Combina' }) });
     await expect(combina).toHaveCount(1);
-    await expect(combina).toContainText('2026-11-06');
+    await expect(combina).toContainText('2027-01-03');
     const url = new URL((await combina.getAttribute('href')) ?? '', 'https://onnellab.com');
     expect(url.href).toBe(`https://onnellab.com/privacy/combina/${segment}`);
   }

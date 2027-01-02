@@ -6,7 +6,7 @@
   "updatedLabel": "Zuletzt aktualisiert",
   "heading": "Über diese Erklärung",
   "opening": "Combina führt Videos auf deinem Gerät zusammen, schneidet und komprimiert sie.",
-  "updatedAt": "2026-11-06",
+  "updatedAt": "2027-01-03",
   "sections": [
     {
       "title": "Konto und Verarbeitung",
@@ -32,6 +32,10 @@
         {
           "kind": "paragraph",
           "value": "Die App kann temporäre Kopien und Arbeitsdateien auf deinem Gerät erstellen. Nach Abschluss, Abbruch oder Fehlschlag eines Vorgangs versucht sie, ihre temporären Dateien sowie nach einer Unterbrechung verbliebene Dateien zu entfernen. Einstellungen, der Zugriff auf den gewählten Ordner und ein Zwischenspeicher für den Kaufstatus werden lokal gespeichert. Beim Deinstallieren entfernt das Betriebssystem normalerweise die app-eigenen Daten."
+        },
+        {
+          "kind": "paragraph",
+          "value": "Um zu entscheiden, wann sie um eine Bewertung im Store bittet, speichert die App auf deinem Gerät außerdem, wie oft sie geöffnet wurde, wie oft Ergebnisse gespeichert wurden und wann sie zuletzt darum gebeten hat."
         }
       ]
     },
@@ -41,6 +45,10 @@
         {
           "kind": "paragraph",
           "value": "Combina erstellt eine neue Ergebnisdatei und verändert oder löscht die Quellvideos nicht. Unter iOS werden Ergebnisse standardmäßig im Documents-Ordner der App gespeichert, der in „Dateien“ als „Auf meinem iPhone > Combina“ angezeigt wird. Beim Löschen der App werden auch die Ergebnisse in diesem Ordner gelöscht. Verschiebe Dateien, die du behalten möchtest, vorher an einen anderen Ort. Unter Android 10 oder neuer ist Downloads/Combina der Standardspeicherort; unter Android 9 oder älter wird der Speicherdialog des Systems verwendet. Ein in den Einstellungen gewählter Ordner hat Vorrang. Quellvideos und gespeicherte Ergebnisse außerhalb des app-eigenen Speichers bleiben auch nach der Deinstallation unter deiner Kontrolle."
+        },
+        {
+          "kind": "paragraph",
+          "value": "Unter iOS kannst du bei einem gespeicherten Ergebnis auch auf „Teilen“ tippen und im Teilen-Dialog des Systems „Video sichern“ wählen, um eine Kopie des Videos in der App „Fotos“ zu speichern. Beim ersten Mal fragt iOS nach der Berechtigung, Inhalte zu deinen Fotos hinzuzufügen. Damit kann Combina nur Videos hinzufügen, deine Fotomediathek aber nicht einsehen."
         }
       ]
     },
@@ -59,6 +67,10 @@
         {
           "kind": "paragraph",
           "value": "Combina lädt Videos oder deren Metadaten nicht auf Server von ONNELLAB hoch. Die App zeigt keine Werbung und verwendet keine SDKs für Verhaltensanalysen oder Werbung. Wenn du ein Ergebnis über den Teilen-Dialog des Systems weitergibst, erhält die gewählte App die Datei oder Zugriff darauf und verarbeitet sie nach ihrer eigenen Datenschutzerklärung."
+        },
+        {
+          "kind": "paragraph",
+          "value": "„Nur Audio speichern“ bei einem gespeicherten Ergebnis verwendet nicht den Teilen-Dialog des Systems. Wenn du darauf tippst, übergibt Combina das Video direkt an Quivra, eine andere App von ONNELLAB auf demselben Gerät, und das Audio wird dort extrahiert. Unter iOS legt Combina eine temporäre Kopie in einem gemeinsamen Speicherbereich ab, den nur diese beiden Apps verwenden. Die Apps versuchen, sie zu löschen, nachdem Quivra das Video erhalten hat oder wenn sich Quivra nicht öffnen lässt. Wird die Übergabe unterbrochen oder schlägt sie fehl, kann eine Kopie dort verbleiben und bei einer späteren Übergabe entfernt werden. Unter Android erhält Quivra eine vorübergehende Leseberechtigung für dieses Video. Quivra erstellt für die Verarbeitung eine eigene temporäre Kopie; ab dann gilt die Datenschutzerklärung von Quivra. Ist Quivra nicht installiert, wird das Video nicht übergeben und stattdessen die Store-Seite von Quivra geöffnet."
         }
       ]
     },
