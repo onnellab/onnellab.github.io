@@ -7,6 +7,17 @@ const sampleUrl = 'https://akinstun.gumroad.com/l/midweek-reset-sample';
 
 const planners = [
   {
+    slug: 'cozy-self-care-wellness-night',
+    title: 'Cozy Self-Care & Wellness Night',
+    details: '$4.99 · 45 designs · PNG + sticker book PDF + guide PDF',
+    description: '45 naive crayon & marker self-care stickers for GoodNotes & Notion: a candle, a bubble bath, a sleeping fox, a moon and steam curls, with a sticker book PDF and guide PDF.',
+    image: 'cozy-self-care-wellness-night',
+    alt: 'A plum card with a cream circle of six self-care stickers: a candle, a crescent moon, a sleeping fox, slippers, a bear in a bubble bath and a cat holding a mug of tea.',
+    width: 960,
+    height: 545,
+    productUrl: 'https://akinstun.gumroad.com/l/2027-cozy-self-care-stickers',
+  },
+  {
     slug: 'recipe-kitchen-journal-goodnotes',
     title: 'Recipe & Kitchen Journal',
     details: 'Undated · 57 pages · 6 chapters × 7 pages · 28 stickers',
@@ -234,6 +245,20 @@ const stickers = [
   },
 ];
 
+const lineStickers = [
+  {
+    slug: 'mochi-cat-line-stickers',
+    title: 'Mochi Cat: Foodie & Daily Life 24',
+    details: 'US$1.69 · 24 text-free stickers · LINE STORE',
+    description: '24 text-free mochi cat stickers for food, coffee and daily reactions on LINE STORE, by ONDO PAPER (© ONNELLAB).',
+    image: 'mochi-cat-line-stickers',
+    alt: 'A cream sheet of twelve mochi cat stickers: thumbs up, eating, coffee, camera, hearts, sleeping, a blanket burrito and a wave.',
+    width: 960,
+    height: 545,
+    productUrl: 'https://line.me/S/sticker/39122685',
+  },
+];
+
 // Catalog entries describe the digital works listed here; this is not a single-product offer page.
 const siteUrl = 'https://onnellab.com';
 const previewUrl = (file: string) => new URL(`${previewPath}/${file}.webp`, siteUrl).toString();
@@ -249,7 +274,7 @@ const shopSchema = {
       url: homeUrl,
       name: 'ONDO PAPER — digital planners, calendars and stickers',
       description:
-        'Undated digital planners, 2027 calendars and sticker packs for GoodNotes on iPad, with Korean editions sold on Webudding.',
+        'Undated digital planners, 2027 calendars and sticker packs for GoodNotes on iPad, LINE stickers and Korean editions sold on Webudding.',
       inLanguage: 'en',
       isPartOf: { '@id': `${siteUrl}/#website` },
       about: { '@id': brandId },
@@ -308,6 +333,24 @@ const shopSchema = {
           description: sticker.alt,
           image: previewUrl(sticker.slug),
           url: sticker.productUrl ?? `https://akinstun.gumroad.com/l/${sticker.slug}`,
+          creator: { '@id': publisherId },
+        },
+      })),
+    },
+    {
+      '@type': 'ItemList',
+      name: 'LINE stickers',
+      numberOfItems: lineStickers.length,
+      itemListElement: lineStickers.map((sticker, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        item: {
+          '@type': 'CreativeWork',
+          name: sticker.title,
+          description: sticker.description,
+          image: previewUrl(sticker.image),
+          url: sticker.productUrl,
+          genre: 'LINE stickers',
           creator: { '@id': publisherId },
         },
       })),
@@ -439,6 +482,34 @@ const shopSchema = {
               </li>
             ))}
           </ul>
+        </section>
+        <section class="line-collection" aria-labelledby="line-title">
+          <div class="section-heading">
+            <h3 id="line-title">LINE stickers</h3>
+            <p>Sticker sets for LINE chats, from ONDO PAPER.</p>
+          </div>
+          <div class="planner-grid">
+            {lineStickers.map((sticker) => (
+              <article class="product">
+                <div class="product-preview">
+                  <img
+                    src={`${previewPath}/${sticker.image}.webp`}
+                    alt={sticker.alt}
+                    width={sticker.width}
+                    height={sticker.height}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <p class="product-details">{sticker.details}</p>
+                <h3>{sticker.title}</h3>
+                <p class="product-description">{sticker.description}</p>
+                <a class="text-link" href={sticker.productUrl} aria-label={`View ${sticker.title} on LINE STORE`}>
+                  View on LINE STORE <span aria-hidden="true">↗</span>
+                </a>
+              </article>
+            ))}
+          </div>
         </section>
         <section class="webudding-collection" aria-labelledby="webudding-title">
           <div class="section-heading">
@@ -620,6 +691,7 @@ const shopSchema = {
   .sticker-grid a > span { display: flex; align-items: center; justify-content: space-between; gap: .6rem; flex: 1; padding: .5rem .65rem; min-height: 44px; }
   .sticker-grid img { width: 100%; border-radius: .4rem .4rem 0 0; border-bottom: 1px solid var(--rule); }
 
+  .line-collection { margin-top: clamp(2.4rem, 6vw, 4.6rem); }
   .webudding-collection { margin-top: clamp(2.4rem, 6vw, 4.6rem); }
   .webudding-list { display: grid; gap: .55rem; padding: 0; margin: 0; list-style: none; }
   .webudding-list li { display: grid; gap: .1rem; border-top: 1px solid var(--rule); padding-top: .55rem; }
