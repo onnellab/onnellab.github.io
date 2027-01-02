@@ -4,7 +4,7 @@
   "description": "Privacy Policy for the Quivra app.",
   "intro": "This Privacy Policy applies to the Quivra app provided by ONNELLAB.",
   "updatedLabel": "Last updated",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2027-01-03",
   "heading": "Privacy Policy",
   "opening": "Quivra values your privacy. This app operates as described below.",
   "sections": [
@@ -31,7 +31,10 @@
           "kind": "list",
           "items": [
             "Selected files are converted on the device.",
-            "Source and converted files are not uploaded to an ONNELLAB server."
+            "Source and converted files are not uploaded to an ONNELLAB server.",
+            "Quivra also receives files that the user sends to it from other apps, for example through the system’s share or open features or “Save audio only” in Combina. To convert files, Quivra may make temporary copies of selected or received files on the device. The original files are not changed.",
+            "After a file is converted, or when the user removes it from the list, Quivra tries to delete the temporary copy it made. If the app is closed or stops before then, the copy or an unfinished converted file can remain on the device. On iOS, when a file is shared with, opened in, or selected for Quivra, the system may also make its own copy in Quivra’s storage. That copy can remain after conversion and may be included in device backups. Copies and unfinished files left in Quivra’s own storage are deleted from the device when the app is uninstalled.",
+            "On iOS, when the user sends a file to Quivra from Combina or Melivra, also made by ONNELLAB, the sending app may place a temporary copy in shared storage used only by that app and Quivra. Quivra tries to delete it after receiving the file. If a transfer is interrupted or fails, a copy can remain there and may be removed during a later transfer. Uninstalling only Quivra does not delete a copy left there."
           ]
         }
       ]
