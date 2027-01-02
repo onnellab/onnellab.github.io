@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">MP3 顯示的播放長度不對？原因與修正方法</title>
+  <desc id="desc">檔案裡可能沒有記錄長度，程式只好用位元率估算。先把副本從頭播到尾。如果聲音完整，就把音訊原封不動複製到新的 MP3 檔，不必重新壓縮。</desc>
+  <rect width="1200" height="630" fill="#f8f4ec"/>
+  <rect x="58" y="54" width="1084" height="522" rx="30" fill="#fffdf8" stroke="#d8d0c3" stroke-width="2"/>
+  <rect x="92" y="92" width="210" height="44" rx="22" fill="#f3e9fb" stroke="#d8c3ec" stroke-width="1.4"/>
+  <text x="118" y="121" fill="#4e3568" font-family="Noto Sans CJK TC, system-ui, sans-serif" font-size="18" font-weight="700">音樂</text>
+  <text x="92" y="218" fill="#282723" font-family="Noto Sans CJK TC, system-ui, sans-serif" font-size="54" font-weight="760"><tspan x="92" y="218">MP3</tspan><tspan x="92" y="282">顯示的播放長度不對？原因與修正方法</tspan></text>
+  <text fill="#5f5b54" font-family="Noto Sans CJK TC, system-ui, sans-serif" font-size="24"><tspan x="92" y="410">檔案裡可能沒有記錄長度，程式只好用位元率估算。先把副本從頭播到尾。如果聲音完整</tspan><tspan x="92" y="444">，就把音訊原封不動複製到新的 MP3 檔，不必重新壓縮。</tspan></text>
+  <path d="M92 518H1108" stroke="#ded7ca" stroke-width="2"/>
+  <text x="92" y="552" fill="#817c73" font-family="Noto Sans CJK TC, system-ui, sans-serif" font-size="19">音樂 · ZH-HANT</text>
+  <!-- ONNELLAB approved curved ring -->
+  <svg x="908" y="512" width="66" height="66" viewBox="0 0 160 160"><path fill="#B5A2DB" fill-rule="evenodd" d="M 80 20 A 60 60 0 1 1 80 140 A 60 60 0 1 1 80 20 Z M 80 37 A 43 43 0 1 0 80 123 A 43 43 0 1 0 80 37 Z"/><path fill="#F2C0B1" d="M 80.000 20.000 A 60 60 0 1 1 43.060 127.281 Q 40.807 114.734 53.527 113.884 A 43 43 0 1 0 80.000 37.000 Q 89.500 28.500 80.000 20.000 Z"/><path fill="#AFC8E8" d="M 80.000 20.000 A 60 60 0 0 1 132.977 108.168 Q 121.012 112.566 117.967 100.187 A 43 43 0 0 0 80.000 37.000 Q 89.500 28.500 80.000 20.000 Z"/></svg>
+  <text x="1080" y="552" fill="#30302c" font-family="Noto Sans CJK TC, system-ui, sans-serif" font-size="19" font-weight="800" text-anchor="end">ONNELLAB</text>
+</svg>
