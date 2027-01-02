@@ -32,19 +32,20 @@ const deploymentStatusTerms: Record<AllSiteLocale, RegExp> = {
   es: /revisión|aprobación|estado en las tiendas|se distribuye/i
 };
 
-// A purchase awaiting approval (Ask to Buy) is an app feature, not the app's store status.
-const purchaseApprovalTerms: Partial<Record<AllSiteLocale, RegExp>> = {
+// App features, not the app's store status: a purchase awaiting approval (Ask to Buy)
+// and applying a revised manuscript (Papira). Keep each phrase exact.
+const appFeatureTerms: Partial<Record<AllSiteLocale, RegExp>> = {
   en: /\bpurchase is waiting for approval\b/gi,
   ko: /구매가 승인을 기다리는 중/g,
   ja: /購入が承認待ち/g,
   'zh-Hans': /购买正在等待批准/g,
   'pt-BR': /compra aguarda aprovação/gi,
   fr: /achat attend une approbation/gi,
-  es: /compra espera aprobación/gi
+  es: /compra espera aprobación|editarla y aplicar la revisión/gi
 };
 
-function withoutPurchaseApproval(text: string, locale: AllSiteLocale): string {
-  const terms = purchaseApprovalTerms[locale];
+function withoutAppFeatures(text: string, locale: AllSiteLocale): string {
+  const terms = appFeatureTerms[locale];
   return terms ? text.replace(terms, '') : text;
 }
 
@@ -101,8 +102,16 @@ test('purchase approval wording does not hide store status wording', () => {
     es: ['una compra espera aprobación', 'la actualización espera aprobación']
   };
   for (const [locale, [purchase, status]] of Object.entries(samples) as [AllSiteLocale, [string, string]][]) {
-    expect(withoutPurchaseApproval(purchase, locale), locale).not.toMatch(deploymentStatusTerms[locale]);
-    expect(withoutPurchaseApproval(`${purchase}. ${status}`, locale), locale).toMatch(deploymentStatusTerms[locale]);
+    expect(withoutAppFeatures(purchase, locale), locale).not.toMatch(deploymentStatusTerms[locale]);
+    expect(withoutAppFeatures(`${purchase}. ${status}`, locale), locale).toMatch(deploymentStatusTerms[locale]);
+  }
+});
+
+test('manuscript revision wording does not hide store review wording', () => {
+  const feature = 'compartir una copia, editarla y aplicar la revisión.';
+  expect(withoutAppFeatures(feature, 'es')).not.toMatch(deploymentStatusTerms.es);
+  for (const status of ['La actualización está en revisión', 'Enviada a revisión', 'Aplicar la revisión de la tienda']) {
+    expect(withoutAppFeatures(`${feature} ${status}`, 'es'), status).toMatch(deploymentStatusTerms.es);
   }
 });
 
@@ -120,7 +129,7 @@ test('every release note has complete copy in all nine languages', () => {
 
       const combinedCopy = [copy.summary, ...copy.changes].join('\n');
       expect(
-        withoutPurchaseApproval(combinedCopy, locale),
+        withoutAppFeatures(combinedCopy, locale),
         `${note.appSlug}/${note.version}/${locale} must not describe store review or availability`
       ).not.toMatch(deploymentStatusTerms[locale]);
     }
@@ -169,7 +178,7 @@ for (const locale of allSiteLocales) {
 
       const renderedCopy = await page.locator('.release-note').innerText();
       expect(
-        withoutPurchaseApproval(renderedCopy, locale),
+        withoutAppFeatures(renderedCopy, locale),
         `${context} page must not describe store review or availability`
       ).not.toMatch(deploymentStatusTerms[locale]);
 
